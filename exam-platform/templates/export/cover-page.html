@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<!--
+  cover-page.html — Standalone cover page template for UK exam papers.
+
+  This template can be rendered independently (e.g. for preview) or
+  included as the first page in paper.html. Jinja2 variables:
+
+    {{ paper }}               — PaperBuild dict / dataclass
+    {{ cfg }}                 — cover_page_config dict (may be empty)
+    {{ screen_mode }}         — bool: include screen chrome
+    {{ base_url }}            — static file URL prefix
+    {{ template_variant }}    — "gcse_standard" | "a_level_standard" | "multiple_choice" | "custom"
+
+  Template variants:
+    gcse_standard      — GCSE title block, candidate box, full instructions
+    a_level_standard   — A Level / AS Level layout (no tier row)
+    multiple_choice    — compact layout for MCQ papers
+    custom             — minimal scaffold, all fields optional
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cover Page — {{ paper.title | default('Exam Paper') }}</title>
+  <link rel="stylesheet"
+        href="{{ base_url | default('') }}/static/export/styles/print.css">
+  {% if screen_mode %}
+  <link rel="stylesheet"
+        href="{{ base_url | default('') }}/static/export/styles/screen.css">
+  {% endif %}
+</head>
+<body>
+
+{% set cfg = cfg if cfg is defined and cfg else (paper.cover_page_config or {}) %}
+{% set variant = template_variant | default('gcse_standard') %}
+
+<div class="paper-wrapper" id="paper-wrapper">
+
+  <!-- ======================================================================
+       COVER PAGE
+       ====================================================================== -->
+  <div class="cover-page page" id="page-cover">
+
+    <!-- ---- Header row: institution left, board logo right ---- -->
+    <div class="cover-header">
+      <div class="cover-institution">
+        {% if cfg.institution_logo_b64 %}
+        <img class="institution-logo"
+             src="data:image/{{ cfg.institution_logo_mime | default('png') }};base64,{{ cfg.institution_logo_b64 }}"
+             alt="{{ cfg.institution_name | default('Institution') }} logo">
+        {% elif cfg.institution_logo_url %}
+        <img class="institution-logo"
+             src="{{ cfg.institution_logo_url }}"
+             alt="{{ cfg.institution_name | default('Institution') }} logo">
+        {% endif %}
+        {% if cfg.institution_name %}
+        <div class="institution-name">{{ cfg.institution_name }}</div>
+        {% endif %}
+      </div>
+
+      <div class="cover-board-logo">
+        {% if cfg.board_logo_b64 %}
+        <img class="board-logo"
+             src="data:image/{{ cfg.board_logo_mime | default('png') }};base64,{{ cfg.board_logo_b64 }}"
+             alt="Exam board logo">
+        {% elif cfg.board_logo_url %}
+        <img class="board-logo"
+             src="{{ cfg.board_logo_url }}"
+             alt="Exam board logo">
+        {% endif %}
+        {% if paper.board_attribution %}
+        <div class="board-name-text">{{ paper.board_attribution }}</div>
+        {% endif %}
+      </div>
+    </div>
+    <!-- ---- end header ---- -->
+
+    <!-- ---- Confidentiality strip (Draft/custom) ---- -->
+    {% if cfg.confidentiality_label %}
+    <div class="confidentiality-strip">{{ cfg.confidentiality_label }}</div>
+    {% elif paper.status == 'Draft' %}
+    <div class="confidentiality-strip confidentiality-draft">DRAFT — NOT FOR DISTRIBUTION</div>
+    {% endif %}
+
+    <!-- ---- Paper title block ---- -->
+    <div class="cover-title-block">
+      <div class="paper-title">{{ paper.title }}</div>
+
+      {% if paper.subject %}
+      <div class="paper-subtitle">
+        {{ paper.subject }}
+        {% if paper.qualification_level %} — {{ paper.qualification_level | replace('_', ' ') }}{% endif %}
+        {% if paper.tier and variant != 'a_level_standard' %} ({{ paper.tier }} Tier){% endif %}
+      </div>
+      {% endif %}
+
+      {% if cfg.paper_number or cfg.component %}
+      <div class="paper-component-ref">
+        {% if cfg.paper_number %}Paper {{ cfg.paper_number }}{% endif %}
+        {% if cfg.paper_number and cfg.component %} — {% endif %}
+        {% if cfg.component %}{{ cfg.component }}{% endif %}
+      </div>
+      {% endif %}
+    </div>
+    <!-- ---- end title block ---- -->
+
+    <!-- ---- Meta grid: date, time, marks ---- -->
+    <div class="paper-meta-grid">
+      {% if paper.date %}
+      <span class="meta-label">Date:</span>
+      <span class="meta-value">{{ paper.date }}</span>
+      {% endif %}
+
+      {% if paper.duration_minutes %}
+      <span class="meta-label">Time Allowed:</span>
+      <span class="meta-value">{{ paper.duration_minutes }} minutes</span>
+      {% endif %}
+
+      {# Phase 12 — Optional time estimate display (configurable via cover_page_config) #}
+      {% if cfg.show_time_estimate and cfg.time_estimate_minutes %}
+      <span class="meta-label">Estimated Time:</span>
+      <span class="meta-value">
+        {{ cfg.time_estimate_minutes }} minutes
+        {% if cfg.time_estimate_note %}
+        <span class="meta-note">({{ cfg.time_estimate_note }})</span>
+        {% endif %}
+      </span>
+      {% endif %}
+
+      <span class="meta-label">Total Marks:</span>
+      <span class="meta-value">{{ paper.total_marks }}</span>
+
+      {% if paper.qualification_level and variant == 'a_level_standard' %}
+      <span class="meta-label">Qualification:</span>
+      <span class="meta-value">{{ paper.qualification_level | replace('_', ' ') }}</span>
+      {% endif %}
+
+      {% if paper.tier and variant == 'gcse_standard' %}
+      <span class="meta-label">Tier:</span>
+      <span class="meta-value">{{ paper.tier }}</span>
+      {% endif %}
+
+      {% if paper.board_attribution %}
+      <span class="meta-label">Exam Board:</span>
+      <span class="meta-value">{{ paper.board_attribution }}</span>
+      {% endif %}
+    </div>
+    <!-- ---- end meta grid ---- -->
+
+    <!-- ---- Candidate details box ---- -->
+    {% if cfg.show_candidate_box is not defined or cfg.show_candidate_box %}
+    <div class="candidate-box">
+      <div class="candidate-box-title">Candidate Details</div>
+
+      {% if cfg.show_name is not defined or cfg.show_name %}
+      <div class="candidate-field">
+        <span class="candidate-field-label">Name:</span>
+        <div class="candidate-field-line"></div>
+      </div>
+      {% endif %}
+
+      {% if cfg.show_candidate_number is not defined or cfg.show_candidate_number %}
+      <div class="candidate-field">
+        <span class="candidate-field-label">Candidate Number:</span>
+        <div class="candidate-field-line"></div>
+      </div>
+      {% endif %}
+
+      {% if cfg.show_centre_number is not defined or cfg.show_centre_number %}
+      <div class="candidate-field">
+        <span class="candidate-field-label">Centre Number:</span>
+        <div class="candidate-field-line"></div>
+      </div>
+      {% endif %}
+
+      {% if cfg.show_teacher_name is defined and cfg.show_teacher_name %}
+      <div class="candidate-field">
+        <span class="candidate-field-label">Teacher / Tutor:</span>
+        <div class="candidate-field-line"></div>
+      </div>
+      {% endif %}
+
+      {% if cfg.show_group is defined and cfg.show_group %}
+      <div class="candidate-field">
+        <span class="candidate-field-label">Group / Set:</span>
+        <div class="candidate-field-line"></div>
+      </div>
+      {% endif %}
+    </div>
+    {% endif %}
+    <!-- ---- end candidate box ---- -->
+
+    <!-- ---- Instructions box ---- -->
+    {% set instructions_text = paper.instructions if paper.instructions else cfg.instructions %}
+    {% if instructions_text %}
+    <div class="instructions-box">
+      <div class="instructions-title">Instructions to Candidates</div>
+      <div class="instructions-content">{{ instructions_text | safe }}</div>
+    </div>
+    {% endif %}
+    <!-- ---- end instructions ---- -->
+
+    {% if screen_mode %}
+    <span class="page-number-indicator">Cover</span>
+    {% endif %}
+
+  </div>
+  <!-- end cover-page -->
+
+</div>
+<!-- end paper-wrapper -->
+
+</body>
+</html>

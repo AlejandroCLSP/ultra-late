@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.db-shm
+*.db-wal
+file:*
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+logs/
+tests/
+seed_data/raw_specs/
+.git/
+.gitignore

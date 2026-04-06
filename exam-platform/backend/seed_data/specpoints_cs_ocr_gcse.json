@@ -1,0 +1,412 @@
+[
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.1",
+    "description": "– Systems architecture Sub topic Guidance",
+    "spec_version": "Current",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.1.1",
+    "description": "Architecture of the CPU ¨ The purpose of the CPU: Required ü What actions occur at each stage of the fetch-execute cycle The fetch-execute cycle ü The role/purpose of each component and what it manages, ¨ Common CPU components and their function: stores, or controls during the fetch-execute cycle ALU (Arithmetic Logic Unit) o ü The purpose of each register, what it stores (data or address) CU (Control Unit) Cache ü The difference between storing data and an address Registers Not required ¨ Von Neumann architecture: û Knowledge of passing of data between registers in each stage MAR (Memory Address Register) MDR (Memory Data Register) Program Counter Accumulator",
+    "spec_version": "Current",
+    "parent_code": "1.1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.1.2",
+    "description": "CPU performance ¨ How common characteristics of CPUs affect their performance: Required ü Understanding of each characteristic listed Clock speed o ü The effects of changing any of the common characteristics on Cache size system performance, either individually or in combination Number of cores",
+    "spec_version": "Current",
+    "parent_code": "1.1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.1.3",
+    "description": "Embedded systems ¨ The purpose and characteristics of embedded systems Required ü What embedded systems are ¨ Examples of embedded systems ü Typical characteristics of embedded systems ü Familiarity with a range of different embedded systems Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026",
+    "spec_version": "Current",
+    "parent_code": "1.1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.2",
+    "description": "– Memory and storage Sub topic Guidance",
+    "spec_version": "Current",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.2.1",
+    "description": "Primary storage (memory) ¨ The need for primary storage Required ü Why computers have primary storage (memory) ¨ The difference between RAM and ROM § How this usually consists of RAM and ROM ¨ The purpose of ROM in a computer system ü Key characteristics of RAM and ROM ü Why virtual memory may be needed in a system ¨ The purpose of RAM in a computer system ü How virtual memory works ¨ Virtual memory § Transfer of data between RAM and secondary storage when ¨ Cache RAM is full",
+    "spec_version": "Current",
+    "parent_code": "1.2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.2.2",
+    "description": "Secondary storage ¨ The need for secondary storage Required ü Why computers have secondary storage ¨ Common types of storage: ü Recognise a range of secondary storage devices/media o Optical ü Differences between each type of storage device/medium o Magnetic ü Compare advantages/disadvantages for each storage device o Solid state ü Be able to apply their knowledge in context within scenarios ¨ Suitable storage devices and storage media for a given application Not required ¨ The advantages and disadvantages of different storage devices û Understanding of the component parts of these types of storage and storage media relating to these characteristics: Capacity Speed Portability Durability Reliability Cost Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026 Sub topic Guidance",
+    "spec_version": "Current",
+    "parent_code": "1.2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "Characters\n¨ The use of binary codes to represent characters\n¨ The term ‘character set’\n¨ The relationship between the number of bits per character in a\ncharacter set, and the number of characters which can be\nrepresented, e.g.:\nASCII\no\nUnicode\no\nImages\n¨ How an image is represented as a series of pixels, represented in\nbinary\n¨ Metadata\n¨ The effect of colour depth and resolution on:\nThe quality of the image\no\nThe size of an image file\no\nSound\n¨ How sound can be sampled and stored in digital form\n¨ The effect of sample rate, duration and bit depth on:\nThe playback quality\no\nThe size of a sound file\no",
+    "description": "Required ü How characters are represented in binary ü How the number of characters stored is limited by the bits available ü The differences between and impact of each character set ü Understand how character sets are logically ordered, e.g. the character code for ‘B’ will be one more than the character code for ‘A’ ü Binary representation of ASCII in the exam will use 8 bits Not required û Memorisation of character set codes Required ü Each pixel has a specific colour, represented by a specific code ü The effect on image size and quality when changing colour depth and resolution ü Metadata stores additional image information (e.g. height, width, etc.) Required ü Analogue sounds must be stored in binary ü Sample rate – measured in Hertz (Hz) ü Duration – how many seconds of audio the sound file contains ü Bit depth – number of bits available to store each sample (e.g. 16-bit)",
+    "spec_version": "Current",
+    "parent_code": "Characters\n¨ The use of binary codes to represent characters\n¨ The term ‘character set’\n¨ The relationship between the number of bits per character in a\ncharacter set, and the number of characters which can be\nrepresented, e.g.:\nASCII\no\nUnicode\no\nImages\n¨ How an image is represented as a series of pixels, represented in\nbinary\n¨ Metadata\n¨ The effect of colour depth and resolution on:\nThe quality of the image\no\nThe size of an image file\no\nSound\n¨ How sound can be sampled and stored in digital form\n¨ The effect of sample rate, duration and bit depth on:\nThe playback quality\no\nThe size of a sound file\n",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.2.4",
+    "description": "Data storage Numbers Required ü Denary number range 0 – 255 ¨ How to convert positive denary whole numbers to binary numbers ü Hexadecimal range 00 – FF (up to and including 8 bits) and vice versa ü Binary number range 00000000 – 11111111 ¨ How to add two binary integers together (up to and including ü Understanding of the terms ‘most significant bit’, and ‘least 8 bits) and explain overflow errors which may occur significant bit’ ¨ How to convert positive denary whole numbers into 2-digit ü Conversion of any number in these ranges to another number base hexadecimal numbers and vice versa ü Ability to deal with binary numbers containing between 1 and ¨ How to convert binary integers to their hexadecimal equivalents 8 bits and vice versa § e.g. 11010 is the same as 00011010 ¨ Binary shifts ü Understand the effect of a binary shift (both left or right) on a number ü Carry out a binary shift (both left and right) Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026 Sub topic Guidance Characters Required ¨ The use of binary codes to represent characters ü How characters are represented in binary ¨ The term ‘character set’ ü How the number of characters stored is limited by the bits ¨ The relationship between the number of bits per character in a available character set, and the number of characters which can be ü The differences between and impact of each character set represented, e.g.: ü Understand how character sets are logically ordered, e.g. the ASCII character code for ‘B’ will be one more than the character code Unicode for ‘A’ ü Binary representation of ASCII in the exam will use 8 bits Not required û Memorisation of character set codes Images Required ¨ How an image is represented as a series of pixels, represented in ü Each pixel has a specific colour, represented by a specific code binary ü The effect on image size and quality when changing colour depth ¨ Metadata and resolution ¨ The effect of colour depth and resolution on: ü Metadata stores additional image information (e.g. height, width, The quality of the image etc.) The size of an image file Sound Required ¨ How sound can be sampled and stored in digital form ü Analogue sounds must be stored in binary ¨ The effect of sample rate, duration and bit depth on: ü Sample rate – measured in Hertz (Hz) The playback quality ü Duration – how many seconds of audio the sound file contains The size of a sound file ü Bit depth – number of bits available to store each sample (e.g. 16-bit)",
+    "spec_version": "Current",
+    "parent_code": "1.2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.2.5",
+    "description": "Compression ¨ The need for compression Required ¨ Types of compression: ü Common scenarios where compression may be needed Lossy ü Advantages and disadvantages of each type of compression Lossless ü Effects on the file for each type of compression Not required û Ability to carry out specific compression algorithms Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026",
+    "spec_version": "Current",
+    "parent_code": "1.2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.3",
+    "description": "– Computer networks, connections and protocols Sub topic Guidance",
+    "spec_version": "Current",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.3.1",
+    "description": "Networks and topologies ¨ Types of network: Required LAN (Local Area Network) ü The characteristics of LANs and WANs including common WAN (Wide Area Network) examples of each ü Understanding of different factors that can affect the performance ¨ Factors that affect the performance of networks of a network, e.g.: ¨ The different roles of computers in a client-server and a peer-to- § Number of devices connected peer network § Bandwidth ¨ The hardware needed to connect stand-alone computers into a ü The tasks performed by each piece of hardware Local Area Network: ü The concept of the Internet as a network of computer networks Wireless access points o ü A Domain Name Service (DNS) is made up of multiple Domain Routers Name Servers Switches o ü A DNS’s role in the conversion of a URL to an IP address NIC (Network Interface Controller/Card) o ü Concept of servers providing services (e.g. Web server → Web Transmission media o pages, File server → file storage/retrieval) ¨ The Internet as a worldwide collection of computer networks: ü Concept of clients requesting/using services from a server o DNS (Domain Name Server) ü The Cloud: remote service provision (e.g. storage, software, o Hosting processing) o The Cloud ü Advantages and disadvantages of the Cloud o Web servers and clients ü Advantages and disadvantages of the Star and Mesh topologies ü Apply understanding of networks to a given scenario ¨ Star and Mesh network topologies Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026",
+    "spec_version": "Current",
+    "parent_code": "1.3",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "¨ Forms of attack:\nMalware\no\nSocial engineering, e.g. phishing, people as the ‘weak point’\no\nBrute-force attacks\no\nDenial of service attacks\no\nData interception and theft\no\nThe concept of SQL injection\no",
+    "description": "Required ü Threats posed to devices/systems ü Knowledge/principles of each form of attack including: § How the attack is used § The purpose of the attack",
+    "spec_version": "Current",
+    "parent_code": "¨ Forms of attack:\nMalware\no\nSocial engineering, e.g. phishing, people as the ‘weak point’\no\nBrute-force attacks\no\nDenial of service attacks\no\nData interception and theft\no\nThe concept of SQL injection\n",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.3.2",
+    "description": "Wired and wireless networks, protocols and layers ¨ Modes of connection: Required Wired ü Compare benefits and drawbacks of wired versus wireless • Ethernet connection Wireless ü Recommend one or more connections for a given scenario • Wi-Fi ü The principle of encryption to secure data across network • Bluetooth connections ü IP addressing and the format of an IP address (IPv4 and IPv6) ¨ Encryption ü A MAC address is assigned to devices; its use within a network ; its ¨ IP addressing and MAC addressing format ¨ Standards ü The principle of a standard to provide rules for areas of computing ¨ Common protocols including: ü Standards allows hardware/software to interact across different TCP/IP (Transmission Control Protocol/Internet Protocol) manufacturers/producers HTTP (Hyper Text Transfer Protocol) o ü The principle of a (communication) protocol as a set of rules for HTTPS (Hyper Text Transfer Protocol Secure) transferring data FTP (File Transfer Protocol) o ü That different types of protocols are used for different purposes POP (Post Office Protocol) o ü The basic principles of each protocol i.e. its purpose and key IMAP (Internet Message Access Protocol) features SMTP (Simple Mail Transfer Protocol) o ü How layers are used in protocols, and the benefits of using layers; ¨ The concept of layers for a teaching example, please refer to the 4-layer TCP/IP model Not required û Understand how Ethernet, Wi-Fi and Bluetooth protocols work û Understand differences between static and dynamic, or public and private IP addresses û Knowledge of individual standards û Knowledge of the names and function of each TCP/IP layer Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026",
+    "spec_version": "Current",
+    "parent_code": "1.3",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.4",
+    "description": "– Network security Sub topic Guidance",
+    "spec_version": "Current",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.4.1",
+    "description": "Threats to computer systems and networks ¨ Forms of attack: Required Malware ü Threats posed to devices/systems Social engineering, e.g. phishing, people as the ‘weak point’ ü Knowledge/principles of each form of attack including: Brute-force attacks § How the attack is used Denial of service attacks § The purpose of the attack Data interception and theft The concept of SQL injection",
+    "spec_version": "Current",
+    "parent_code": "1.4",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.4.2",
+    "description": "Identifying and preventing vulnerabilities ¨ Common prevention methods: Required Penetration testing ü Understanding of how to limit the threats posed in 1.4.1 Anti-malware software ü Understanding of methods to remove vulnerabilities Firewalls ü Knowledge/principles of each prevention method: User access levels § What each prevention method may limit/prevent Passwords § How it limits the attack Encryption Physical security Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026",
+    "spec_version": "Current",
+    "parent_code": "1.4",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.5",
+    "description": "– Systems software Sub topic Guidance",
+    "spec_version": "Current",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.5.1",
+    "description": "Operating systems ¨ The purpose and functionality of operating systems: Required User interface ü What each function of an operating system does Memory management and multitasking ü Features of a user interface Peripheral management and drivers ü Memory management: User management § The transfer of data between memory File management § The allocation of memory to applications o § How it allows for multitasking ü Understand that: § Data is transferred between devices and the processor § This process needs to be managed ü User management functions, e.g.: § Allocation of an account § Access rights § Security, etc. ü File management, and the key features, e.g.: § Naming § Allocating to folders § Moving files § Saving, etc. Not required û Understanding of paging or segmentation",
+    "spec_version": "Current",
+    "parent_code": "1.5",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "¨ Impacts of digital technology on wider society including:\nEthical issues\no\nLegal issues\no\nCultural issues\no\nEnvironmental issues\no\nPrivacy issues\no\n¨ Legislation relevant to Computer Science:\nThe Data Protection Act 2018\no\nComputer Misuse Act 1990\no\nCopyright Designs and Patents Act 1988\no\nSoftware licences (i.e. open source and proprietary)\no",
+    "description": "Required ü Technology introduces ethical, legal, cultural, environmental and privacy issues ü Knowledge of a variety of examples of digital technology and how this impacts on society ü An ability to discuss the impact of technology based around the issues listed ü The purpose of each piece of legislation and the specific actions it allows or prohibits ü The need to license software and the purpose of a software licence ü Features of open source (providing access to the source code and the ability to change the software) ü Features of proprietary (no access to the source code, purchased commonly as off-the-shelf) ü Recommend a type of licence for a given scenario including benefits and drawbacks",
+    "spec_version": "Current",
+    "parent_code": "¨ Impacts of digital technology on wider society including:\nEthical issues\no\nLegal issues\no\nCultural issues\no\nEnvironmental issues\no\nPrivacy issues\no\n¨ Legislation relevant to Computer Science:\nThe Data Protection Act 2018\no\nComputer Misuse Act 1990\no\nCopyright Designs and Patents Act 1988\no\nSoftware licences (i.e. open source and proprietary)\n",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.5.2",
+    "description": "Utility software ¨ The purpose and functionality of utility software Required ¨ Utility system software: ü Understand that computers often come with utility software, and Encryption software how this performs housekeeping tasks Defragmentation ü Purpose of encryption, defragmentation and data compression Data compression software and why it is required ü Utility software is needed to perform additional tasks that may not be carried out by an operating system Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026",
+    "spec_version": "Current",
+    "parent_code": "1.5",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.6",
+    "description": "– Ethical, legal, cultural and environmental impacts of digital technology Sub topic Guidance",
+    "spec_version": "Current",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.6.1",
+    "description": "Ethical, legal, cultural and environmental impact ¨ Impacts of digital technology on wider society including: Required Ethical issues ü Technology introduces ethical, legal, cultural, environmental and Legal issues privacy issues Cultural issues ü Knowledge of a variety of examples of digital technology and how Environmental issues this impacts on society Privacy issues ü An ability to discuss the impact of technology based around the issues listed ¨ Legislation relevant to Computer Science: ü The purpose of each piece of legislation and the specific actions it The Data Protection Act 2018 allows or prohibits Computer Misuse Act 1990 o ü The need to license software and the purpose of a software Copyright Designs and Patents Act 1988 licence Software licences (i.e. open source and proprietary) o ü Features of open source (providing access to the source code and the ability to change the software) ü Features of proprietary (no access to the source code, purchased commonly as off-the-shelf) ü Recommend a type of licence for a given scenario including benefits and drawbacks Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026 2c. Content of Computational thinking, algorithms and programming (J277/02)",
+    "spec_version": "Current",
+    "parent_code": "1.6",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.1",
+    "description": "– Algorithms Sub topic Guidance",
+    "spec_version": "Current",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.1.1",
+    "description": "Computational thinking ¨ Principles of computational thinking: Required Abstraction ü Understanding of these principles and how they are used to Decomposition define and refine problems o Algorithmic thinking",
+    "spec_version": "Current",
+    "parent_code": "2.1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.1.2",
+    "description": "Designing, creating and refining algorithms ¨ Identify the inputs, processes, and outputs for a problem Required ¨ Structure diagrams ü Produce simple diagrams to show: ¨ Create, interpret, correct, complete, and refine algorithms using: § The structure of a problem Pseudocode § Subsections and their links to other subsections Flowcharts ü Complete, write or refine an algorithm using the techniques listed Reference language/high-level programming language ü Identify syntax/logic errors in code and suggest fixes ü Create and use trace tables to follow an algorithm ¨ Identify common errors ü Use of nesting for selection and iteration ¨ Trace tables Flowchart symbols Line Input/ Output Process Decision Sub Terminal program Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026",
+    "spec_version": "Current",
+    "parent_code": "2.1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.1.3",
+    "description": "Searching and sorting algorithms ¨ Standard searching algorithms: Required Binary search ü Understand the main steps of the algorithm and the segments of Linear search code in it ü Understand any pre-requisites of an algorithm ¨ Standard sorting algorithms: ü Apply the algorithm to a data set Bubble sort o ü Identify an algorithm if given the code, pseudocode or Exam Merge sort Reference Language for it Insertion sort Not required û To remember the code, pseudocode or Exam Reference Language for these algorithms Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026",
+    "spec_version": "Current",
+    "parent_code": "2.1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.2",
+    "description": "– Programming fundamentals Sub topic Guidance",
+    "spec_version": "Current",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.2.1",
+    "description": "Programming fundamentals ¨ The use of variables, constants, operators, inputs, outputs and Required assignments ü Practical use of the techniques in a high-level language within the ¨ The use of the three basic programming constructs used to classroom control the flow of a program: ü Understanding of each technique Sequence ü Recognise and use the following operators: Selection o Iteration (count- and condition-controlled loops) o Comparison operators Arithmetic operators ¨ The common arithmetic operators == Equal to + Addition ¨ The common Boolean operators AND, OR and NOT != Not equal to – Subtraction < Less than * Multiplication <= Less than or equal to / Division > Greater than MOD Modulo >= Greater than or equal to DIV Quotient ^ Exponentiation (to the power) Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026",
+    "spec_version": "Current",
+    "parent_code": "2.2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.2.2",
+    "description": "Data types ¨ The use of data types: Required Integer ü Practical use of the data types in a high-level language within the Real classroom Boolean ü Ability to choose suitable data types for data in a given scenario Character and string ü Understand that data types may be temporarily changed through Casting casting, and where this may be useful",
+    "spec_version": "Current",
+    "parent_code": "2.2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.2.3",
+    "description": "Additional programming techniques ¨ The use of basic string manipulation Required ¨ The use of basic file handling operations: ü Practical use of the additional programming techniques in a Open high-level language within the classroom Read ü Ability to manipulate strings, including: Write § Concatenation Close § Slicing ü Arrays as fixed length or static structures ¨ The use of records to store data ü Use of 2D arrays to emulate database tables of a collection of ¨ The use of SQL to search for data fields, and records ¨ The use of arrays (or equivalent) when solving problems, including ü The use of functions both one-dimensional (1D) and two-dimensional arrays (2D) ü The use of procedures ¨ How to use sub programs (functions and procedures) to produce ü Where to use functions and procedures effectively structured code ü The use of the following within functions and procedures: ¨ Random number generation § local variables/constants § global variables/constants § arrays (passing and returning) ü SQL commands: ü Be able to create and use random numbers in a program Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026",
+    "spec_version": "Current",
+    "parent_code": "2.2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.3",
+    "description": "– Producing robust programs Sub topic Guidance",
+    "spec_version": "Current",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.3.1",
+    "description": "Defensive design ¨ Defensive design considerations: Required Anticipating misuse ü Understanding of the issues a programmer should consider to Authentication ensure that a program caters for all likely input values ü Understanding of how to deal with invalid data in a program ¨ Input validation ü Authentication to confirm the identity of a user ¨ Maintainability: ü Practical experience of designing input validation and simple Use of sub programs authentication (e.g. username and password) Naming conventions o ü Understand why commenting is useful and apply this Indentation o appropriately Commenting",
+    "spec_version": "Current",
+    "parent_code": "2.3",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.3.2",
+    "description": "Testing ¨ The purpose of testing Required ¨ Types of testing: ü The difference between testing modules of a program during Iterative development and testing the program at the end of production Final/terminal ü Syntax errors as errors which break the grammatical rules of the programming language and stop it from being run/translated ¨ Identify syntax and logic errors ü Logic errors as errors which produce unexpected output ¨ Selecting and using suitable test data: ü Normal test data as data which should be accepted by a program Normal without causing errors Boundary o ü Boundary test data as data of the correct type which is on the Invalid/Erroneous very edge of being valid ¨ Refining algorithms ü Invalid test data as data of the correct data type which should be rejected by a computer system ü Erroneous test data as data of the incorrect data type which should be rejected by a computer system ü Ability to identify suitable test data for a given scenario ü Ability to create/complete a test plan Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026",
+    "spec_version": "Current",
+    "parent_code": "2.3",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.4",
+    "description": "– Boolean logic Sub topic Guidance",
+    "spec_version": "Current",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.4.1",
+    "description": "Boolean logic ¨ Simple logic diagrams using the operators AND, OR Required and NOT ü Knowledge of the truth tables for each logic gate ¨ Truth tables ü Recognition of each gate symbol ¨ Combining Boolean operators using AND, OR and ü Understanding of how to create, complete or edit logic diagrams and truth NOT tables for given scenarios ¨ Applying logical operators in truth tables to solve ü Ability to work with more than one gate in a logic diagram problems Boolean Operators Logic Gate Symbol (Conjunction) (Disjunction) (Negation) Truth Tables 0 0 0 0 0 0 0 1 0 1 0 0 1 1 1 0 1 0 0 1 0 1 1 1 1 1 1 1 Alternatives • Use of other valid notation will be accepted within the examination, e.g. Using T/F for 1/0, or V for OR, etc. Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026",
+    "spec_version": "Current",
+    "parent_code": "2.4",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.5",
+    "description": "– Programming languages and Integrated Development Environments Sub topic Guidance",
+    "spec_version": "Current",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.5.1",
+    "description": "Languages ¨ Characteristics and purpose of different levels of programming Required language: ü The differences between high-level and low-level programming High-level languages languages Low-level languages ü The need for translators ü The differences, benefits and drawbacks of using a compiler or an ¨ The purpose of translators interpreter ¨ The characteristics of a compiler and an interpreter Not required û Understanding of assemblers",
+    "spec_version": "Current",
+    "parent_code": "2.5",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "J277",
+    "description": "Computer Science 01 Computer systems External assessment",
+    "spec_version": "Current",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.5.2",
+    "description": "The Integrated Development Environment (IDE) ¨ Common tools and facilities available in an Integrated Required Development Environment (IDE): ü Knowledge of the tools that an IDE provides Editors ü How each of the tools and facilities listed can be used to help a Error diagnostics programmer develop a program Run-time environment ü Practical experience of using a range of these tools within at least Translators one IDE 2d. Practical Programming skills All students must be given the opportunity to Some high-level languages do not allow undertake a programming task or tasks during their demonstration of all the Practical Programming course of study. skills. Where this is the case, schools are encouraged to consider using a second language for practical The programming task(s) must allow them to develop experience. skills within the following areas when programming: Practical Programming skills will be assessed in • Design • Write • Test Programming skills: Component 2’ for more details. • Refine Each task(s) must use one or more high-level text- based programming language, either to a specification or to solve a problem (or problems). They can use any high-level text-based programming language, such as: • Python • C family of languages (C#, C++, etc.) • Java • JavaScript • Visual Basic/.Net • Delphi Centres must submit a Practical Programming Statement. See Section 4d for more details. 2e. Prior knowledge, learning and progression Students in England who are beginning a GCSE (9–1) GCSEs (9–1) are qualifications that enable students to in Computer Science course are likely to have progress to further qualifications, either Vocational or followed a Key Stage 3 programme of study. General. No prior knowledge of this subject is required and OCR offer a range of Computing and ICT based there are no prior qualifications required in order qualifications to suit students’ needs. for students to enter for a GCSE (9–1) in Computer Science. Find out more in Section 7 or at www.ocr.org.uk/ computing Version 3.0 © Cambridge OCR 2026 22 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science 3 Assessment of GCSE (9–1) in Computer Science 3a. Forms of assessment OCR’s GCSE (9–1) in Computer Science consists of two compulsory components that are externally assessed. J277/01: Computer systems This is a compulsory component. It is worth 80 marks, Students are not permitted to use a calculator in the representing 50% of the total marks for the examination. The question paper will consist of short and medium This component is an externally assessed written answer questions. There will also be one 8-mark examination testing AO1 and AO2. extended response question. This question will enable students to demonstrate the ability to construct and The examination lasts 1 hour 30 minutes. develop a sustained line of reasoning. All the questions are mandatory. J277/02: Computational thinking, algorithms and programming This is a compulsory component. It is worth 80 marks, Computer Science. Students then apply these to representing 50% of the total marks for the problems in computational terms, where they may GCSE (9–1). use an algorithmic approach. This component is an externally assessed written Section B is worth 30 marks, and assesses students’ examination testing AO1, AO2 and AO3. Practical Programming skills and their ability to design, write, test and refine programs. The examination lasts 1 hour 30 minutes and is formed of two sections. Students are not permitted to use a calculator in the examination. All the questions are mandatory. The question paper will consist of short and medium knowledge and understanding of concepts of Sample Assessment Materials and other resources which exemplify our approach to the examinations can be found on the J277 web page of the OCR website. Version 3.0 © Cambridge OCR 2026 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science 23 3b. Assessment of Practical Programming skills: Component 2 All programming code given in examination papers will be presented using the OCR Exam Reference Language. Students have flexibility and choice in how they present their answer. The following table shows how we will set our questions within this section, and how students must respond. Questions asked in: Students respond using: Natural English P Pseudocode OCR Exam Reference Language P Flowcharts Flowcharts P Bullet points P OCR Exam Reference Language or a high-level programming language P Natural English we will set our questions within this section, and how students must respond. Question focus Questions asked in: Students respond using: Design Natural English P Pseudocode P Flowcharts P Tick-box responses P Natural English Write Pseudocode P OCR Exam Reference Language Natural English P A high-level programming language Flowcharts Test OCR Exam Reference Language P Trace tables P Creating test plans P Identifying suitable test data Refine OCR Exam Reference Language P OCR Exam Reference Language P A high-level programming language P Natural English Where a response requires an answer in OCR Exam Responses in OCR Exam Reference Language or a Reference Language or a high-level programming high-level programming language test a student’s language, a student’s level of precision will be ability to form an answer using precise programming assessed. These questions are designed to test both a commands but we will avoid penalising them for student’s programming logic and understanding of minor errors in syntax. This reflects real-life scenarios, core programming structures. Answers written in where often minor errors would have been flagged pseudocode, natural English or bullet points will not within their development environment. be awarded marks. Version 3.0 © Cambridge OCR 2026 24 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science Version 3.0 © Cambridge OCR 2026 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science 25 egaugnaL ecnerefeR maxE .c3 snotiseuq ’etirW‘ dna ’ngiseD‘ morf trapa ,ycnetsisnoc dna ytiralc rof egaugnaL ecnerefeR maxE nettirw lliw snotiseuq notianimaxE .)b3 noticeS ees esaelp( noticeS tnenopmoC srotarepO srotarepo ctiemhtirA srotarepo nosirapmoC noisiviD notiiddA lauqe naht sseL lauqE oludoM noticartbuS naht retaerG lauqe toN tnetiouQ notiacilptiluM lauqe naht retaerG naht sseL tnenopxE srotarepo naelooB lacigoL lacigoL lacigoL Version 3.0 © Cambridge OCR 2026 26 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science elpmaxE slobmyS/)s(drowyeK tpecnoC gntinemmoC rebmun serauqs noitcnuf sihT// tnemmoC )rebmun(derauqs noitcnuf 2^rebmun derauqs derauqs nruter noitcnufdne noitcnuf dnE// selbairaV tnemngissA \"esiuoL\" eman 2.0 tav tsnoc tsnoc stnatsnoC \"100tsuC\" DIresu labolg labolg selbairaV labolG tuptuO/tupnI )\"eman retne esaelP\"(tupni emaNym )…(tupni tupnI )\"inoN eman yM\"(tnirp )…(tnirp tuptuO )]3,2[yarrAym(tnirp gntisaC )543(rts )(rts atad rehtona gntirevnoC epyt )\"3\"(tni )(tni )\"25.4\"(taofl )(taofl )\"25.4\"(laer )(laer )\"eurT\"(loob )(loob Version 3.0 © Cambridge OCR 2026 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science 27 elpmaxE slobmyS/)s(drowyeK tpecnoC notiaretI 0=i rof rof pool )dellortnoc-tnuoC( )\"pooL\"(tnirp txen txen .evisulcni 9-0 .e.i ,semti ”pooL“ drow eht tnirp lliw sihT pets 2=i rof pets rof )i(tnirp txen txen .evisulcni morf srebmun neve eht tnirp lliw sihT pets 01=i rof )i(tnirp txen ,…,8 ,01 .e.i ,evisulcni morf srebmun eht tnirp lliw sihT tnemercni desu nac dnammoc eht taht etoN ’pets‘ .eulav regetni evtiagen evtiisop yna pool eht tnemerced pool \"tcerroC\" rewsna elihw elihw )dellortnoc-notiidnoC( )\"rewsna weN\"(tupni rewsna elihwdne elihwdne kcehC .”tcerroC“ gnirts eht stupni resu eht ltinu pool lliW .pool gniretne erofeb tuo deirrac notiidnoc pool )dellortnoc-notiidnoC( )\"rewsna weN\"(tupni rewsna \"tcerroC\" rewsna litnu litnu setareti pooL .”tcerroC“ gnirts eht stupni resu eht ltinu pool lliW .tuo deirrac kcehc erofeb ecno Version 3.0 © Cambridge OCR 2026 28 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science elpmaxE slobmyS/)s(drowyeK tpecnoC noticeleS neht \"seY\" rewsna neht neht fiesle )\"tcerroC\"(tnirp esle neht \"oN\" rewsna fiesle fidne )\"gnorW\"(tnirp esle )\"rorrE\"(tnirp fidne yad hctiws hctiws :\"taS\" esac esac )\"yadrutaS\"(tnirp esac :\"nuS\" esac :tluafed )\"yadnuS\"(tnirp hctiwsdne :tluafed )\"yadkeeW\"(tnirp hctiwsdne Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026 Concept Keyword(s)/Symbols Example String handling/operations String length .length subject = \"ComputerScience\" gives subject.length the value 15 Substrings .substring(x , i) subject.substring(3,5) returns \"puter\" .left(i) subject.left(4) returns \"Comp\" .right(i) subject.right(3) returns \"nce\" x is starting index; i is number of characters; 0 indexed Concatenation print(stringA + stringB) print(\"Hello, your name is: \" + name) Uppercase .upper subject.upper gives \"COMPUTERSCIENCE\" Lowercase .lower subject.lower gives \"computerscience\" ASCII Conversion ASC(…) ASC(ꞌAꞌ) returns 65 (numerical) CHR(…) CHR(97) returns ꞌaꞌ (char) Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026 Concept Keyword(s)/Symbols Example File handling Open open(…) myFile = open(\"sample.txt\") Note that the file needs to be stored as a variable. Close .close() myFile.close() Read line .readLine() myFile.readLine() returns the next line in the file Write line .writeLine(…) myFile.writeLine(\"Add new line\") Note that the line will be written to the END of the file. End of file .endOfFile() while NOT myFile.endOfFile() print(myFile.readLine()) endwhile Create a new file newFile() newFile(\"myText.txt\") Creates a new text file called \"myText\". The file would then need to be opened using the above command for Open. Arrays Declaration array colours[…] array colours[5] Creates 1D array with 5 elements (index 0 to 4). array colours = [\"Blue\", \"Pink\", \"Green\", \"Yellow\", \"Red\"] Arrays can be declared with values assigned. Arrays are 0 indexed array gameboard[…,…] = … array gameboard[8,8] Arrays only store a single Creates 2D array with 8 elements (index 0 to 7). data type Assignment names[…] = … names[3] = \"Noni\" gameboard[…,…] = … gameboard[1,0] = \"Pawn\" Cambridge Level 1/Level (9-1) Computer Science Version 3.0 Cambridge 2026 Concept Keyword(s)/Symbols Example File handling Open open(…) myFile = open(\"sample.txt\") Note that the file needs to be stored as a variable. Close .close() myFile.close() Read line .readLine() myFile.readLine() returns the next line in the file Write line .writeLine(…) myFile.writeLine(\"Add new line\") Note that the line will be written to the END of the file. End of file .endOfFile() while NOT myFile.endOfFile() print(myFile.readLine()) endwhile Create a new file newFile() newFile(\"myText.txt\") Creates a new text file called \"myText\". The file would then need to be opened using the above command for Open. Arrays Declaration array colours[…] array colours[5] Creates 1D array with 5 elements (index 0 to 4). array colours = [\"Blue\", \"Pink\", \"Green\", \"Yellow\", \"Red\"] Arrays can be declared with values assigned. Arrays are 0 indexed array gameboard[…,…] = … array gameboard[8,8] Arrays only store a single Creates 2D array with 8 elements (index 0 to 7). data type Assignment names[…] = … names[3] = \"Noni\" gameboard[…,…] = … gameboard[1,0] = \"Pawn\" Concept Keyword(s)/Symbols Example Sub programs Procedure procedure name (…) procedure agePass() print(\"You are old enough to ride\") endprocedure endprocedure procedure printName(name) print(name) endprocedure procedure multiply(num1, num2) print(num1 * num2) endprocedure Calling a procedure procedure( parameters) agePass() printName(parameter) multiply(parameter1, parameter2) Function function name (…) function squared(number) … squared = number^2 return … return squared endfunction endfunction Calling a function function( parameters) print(squared(4)) newValue = squared(4) Note: Function returns should be stored in a variable if needed for later use in a program. Random numbers Random numbers random(…,…) myVariable = random(1,6) Creates a random integer between 1 and 6 inclusive. myVariable = random(-1.0,10.0) Creates a random real number between -1.0 and 10.0 inclusive. 3d. Command words The command words below will be used consistently in all assessment material and resources. Command word Definition Add Join something to something else so as to increase the size, number, or amount. Analyse Break down in order to bring out the essential elements or structure. Identify parts and relationships, and interpret information to reach conclusions. Annotate Add brief notes to a diagram or graph. 33 Calculate Obtain a numerical answer showing the relevant stages in the working. Compare Give an account of the similarities and differences between two (or more) items or situations, referring to both (all) of them throughout. Complete Provide all the necessary or appropriate parts. Convert Change the form, character, or function of something. Define Give the precise meaning of a word, phrase, concept or physical quantity. Describe Give a detailed account or picture of a situation, event, pattern or process. Design Produce a plan, simulation or model. Discuss Offer a considered and balanced review that includes a range of arguments, factors or hypotheses. Opinions or conclusions should be presented clearly and supported by appropriate evidence. Draw Produce (a picture or diagram) by making lines and marks on paper with a pencil, pen, etc. Evaluate Assess the implications and limitations. Make judgements about the ideas, works, solutions or methods in relation to selected criteria. Explain Give a detailed account including reasons or causes. Give Present information which determines the importance of an event or issue, or to show causation. How In what way or manner; by what means. Identify Provide an answer from a number of possibilities. Recognise and state briefly a distinguishing factor or feature. Justify Give valid reasons or evidence to support an answer or conclusion. Label Add title, labels or brief explanation(s) to a diagram or graph. List Give a sequence of brief answers with no explanation. Order Put the responses into a logical sequence. Outline Give a brief account or summary. Refine Make more efficient, improve, modify or edit. Version 3.0 © Cambridge OCR 2026 32 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science Command word Definition Show Give steps in a derivation or calculation. Solve Obtain the answer(s) using algebraic and/or numerical and/or graphical methods. State Give a specific name, value or other brief answer without explanation or calculation. Tick Mark (an item) with a tick or select (a box) on a form, questionnaire, etc. to indicate that something has been chosen. What Asking for information specifying something. Write/Rewrite Mark (letters, words, or other symbols) on a surface, typically paper, with a pen, pencil, or similar implement/write (something) again so as to alter or improve it. Version 3.0 © Cambridge OCR 2026 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science 33 3e. Assessment Objectives There are three Assessment Objectives (AOs) in OCR GCSE (9–1) in Computer Science. These are detailed in the table below. Students are expected to: Demonstrate knowledge and understanding of the key concepts and principles of Computer Science. AO2 Apply knowledge and understanding of key concepts and principles of Computer Science. Analyse problems in computational terms: • to make reasoned judgements • to design, program, evaluate and refine solutions. The relationship between the Assessment Objectives and the components are shown in the following table: % of overall GCSE (9–1) in Computer Science (J277) Computer systems (J277/01) 21 29 0 Computational thinking, algorithms and 9 11 30 programming (J277/02) Total (%) 30% 40% 30% 3f. Total qualification time Total qualification time (TQT) is the total amount of assessment. The total qualification time for GCSE time, in hours, expected to be spent by a learner to Computer Science is 140 hours. The total guided achieve a qualification. It includes both guided learning learning time is 120-140 hours. hours and hours spent in preparation, study, and 3g. Qualification availability outside of England This qualification is available in England. For Wales Northern Ireland Entitlement Framework and Northern Ireland please check the Qualifications Qualifications Accreditation Number (NIEFQAN) list to in Wales Portal (QIW) or the Northern Ireland see current availability. Department of Education Performance Measures / Version 3.0 © Cambridge OCR 2026 34 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science 3h. Language This qualification is available in English only. All all candidate work must be in English. 3i. Assessment availability There will be one examination series available each This specification will be certificated from the June year in May/June to all students. 2022 examination series onwards. All examined components must be taken in the same 3 examination series at the end of the course. 3j. Retaking the qualification Students can retake the qualification as many times as they wish. They must retake all examined components of the qualification. 3k. Assessment of extended response The assessment materials for this qualification Marks for extended responses are integrated into the provide students with the opportunity to marking criteria for Component 1. demonstrate their ability to construct and develop a sustained and coherent line of reasoning. 3l. Mathematical skills requirement In the context of Assessment Objective 2, ‘apply’ practical and theoretical contexts, and the use means using knowledge and understanding in a of computing-related mathematics within those particular context or contexts. It includes both contexts. 3m. Synoptic assessment Synoptic assessment tests students’ understanding of Examination questions in Component 1 and the connections between different elements of the Component 2 will expect students to combine subject. It involves the explicit drawing together of understanding from across the specification in order knowledge, skills and understanding within different to provide a full response. parts of the GCSE (9–1) Computer Science course. 3n. Calculating qualification result A student’s overall qualification grade for GCSE (9–1) This mark will then be compared to the qualification- in Computer Science will be calculated by adding level grade boundaries for the entry option taken by together their marks from the two written the student, and for the relevant exam series, to examinations – Component 1 and Component 2. determine the student’s overall qualification grade. Version 3.0 © Cambridge OCR 2026 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science 35 4 Admin: what you need to know The information in this section gives an overview of the processes involved in administering this qualification. All of the following processes require you to submit something to OCR by a specific deadline. More information about the processes and deadlines involved at each stage of the assessment cycle can be found in the Administration area of the OCR website. OCR’s Admin overview is available on the OCR website at https://www.ocr.org.uk/administration 4a. Pre-assessment Estimated entries Estimated entries are your best projection of the should be submitted to OCR by the specified number of students who will be entered for a deadline. They are free and do not commit qualification in a particular series. Estimated entries your centre in any way. Final entries Final entries provide OCR with detailed data for Final entries must be submitted to OCR by the each student, showing each assessment to be taken. published deadlines or late entry fees will apply. It is essential that you use the correct entry code, considering the relevant entry rules and ensuring All students taking a GCSE (9–1) in Computer that you choose the entry option for the moderation Science must be entered for the following entry you intend to use. option. Entry option Components Entry code Title Code Title Assessment type J277 Computer 01 Computer systems External assessment Science 02 Computational thinking, External assessment algorithms and programming Collecting evidence of student performance to ensure resilience in the qualifications system Regulators have published guidance on collecting For more detailed information on collecting evidence evidence of student performance as part of long-term of student performance please visit our website at: contingency arrangements to improve the resilience https://www.ocr.org.uk/administration/general- of the qualifications system. You should review and qualifications/assessment/ consider this guidance when delivering this qualification to students at your centre. Version 3.0 © Cambridge OCR 2026 36 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science 4b. Special consideration Special consideration is a post-assessment Detailed information about eligibility for special adjustment to marks or grades to reflect temporary consideration can be found in the JCQ publication injury, illness or other indisposition at the time the A guide to the special consideration process. 4c. External assessment arrangements Regulations governing examination arrangements are Students are not permitted to use a calculator in contained in the JCQ publication Instructions for either of the externally assessed components. conducting examinations. Head of Centre Annual Declaration The Head of Centre is required to provide a Any failure by a centre to provide the Head of Centre declaration to the JCQ as part of the annual NCN Annual Declaration will result in your centre status update, conducted in the autumn term, to confirm being suspended and could lead to the withdrawal of that the centre is meeting all of the requirements our approval for you to operate as a centre. detailed in the specification. Private candidates Private candidates may enter for OCR assessments. Private candidates need to contact OCR approved centres to establish whether they are prepared to A private candidate is someone who pursues a course host them as a private candidate. The centre may of study independently but takes an examination or charge for this facility and OCR recommends that the private candidate may be a part-time student, someone taking a distance learning course, or Further guidance for private candidates may be found someone being tutored privately. They must be based on the OCR website: http://www.ocr.org.uk in the UK. Version 3.0 © Cambridge OCR 2026 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science 37 4d. Practical Programming skills administration requirements It is a requirement for all centres to complete and The Practical Programming Statement can be submit a Practical Programming Statement for each downloaded from our website at www.ocr.org.uk year in which students are entered for a GCSE (9–1) in Computer Science. Any failure to submit to OCR a Practical Programming Statement in a timely manner may result in a By signing the statement, your centre is confirming malpractice/maladministration investigation. that it has given all students the opportunity to undertake a programming task or tasks during their course of study, as outlined in Section 2d. 4e. Results and certificates Grade scale GCSE (9–1) qualifications are graded on the scale: 9–1, Only subjects in which grades 9 to 1 are attained will where 9 is the highest. Students who fail to reach the be recorded on certificates. minimum standard of 1 will be Unclassified (U). Results Results are released to centres and students for The following supporting information will be available: information and to allow any queries to be resolved • raw mark grade boundaries for each before certificates are issued. component. Centres will have access to the following results Until certificates are issued, results are deemed to be information for each student: provisional and may be subject to amendment. • the grade for the qualification • the raw mark for each component. Version 3.0 © Cambridge OCR 2026 38 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science 4f. Post-results services A number of post-results services are available: • Review of results – If you are not happy with • Access to scripts – Centres can request access the outcome of a student’s results, centres may to marked scripts. submit a review of results. • Missing and incomplete results – This service should be used if an individual subject result for a student is missing, or the student has been omitted entirely from the results supplied. 4g. Malpractice Any breach of the regulations for the conduct Detailed information on malpractice can be found in of examinations may constitute malpractice (which the JCQ publication Suspected Malpractice in includes maladministration) and must be reported to Examinations and Assessments: Policies and OCR as soon as it is detected. Procedures. Version 3.0 © Cambridge OCR 2026 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science 39 5 Appendices 5a. Grade descriptors Grade 8 To achieve grade 8 candidates will be able to: • demonstrate relevant and comprehensive knowledge and understanding of fundamental concepts and principles including digital systems and societal impacts • effectively apply fundamental concepts, principles and mathematical skills, using sustained analytical, logical and evaluative computational thinking, to a wide range of complex problems • develop and refine a complete solution that meets the requirements of a substantial problem. Grade 5 To achieve grade 5 candidates will be able to: • demonstrate mostly accurate and appropriate knowledge and understanding of fundamental concepts and principles including digital systems and societal impacts • appropriately apply fundamental concepts, principles and mathematical skills, using analytical, logical and evaluative computational thinking, to a range of problems • produce a working solution that meets most requirements of a substantial problem. Grade 2 To achieve grade 2 candidates will be able to: • demonstrate limited knowledge and understanding of fundamental concepts and principles including digital systems and societal impacts • apply fundamental concepts, principles and mathematical skills, using basic analytical and logical computational thinking, to straightforward problems with limited accuracy • produce a partially working solution that meets some requirements of a substantial problem. Version 3.0 © Cambridge OCR 2026 40 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science 5b. Overlap with other qualifications The knowledge, understanding and skills that distinct and have very little overlap with other are developed throughout this qualification are qualifications. 5c. Accessibility Reasonable adjustments and access arrangements Detailed information about eligibility for access allow students with special educational needs, arrangements can be found in the JCQ Access disabilities or temporary injuries to access the Arrangements and Reasonable Adjustments. without changing the demands of the assessment. The GCSE (9–1) qualification and subject criteria have Applications for these should be made before the been reviewed in order to identify any feature which examination series. could disadvantage students who share a protected characteristic as defined by the Equality Act 2010. All reasonable steps have been taken to minimise any such disadvantage. 5d. Mathematical skills requirement In the context of Assessment Objective 2, ‘apply’ means using knowledge and understanding in a particular context or contexts. It includes both practical and theoretical contexts, and the use of computing-related mathematics within those contexts. Version 3.0 © Cambridge OCR 2026 Cambridge OCR Level 1/Level 2 GCSE (9-1) in Computer Science 41 6 Summary of updates This specification is an updated version of the J276 GCSE (9–1) Computer Science specification to meet Ofqual requirements introduced for first assessment 2022. All exam boards offering GCSE Computer Science have to assess Practical Programming skills in the external examination from 2022 onwards. We have summarised the key changes between our J276 and J277 specifications on the next page. J277: Summary of updates Date Version Section Title of section Change June 2020 2 2b - 1.2.3, 1.2.4, Content of Computer Based on feedback 1.3.1, 1.5.1 systems (J277/01) received, we have updated our guidance to provide 2c - 2.1.3, 2.2.3, Content of Computational additional support and",
+    "spec_version": "Current",
+    "parent_code": "2.5",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Computer Science",
+    "qualification_level": "AS_LEVEL",
+    "code": "Practical Programming skills are assessed by\nexamination in Component 2, Section B.",
+    "description": "See sections 3a and 3b of the specification for more information.",
+    "spec_version": "Current",
+    "parent_code": null,
+    "is_active": true
+  }
+]

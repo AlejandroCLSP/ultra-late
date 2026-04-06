@@ -1,0 +1,645 @@
+/*
+ * print.css — A4 print layout for UK exam papers
+ *
+ * This stylesheet is the canonical source of truth for exam paper layout.
+ * It is used by:
+ *   - Playwright headless Chromium (PDF export, all formats)
+ *   - screen.css extends/overrides these rules for the browser preview
+ *
+ * A4 dimensions: 210mm × 297mm
+ * Margins: 2cm on all sides (configurable via @page margin)
+ * Body font: Helvetica Neue / Arial, 11pt (UK board standard)
+ */
+
+/* =========================================================================
+   @page rules — A4 with 2cm margins
+   ========================================================================= */
+
+@page {
+  size: A4 portrait;
+  margin: 2cm 2cm 2.5cm 2cm; /* extra bottom for page footer */
+
+  /* Page number footer — supported in Chromium print */
+  @bottom-center {
+    content: counter(page) " of " counter(pages);
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 9pt;
+    color: #555;
+  }
+}
+
+@page :first {
+  /* Cover page — no page number in footer */
+  @bottom-center {
+    content: none;
+  }
+}
+
+/* =========================================================================
+   Reset & base typography
+   ========================================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 11pt;
+  line-height: 1.45;
+  color: #000;
+  background: #fff;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* =========================================================================
+   Paper wrapper — each A4 page is a .page div
+   ========================================================================= */
+
+.paper-wrapper {
+  width: 100%;
+}
+
+.page {
+  width: 210mm;
+  min-height: 297mm;
+  position: relative;
+  break-before: page;
+  break-inside: avoid;
+  page-break-before: always;
+  page-break-inside: avoid;
+}
+
+.page:first-child {
+  break-before: auto;
+  page-break-before: auto;
+}
+
+/* =========================================================================
+   Cover page
+   ========================================================================= */
+
+.cover-page {
+  display: flex;
+  flex-direction: column;
+  width: 210mm;
+  min-height: 297mm;
+  break-after: page;
+  page-break-after: always;
+}
+
+.cover-page .cover-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid #000;
+  padding-bottom: 8pt;
+  margin-bottom: 16pt;
+}
+
+.cover-page .institution-name {
+  font-size: 13pt;
+  font-weight: 700;
+}
+
+.cover-page .board-logo {
+  max-height: 40pt;
+  object-fit: contain;
+}
+
+.cover-page .paper-title {
+  font-size: 20pt;
+  font-weight: 700;
+  margin-top: 24pt;
+  margin-bottom: 8pt;
+}
+
+.cover-page .paper-subtitle {
+  font-size: 13pt;
+  margin-bottom: 4pt;
+}
+
+.cover-page .paper-meta-grid {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4pt 12pt;
+  margin-top: 16pt;
+  font-size: 11pt;
+}
+
+.cover-page .meta-label {
+  font-weight: 600;
+}
+
+.cover-page .candidate-box {
+  border: 1px solid #000;
+  padding: 10pt 14pt;
+  margin-top: 24pt;
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 10pt 20pt;
+}
+
+.cover-page .candidate-field-label {
+  font-size: 10pt;
+  font-weight: 600;
+  padding-top: 3pt;
+}
+
+.cover-page .candidate-field-line {
+  border-bottom: 1px solid #000;
+  height: 18pt;
+}
+
+.cover-page .instructions-box {
+  border: 1px solid #000;
+  padding: 10pt 14pt;
+  margin-top: 20pt;
+  font-size: 10pt;
+}
+
+.cover-page .instructions-title {
+  font-weight: 700;
+  margin-bottom: 6pt;
+  font-size: 11pt;
+}
+
+.cover-page .instructions-box ul {
+  padding-left: 16pt;
+}
+
+.cover-page .instructions-box li {
+  margin-bottom: 3pt;
+}
+
+/* =========================================================================
+   Section headers
+   ========================================================================= */
+
+.section-header {
+  border-top: 2px solid #000;
+  margin-top: 18pt;
+  padding-top: 8pt;
+  margin-bottom: 12pt;
+  break-before: auto;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.section-header:first-of-type {
+  border-top: none;
+  margin-top: 4pt;
+}
+
+.section-title {
+  font-size: 13pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.section-marks {
+  font-size: 10pt;
+  color: #333;
+  margin-top: 2pt;
+}
+
+.section-instructions {
+  font-size: 10pt;
+  margin-top: 6pt;
+  font-style: italic;
+}
+
+.section-type-descriptor {
+  font-size: 10pt;
+  margin-top: 4pt;
+}
+
+/* =========================================================================
+   Question container
+   ========================================================================= */
+
+.question {
+  margin-bottom: 16pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* Multi-part group must stay together */
+.question-group {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.question-number-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 6pt;
+}
+
+.question-number {
+  font-size: 12pt;
+  font-weight: 700;
+  min-width: 28pt;
+}
+
+.question-marks {
+  font-size: 9pt;
+  color: #333;
+  white-space: nowrap;
+  margin-left: auto;
+  padding-left: 8pt;
+}
+
+.question-marks::before {
+  content: "[";
+}
+.question-marks::after {
+  content: " marks]";
+}
+
+.question-stem {
+  font-size: 11pt;
+  line-height: 1.5;
+  margin-bottom: 8pt;
+}
+
+/* =========================================================================
+   Question type: MCQ
+   ========================================================================= */
+
+.mcq-options {
+  list-style: none;
+  margin-left: 8pt;
+  margin-top: 4pt;
+}
+
+.mcq-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 8pt;
+  margin-bottom: 5pt;
+}
+
+.mcq-option-letter {
+  font-weight: 700;
+  min-width: 14pt;
+}
+
+.mcq-option-circle {
+  display: inline-block;
+  width: 10pt;
+  height: 10pt;
+  border-radius: 50%;
+  border: 1px solid #000;
+  vertical-align: middle;
+  flex-shrink: 0;
+  margin-top: 1pt;
+}
+
+/* =========================================================================
+   Question type: Structured sub-parts
+   ========================================================================= */
+
+.sub-parts {
+  margin-left: 14pt;
+}
+
+.sub-part {
+  margin-bottom: 10pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.sub-part-label {
+  font-weight: 600;
+  display: inline;
+}
+
+.sub-part-stem {
+  display: inline;
+  margin-left: 4pt;
+}
+
+/* =========================================================================
+   Answer spaces
+   ========================================================================= */
+
+/* Ruled lines — one per line */
+.answer-lines {
+  margin-top: 6pt;
+  margin-bottom: 4pt;
+}
+
+.answer-line {
+  display: block;
+  height: 22pt;  /* ~7.8mm per ruled line — standard UK exam ruling */
+  border-bottom: 0.5pt solid #999;
+  width: 100%;
+  margin-bottom: 0;
+}
+
+/* Calculation working area — boxed grid */
+.answer-grid {
+  margin-top: 8pt;
+  border: 0.75pt solid #333;
+  background-image:
+    linear-gradient(to right, #ddd 0.5pt, transparent 0.5pt),
+    linear-gradient(to bottom, #ddd 0.5pt, transparent 0.5pt);
+  background-size: 5mm 5mm;
+  width: 100%;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* Diagram annotation space */
+.annotation-space {
+  margin-top: 8pt;
+  border: 0.5pt solid #ccc;
+  width: 100%;
+  /* half-page: ~128mm; full-page: ~257mm (accounting for margins) */
+}
+
+.annotation-space.half-page {
+  height: 128mm;
+}
+
+.annotation-space.full-page {
+  height: 240mm;
+}
+
+.annotation-space.quarter-page {
+  height: 64mm;
+}
+
+/* Extended writing space — full ruled page */
+.answer-extended {
+  margin-top: 8pt;
+  width: 100%;
+}
+
+/* =========================================================================
+   Images and diagrams
+   ========================================================================= */
+
+.question-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 8pt 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.question-figure {
+  break-inside: avoid;
+  page-break-inside: avoid;
+  margin: 8pt 0;
+  text-align: center;
+}
+
+.question-figure figcaption {
+  font-size: 9pt;
+  color: #555;
+  margin-top: 4pt;
+}
+
+/* =========================================================================
+   Equations (KaTeX output)
+   ========================================================================= */
+
+.katex-display {
+  margin: 8pt 0;
+  overflow: hidden;
+}
+
+.katex {
+  font-size: 1em;
+}
+
+/* =========================================================================
+   Tables (data response questions)
+   ========================================================================= */
+
+.question-table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 8pt 0;
+  font-size: 10pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.question-table th,
+.question-table td {
+  border: 0.75pt solid #000;
+  padding: 4pt 6pt;
+  text-align: left;
+}
+
+.question-table th {
+  background-color: #f0f0f0;
+  font-weight: 700;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* =========================================================================
+   Extra working space pages
+   ========================================================================= */
+
+.extra-space-page {
+  break-before: page;
+  page-break-before: always;
+  break-inside: avoid;
+}
+
+.extra-space-header {
+  font-size: 11pt;
+  font-weight: 600;
+  margin-bottom: 10pt;
+  border-bottom: 1pt solid #ccc;
+  padding-bottom: 4pt;
+}
+
+/* =========================================================================
+   Transitional page ("The next page contains the mark scheme")
+   ========================================================================= */
+
+.transitional-page {
+  break-before: page;
+  page-break-before: always;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 297mm;
+  width: 210mm;
+}
+
+.transitional-text {
+  font-size: 14pt;
+  font-weight: 600;
+  text-align: center;
+  color: #222;
+}
+
+/* =========================================================================
+   Mark scheme pages
+   ========================================================================= */
+
+.mark-scheme-page {
+  break-before: page;
+  page-break-before: always;
+}
+
+.mark-scheme-header {
+  font-size: 16pt;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20pt;
+  border-bottom: 2pt solid #000;
+  padding-bottom: 10pt;
+}
+
+.mark-scheme-question {
+  margin-bottom: 14pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.mark-scheme-question-number {
+  font-size: 11pt;
+  font-weight: 700;
+  margin-bottom: 4pt;
+}
+
+.mark-scheme-points {
+  margin-left: 12pt;
+}
+
+.mark-scheme-point {
+  display: flex;
+  gap: 8pt;
+  margin-bottom: 4pt;
+  font-size: 10.5pt;
+  align-items: flex-start;
+}
+
+.mark-scheme-bullet {
+  color: #333;
+  flex-shrink: 0;
+}
+
+.mark-scheme-allocation {
+  font-size: 9pt;
+  color: #555;
+  white-space: nowrap;
+  margin-left: auto;
+  padding-left: 8pt;
+}
+
+.mark-scheme-level-table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 6pt 0;
+  font-size: 10pt;
+}
+
+.mark-scheme-level-table th,
+.mark-scheme-level-table td {
+  border: 0.75pt solid #000;
+  padding: 4pt 6pt;
+  vertical-align: top;
+}
+
+.mark-scheme-level-table th {
+  font-weight: 700;
+  background-color: #f0f0f0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* =========================================================================
+   Watermark overlay (CSS-based, no PDF post-processing needed)
+   ========================================================================= */
+
+.watermark {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-45deg);
+  font-size: 72pt;
+  font-weight: 900;
+  color: rgba(180, 180, 180, 0.18);
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 9999;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  user-select: none;
+}
+
+/* =========================================================================
+   Reference supplement / appendix
+   ========================================================================= */
+
+.appendix-page {
+  break-before: page;
+  page-break-before: always;
+}
+
+.appendix-header {
+  font-size: 13pt;
+  font-weight: 700;
+  border-bottom: 2pt solid #000;
+  padding-bottom: 6pt;
+  margin-bottom: 14pt;
+}
+
+/* =========================================================================
+   Utilities
+   ========================================================================= */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.no-break {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.break-before {
+  break-before: page;
+  page-break-before: always;
+}
+
+/* =========================================================================
+   Interleaved export: question + mark scheme alternating
+   ========================================================================= */
+
+.interleaved-ms-page {
+  break-before: page;
+  page-break-before: always;
+  border-top: 2pt dashed #aaa;
+  padding-top: 8pt;
+}
+
+.interleaved-ms-label {
+  font-size: 9pt;
+  color: #666;
+  font-style: italic;
+  margin-bottom: 8pt;
+}

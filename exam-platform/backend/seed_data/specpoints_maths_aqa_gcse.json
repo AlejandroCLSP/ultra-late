@@ -1,0 +1,272 @@
+[
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "1.1",
+    "description": "Why choose AQA for GCSE Mathematics 5",
+    "spec_version": "PreReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "1.2",
+    "description": "Support and resources to help you teach 5 2 Specification at a glance 8 3 Subject content 9",
+    "spec_version": "PreReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.1",
+    "description": "Number 10",
+    "spec_version": "PreReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.2",
+    "description": "Algebra 14",
+    "spec_version": "PreReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.3",
+    "description": "Ratio, proportion and rates of change 21",
+    "spec_version": "PreReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.4",
+    "description": "Geometry and measures 25",
+    "spec_version": "PreReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.5",
+    "description": "Probability 32",
+    "spec_version": "PreReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.6",
+    "description": "Statistics 35 4 Scheme of assessment 37",
+    "spec_version": "PreReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "5.1",
+    "description": "Entries and codes 40",
+    "spec_version": "PreReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "5.2",
+    "description": "Overlaps with other qualifications 40",
+    "spec_version": "PreReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "5.3",
+    "description": "Awarding grades and reporting results 40",
+    "spec_version": "PreReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "5.4",
+    "description": "Re-sits and shelf life 41",
+    "spec_version": "PreReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "5.5",
+    "description": "Previous learning and prerequisites 41",
+    "spec_version": "PreReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "5.6",
+    "description": "Access to assessment: diversity and inclusion 41",
+    "spec_version": "PreReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "5.7",
+    "description": "Working with AQA for the first time 42",
+    "spec_version": "PreReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "5.8",
+    "description": "Private candidates 42",
+    "spec_version": "PreReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "5.9",
+    "description": "Materials for use in the examination 42 6 Appendix: mathematical formulae 43 Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration 3 Are you using the latest version of these specifications? • You will always find the most up-to-date version of this specification on our website at aqa.org.uk/8300 • We will write to you if there are significant changes to this specification. 4 Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration GCSE Mathematics (8300). For exams in May/June 2017 onwards. Version 1.0 1 Introduction",
+    "spec_version": "PreReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.1.1",
+    "description": "Structure and calculation Basic foundation content Additional foundation Higher content only content order positive and negative integers, decimals and fractions use the symbols =, ≠, <, >, ≤, ≥ Notes: including use of a number line. See also A22 Basic foundation content Additional foundation Higher content only content apply the four operations, including formal written methods, to integers, decimals and simple fractions (proper and improper), and mixed numbers – all both positive and negative understand and use place value (eg when working with very large or very small numbers, and when calculating with decimals) Notes: including questions set in context. Knowledge and understanding of terms used in household finance, for example profit, loss, cost price, selling price, debit, credit, balance, income tax, VAT and interest rate. See also R9 10 Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration GCSE Mathematics (8300). For exams in May/June 2017 onwards. Version 1.0 Basic foundation content Additional foundation Higher content only content recognise and use relationships between operations, including inverse operations (eg cancellation to simplify calculations and expressions) use conventional notation for priority of operations, including brackets, powers, roots and reciprocals Basic foundation content Additional foundation Higher content only content use the concepts and vocabulary of prime numbers, factors (divisors), multiples, common factors, common multiples, highest common factor, lowest common multiple, prime factorisation, including using product notation and the unique factorisation theorem Notes: prime factor decomposition including product of prime factors written in index form. Basic foundation content Additional foundation Higher content only content apply systematic listing including use of the product rule strategies for counting Notes: including using lists, tables and diagrams. Basic foundation content Additional foundation Higher content only content use positive integer powers and estimate powers and roots of any associated real roots (square, given positive number cube and higher), recognise powers of 2, 3, 4, 5 Notes: including square numbers up to 15×15 Students should know that 1000 = 103 and 1 million = 106 Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration 11 Basic foundation content Additional foundation Higher content only content calculate with roots, and with calculate with fractional indices integer indices Basic foundation content Additional foundation Higher content only content calculate exactly with fractions calculate exactly with calculate exactly with surds multiples of simplify surd expressions involving  squares (eg 12 = 4×3 = 4× 3 = 2 3 ) and rationalise denominators Notes: see also G17 and G18 Basic foundation content Additional foundation Higher content only content calculate with and interpret standard form A × 10n, where 1 A < 10 and n is an integer Not≤es: with and without a calculator. Interpret calculator displays.",
+    "spec_version": "PreReform2017",
+    "parent_code": "3.1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.1.2",
+    "description": "Fractions, decimals and percentages Basic foundation content Additional foundation Higher content only content work interchangeably with change recurring decimals into terminating decimals and their their corresponding fractions and corresponding fractions (such as vice versa 7 3",
+    "spec_version": "PreReform2017",
+    "parent_code": "3.1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.1.3",
+    "description": "Measures and accuracy Basic foundation content Additional foundation Higher content only content use standard units of mass, length, time, money and other measures (including standard compound measures) using decimal quantities where appropriate Notes: know and use metric conversion factors for length, area, volume and capacity. Imperial/metric conversions will be given in the question. Basic foundation content Additional foundation Higher content only content estimate answers check calculations using approximation and estimation, including answers obtained using technology Notes: including evaluation of results obtained. See also N15 Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration 13 Basic foundation content Additional foundation Higher content only content round numbers and measures use inequality notation to to an appropriate degree of specify simple error intervals accuracy (eg to a specified due to truncation or rounding number of decimal places or significant figures) Notes: including appropriate rounding for questions set in context. Students should know not to round values during intermediate steps of a calculation. See also N14 Basic foundation content Additional foundation Higher content only content apply and interpret limits of including upper and lower bounds accuracy",
+    "spec_version": "PreReform2017",
+    "parent_code": "3.1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.2.1",
+    "description": "Notation, vocabulary and manipulation Basic foundation content Additional foundation Higher content only content • use and interpret algebraic notation, including: • ab in place of a×b • 3y in place of y+ y+ y and 3× y • a2 in place of a×a, a3 in place of a×a×a, a2b in place of a×a×b • in place of a÷b • coefficients written as fractions rather than as decimals • brackets Notes: it is expected that answers will be given in their simplest form without an explicit instruction to do so. 14 Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration GCSE Mathematics (8300). For exams in May/June 2017 onwards. Version 1.0 Basic foundation content Additional foundation Higher content only content substitute numerical values into formulae and expressions, including scientific formulae Notes: unfamiliar formulae will be given in the question. See the Appendix for a full list of the prescribed formulae. See also A5 Basic foundation content Additional foundation Higher content only content understand and use the to include identities concepts and vocabulary of expressions, equations, formulae, inequalities, terms and factors Notes: this will be implicitly and explicitly assessed. Basic foundation content Additional foundation Higher content only content simplify and manipulate simplify and manipulate simplify and manipulate algebraic algebraic expressions by: algebraic expressions expressions (including those (including those involving involving surds and algebraic surds) by: fractions) by: • collecting like terms • multiplying a single term over a bracket • taking out common factors • simplifying expressions involving sums, products and powers, including the laws of indices • expanding products of • expanding products of two or two binomials more binomials • factorising quadratic • factorising quadratic expressions of the form expressions of the form x2+bx+c, including the ax2+bx+c difference of two squares Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration 15 Basic foundation content Additional foundation Higher content only content understand and use standard mathematical formulae rearrange formulae to change the subject Notes: including use of formulae from other subjects in words and using symbols. See the Appendix for a full list of the prescribed formulae. See also A2 Basic foundation content Additional foundation Higher content only content know the difference between an equation and an identity argue mathematically to to include proofs show algebraic expressions are equivalent, and use algebra to support and construct arguments Basic foundation content Additional foundation Higher content only content where appropriate, interpret interpret the reverse process as the simple expressions as functions ‘inverse function’ with inputs and outputs interpret the succession of two functions as a ‘composite function’ Notes: understanding and use of f x , fg x and f 1 x notation is expected at Higher tier.",
+    "spec_version": "PreReform2017",
+    "parent_code": "3.2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.2.2",
+    "description": "Graphs Basic foundation content Additional foundation Higher content only content work with coordinates in all four quadrants 16 Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration GCSE Mathematics (8300). For exams in May/June 2017 onwards. Version 1.0 Basic foundation content Additional foundation Higher content only content plot graphs of equations that use the formy = mx+c to use the form y = mx+c to identify correspond to straight-line identify parallel lines perpendicular lines graphs in the coordinate plane find the equation of the line through two given points, or through one point with a given gradient Basic foundation content Additional foundation Higher content only content identify and interpret gradients and intercepts of linear functions graphically and algebraically Basic foundation content Additional foundation Higher content only content identify and interpret roots, intercepts and turning points of quadratic functions graphically deduce roots algebraically deduce turning points by completing the square Notes: including the symmetrical property of a quadratic. See also A18 Basic foundation content Additional foundation Higher content only content recognise, sketch and interpret including simple cubic including exponential functions graphs of linear functions and functions and the reciprocal y = kx for positive values of k, and quadratic functions 1 the trigonometric functions (with function y = with x 0 arguments in degrees) y = sinx, ≠ y = cosx and y = tanx for angles of any size Notes: see also G21 Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration 17 Basic foundation content Additional foundation Higher content only content sketch translations and reflections of a given function Basic foundation content Additional foundation Higher content only content plot and interpret graphs, including reciprocal graphs including exponential graphs and graphs of non-standard functions in real contexts, to find approximate solutions to problems such as simple kinematic problems involving distance, speed and acceleration Notes: including problems requiring a graphical solution. See also A15 Basic foundation content Additional foundation Higher content only content calculate or estimate gradients of graphs and areas under graphs (including quadratic and other non- linear graphs), and interpret results in cases such as distance-time graphs, velocity-time graphs and graphs in financial contexts Notes: see also A14, R14 and R15 Basic foundation content Additional foundation Higher content only content recognise and use the equation of a circle with centre at the origin find the equation of a tangent to a circle at a given point 18 Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration GCSE Mathematics (8300). For exams in May/June 2017 onwards. Version 1.0",
+    "spec_version": "PreReform2017",
+    "parent_code": "3.2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.2.3",
+    "description": "Solving equations and inequalities Basic foundation content Additional foundation Higher content only content solve linear equations in one including those with the unknown algebraically unknown on both sides of the equation find approximate solutions using a graph Notes: including use of brackets. Basic foundation content Additional foundation Higher content only content solve quadratic equations including those that require algebraically by factorising rearrangement including completing the square and by using the quadratic formula find approximate solutions using a graph Notes: see also A11 Basic foundation content Additional foundation Higher content only content solve two simultaneous including linear/quadratic equations in two variables (linear/linear) algebraically find approximate solutions using a graph Basic foundation content Additional foundation Higher content only content find approximate solutions to equations numerically using iteration Notes: including the use of suffix notation in recursive formulae. Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration 19 Basic foundation content Additional foundation Higher content only content translate simple situations or procedures into algebraic expressions or formulae derive an equation (or two simultaneous equations), solve the equation(s) and interpret the solution Notes: including the solution of geometrical problems and problems set in context. Basic foundation content Additional foundation Higher content only content solve linear inequalities in solve linear inequalities in one one variable or two variable(s), and quadratic inequalities in one variable represent the solution set on represent the solution set on a a number line number line, using set notation and on a graph Notes: students should know the conventions of an open circle on a number line for a strict inequality and a closed circle for an included boundary. See also N1 In graphical work the convention of a dashed line for strict inequalities and a solid line for an included inequality will be required.",
+    "spec_version": "PreReform2017",
+    "parent_code": "3.2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.2.4",
+    "description": "Sequences Basic foundation content Additional foundation Higher content only content generate terms of a sequence from either a term-to-term or a position-to-term rule Notes: including from patterns and diagrams. 20 Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration GCSE Mathematics (8300). For exams in May/June 2017 onwards. Version 1.0 Basic foundation content Additional foundation Higher content only content recognise and use sequences including Fibonacci-type including other sequences of triangular, square and cube sequences, quadratic including where r is a surd numbers and simple arithmetic sequences, and simple progressions geometric progressions rn where n is an integer and r is a rational number > 0) Notes: other recursive sequences will be defined in the question. Basic foundation content Additional foundation Higher content only content deduce expressions to calculate including quadratic sequences the nth term of linear sequences",
+    "spec_version": "PreReform2017",
+    "parent_code": "3.2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.4.1",
+    "description": "Properties and constructions Basic foundation content Additional foundation Higher content only content use conventional terms and notations: points, lines, vertices, edges, planes, parallel lines, perpendicular lines, right angles, polygons, regular polygons and polygons with reflection and/or rotation symmetries use the standard conventions for labelling and referring to the sides and angles of triangles draw diagrams from written description Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration 25 Basic foundation content Additional foundation Higher content only content use the standard ruler and compass constructions (perpendicular bisector of a line segment, constructing a perpendicular to a given line from/at a given point, bisecting a given angle) use these to construct given figures and solve loci problems know that the perpendicular distance from a point to a line is the shortest distance to the line Notes: including constructing an angle of 60°. Basic foundation content Additional foundation Higher content only content apply the properties of angles at a point, angles at a point on a straight line, vertically opposite angles understand and use alternate and corresponding angles on parallel lines derive and use the sum of angles in a triangle (eg to deduce and use the angle sum in any polygon, and to derive properties of regular polygons) Notes: colloquial terms such as Z angles are not acceptable and should not be used. 26 Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration GCSE Mathematics (8300). For exams in May/June 2017 onwards. Version 1.0 Basic foundation content Additional foundation Higher content only content derive and apply the properties and definitions of: special types of quadrilaterals, including square, rectangle, parallelogram, trapezium, kite and rhombus and triangles and other plane figures using appropriate language Notes: including knowing names and properties of isosceles, equilateral, scalene, right-angled, acute- angled, obtuse-angled triangles. Including knowing names and using the polygons: pentagon, hexagon, octagon and decagon. Basic foundation content Additional foundation Higher content only content use the basic congruence criteria for triangles (SSS, Basic foundation content Additional foundation Higher content only content apply angle facts, triangle congruence, similarity and properties of quadrilaterals to conjecture and derive results about angles and sides, including Pythagoras’ theorem and the fact that the base angles of an isosceles triangle are equal, and use known results to obtain simple proofs Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration 27 Basic foundation content Additional foundation Higher content only content identify, describe and construct including fractional scale including negative scale factors congruent and similar shapes, factors including on coordinate axes, by considering rotation, reflection, translation and enlargement Basic foundation content Additional foundation Higher content only content describe the changes and invariance achieved by combinations of rotations, reflections and translations Notes: including using column vector notation for translations. See also G24 Basic foundation content Additional foundation Higher content only content identify and apply circle including: tangent, arc, definitions and properties, sector and segment including: centre, radius, chord, diameter, circumference Basic foundation content Additional foundation Higher content only content apply and prove the standard circle theorems concerning angles, radii, tangents and chords, and use them to prove related results Notes: including angle subtended by an arc at the centre is equal to twice the angle subtended at any point on the circumference, angle subtended at the circumference by a semicircle is 90°, angles in the same segment are equal, opposite angles in a cyclic quadrilateral sum to 180°, tangent at any point on a circle is perpendicular to the radius at that point, tangents from an external point are equal in length, the perpendicular from the centre to a chord bisects the chord, alternate segment theorem. 28 Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration GCSE Mathematics (8300). For exams in May/June 2017 onwards. Version 1.0 Basic foundation content Additional foundation Higher content only content solve geometrical problems on coordinate axes Basic foundation content Additional foundation Higher content only content identify properties of the faces, surfaces, edges and vertices of: cubes, cuboids, prisms, cylinders, pyramids, cones and spheres Basic foundation content Additional foundation Higher content only content interpret plans and elevations of construct and interpret plans 3D shapes and elevations of 3D shapes",
+    "spec_version": "PreReform2017",
+    "parent_code": "3.4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.4.2",
+    "description": "Mensuration and calculation Basic foundation content Additional foundation Higher content only content use standard units of measure and related concepts (length, area, volume/capacity, mass, time, money etc.) Basic foundation content Additional foundation Higher content only content measure line segments and angles in geometric figures, including interpreting maps and scale drawings and use of bearings Notes: including the eight compass point bearings and three-figure bearings. Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration 29 Basic foundation content Additional foundation Higher content only content know and apply formulae to calculate: area of triangles, parallelograms, trapezia; volume of cuboids and other right prisms (including cylinders) Basic foundation content Additional foundation Higher content only content know the formulae: surface area and volume of circumference of a circle = spheres, pyramids, cones 2 r = d and composite solids ea o f a circle = r2 calculate perimeters of 2D shapes, including circles areas of circles and composite shapes Notes: including frustums. Solutions in terms of may be asked for. See also N8, G18 Basic foundation content Additional foundation Higher content only content calculate arc lengths, angles and areas of sectors of circles Notes: see also N8, G17 Basic foundation content Additional foundation Higher content only content apply the concepts of including the relationships between congruence and similarity, lengths, areas and volumes in including the relationships similar figures between lengths in similar figures Notes: see also R12 30 Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration GCSE Mathematics (8300). For exams in May/June 2017 onwards. Version 1.0 Basic foundation content Additional foundation Higher content only content know the formulae for: Pythagoras’ theorem, a2+ b2 = c 2 and the trigonometric ratios, opposite sin = , hypotenuse adjacent cos  = hypotenuse and opposite tan =  adjacent apply them to find angles apply them to find angles and and lengths in right-angled lengths in right-angled triangles triangles in two dimensional and, where possible, general figures triangles in two and three dimensional figures Notes: see also R12 Basic foundation content Additional foundation Higher content only content know the exact values of sin and cos for = 0°, 30°, 45° , 60° and 90°    know the exact value of tan for = 0°, 30°, 45° , 60° Notes: see also A12  Basic foundation content Additional foundation Higher content only content know and apply the sine rule, a b c = = sinA sinB sinC and cosine rule, a2 = b2+c2 2bccosA to find unknown lengths and angles Visit aqa.org.uk/8300 for the most up-to-date specifications, resources, support and administration 31 Basic foundation content Additional foundation Higher content only content know and apply Area = absinC to calculate the area, sides or angles of any triangle",
+    "spec_version": "PreReform2017",
+    "parent_code": "3.4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "GCSE",
+    "code": "3.4.3",
+    "description": "Vectors Basic foundation content Additional foundation Higher content only content describe translations as 2D vectors Notes: see also G8 Basic foundation content Additional foundation Higher content only content apply addition and use vectors to construct geometric subtraction of vectors, arguments and proofs multiplication of vectors by a scalar, and diagrammatic and column representations of vectors",
+    "spec_version": "PreReform2017",
+    "parent_code": "3.4",
+    "is_active": true
+  }
+]

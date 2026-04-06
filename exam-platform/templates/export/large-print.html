@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<!--
+  large-print.html — Large Print accessibility variant of the exam paper template.
+
+  This template extends the standard paper.html layout with UK exam accessibility
+  modifications as per the Joint Council for Qualifications (JCQ) guidelines for
+  large print modified papers.
+
+  Accessibility modifications applied:
+    - Font size: 18pt minimum (standard is 11-12pt)
+    - Line spacing: 1.5 minimum (standard is 1.45)
+    - Margins: 2.5cm (standard is 2cm)
+    - Answer space: proportionally enlarged
+    - Images: scaled proportionally (max-width 100%)
+    - Text alignment: left-aligned only (no justified text)
+    - Question numbers: bold
+    - MCQ options: enlarged spacing and text
+
+  Template variables (same as paper.html plus):
+    {{ large_print }}      — bool: always True in this template
+-->
+<html lang="en" class="large-print">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ paper.title | default('Exam Paper') }} — Large Print</title>
+
+  <!-- KaTeX: local files only (Playwright PDF mode) -->
+  <link rel="stylesheet"
+        href="{{ base_url | default('') }}/static/katex/katex.min.css">
+
+  <!-- Base print layout -->
+  <link rel="stylesheet" href="{{ base_url | default('') }}/static/export/styles/print.css">
+
+  <!-- Large print accessibility overrides (applied after print.css) -->
+  <link rel="stylesheet" href="{{ base_url | default('') }}/static/export/styles/large-print.css">
+
+  <!-- Inline overrides to ensure specificity over print.css -->
+  <style>
+    /* Belt-and-braces: these override any print.css rules that have higher
+       specificity. The large-print.css file contains the full ruleset; these
+       inline rules are a safety net for Playwright's CSS cascade. */
+    html, body {
+      font-size: 18pt !important;
+      line-height: 1.5 !important;
+      text-align: left !important;
+    }
+    @page {
+      margin: 2.5cm !important;
+    }
+  </style>
+</head>
+<body class="large-print-body">
+
+{% if paper.watermark_text %}
+<div class="watermark" aria-hidden="true">{{ paper.watermark_text }}</div>
+{% endif %}
+
+<div class="paper-wrapper large-print-wrapper" id="paper-wrapper">
+
+  {# ===================================================================== #}
+  {# COVER PAGE                                                            #}
+  {# ===================================================================== #}
+  <div class="cover-page page" id="page-cover">
+
+    <!-- Large print accessibility notice (prominent, required by JCQ) -->
+    <div class="large-print-notice" role="note">
+      LARGE PRINT — 18 Point
+    </div>
+
+    <div class="cover-header">
+      <div>
+        {% if paper.cover_page_config and paper.cover_page_config.institution_name %}
+        <div class="institution-name">{{ paper.cover_page_config.institution_name }}</div>
+        {% endif %}
+        {% if paper.cover_page_config and paper.cover_page_config.institution_logo_url %}
+        <img class="board-logo"
+             src="{{ paper.cover_page_config.institution_logo_url }}"
+             alt="Institution logo">
+        {% endif %}
+      </div>
+      {% if paper.cover_page_config and paper.cover_page_config.board_logo_url %}
+      <img class="board-logo"
+           src="{{ paper.cover_page_config.board_logo_url }}"
+           alt="Exam board logo">
+      {% endif %}
+    </div>
+
+    <div class="paper-title">{{ paper.title }}</div>
+
+    {% if paper.subject %}
+    <div class="paper-subtitle">{{ paper.subject }}
+      {% if paper.qualification_level %} — {{ paper.qualification_level }}{% endif %}
+      {% if paper.tier %} ({{ paper.tier }}){% endif %}
+    </div>
+    {% endif %}
+
+    <div class="paper-meta-grid">
+      {% if paper.date %}
+      <span class="meta-label">Date:</span>
+      <span>{{ paper.date }}</span>
+      {% endif %}
+
+      {% if paper.duration_minutes %}
+      <span class="meta-label">Time Allowed:</span>
+      <span>{{ paper.duration_minutes }} minutes</span>
+      {% endif %}
+
+      <span class="meta-label">Total Marks:</span>
+      <span>{{ paper.total_marks }}</span>
+
+      {% if paper.board_attribution %}
+      <span class="meta-label">Prepared by:</span>
+      <span>{{ paper.board_attribution }}</span>
+      {% endif %}
+    </div>
+
+    {# Candidate details box #}
+    {% set cfg = paper.cover_page_config or {} %}
+    {% if cfg.show_candidate_box is not defined or cfg.show_candidate_box %}
+    <div class="candidate-box">
+      {% if cfg.show_name is not defined or cfg.show_name %}
+      <span class="candidate-field-label">Name:</span>
+      <div class="candidate-field-line large-print-field-line"></div>
+      {% endif %}
+
+      {% if cfg.show_candidate_number is not defined or cfg.show_candidate_number %}
+      <span class="candidate-field-label">Candidate Number:</span>
+      <div class="candidate-field-line large-print-field-line"></div>
+      {% endif %}
+
+      {% if cfg.show_centre_number is not defined or cfg.show_centre_number %}
+      <span class="candidate-field-label">Centre Number:</span>
+      <div class="candidate-field-line large-print-field-line"></div>
+      {% endif %}
+    </div>
+    {% endif %}
+
+    {% if paper.instructions %}
+    <div class="instructions">
+      <strong>Instructions</strong>
+      <p>{{ paper.instructions }}</p>
+    </div>
+    {% endif %}
+
+  </div><!-- /cover-page -->
+
+  {# ===================================================================== #}
+  {# QUESTION PAGES                                                        #}
+  {# ===================================================================== #}
+
+  {% set ns = namespace(question_num=0) %}
+  {% for section in sections %}
+
+  {# Section header #}
+  {% if section.title %}
+  <div class="section-header large-print-section-header">
+    <h2>{{ section.title }}</h2>
+    {% if section.instructions %}
+    <p class="section-instructions">{{ section.instructions }}</p>
+    {% endif %}
+  </div>
+  {% endif %}
+
+  {# Questions #}
+  {% for pq in section.questions %}
+  {% set ns.question_num = ns.question_num + 1 %}
+  {% set q = pq.question %}
+  {% set marks = pq.custom_marks if pq.custom_marks is not none else q.marks %}
+
+  <div class="question-block large-print-question" id="q-{{ ns.question_num }}"
+       data-question-num="{{ ns.question_num }}"
+       data-marks="{{ marks }}"
+       data-question-type="{{ q.question_type }}">
+
+    <!-- Question number and marks (bold per accessibility spec) -->
+    <div class="question-header large-print-question-header">
+      <strong class="question-num large-print-question-num">{{ ns.question_num }}</strong>
+      <span class="question-marks">[{{ marks }} mark{% if marks != 1 %}s{% endif %}]</span>
+    </div>
+
+    <!-- Question body -->
+    <div class="question-body large-print-question-body">
+      {{ q.question_text | safe }}
+    </div>
+
+    {# Images — scaled proportionally #}
+    {% if q.images %}
+    <div class="question-images large-print-images">
+      {% for img in q.images %}
+      <figure class="question-figure large-print-figure">
+        <img src="{{ base_url }}/api/images/questions/{{ q.id }}/{{ img.id }}"
+             alt="{{ img.alt_text | default('Figure ' ~ loop.index) }}"
+             class="large-print-img">
+        {% if img.caption %}
+        <figcaption class="large-print-caption">{{ img.caption }}</figcaption>
+        {% endif %}
+      </figure>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    {# Answer space — proportionally enlarged for large print #}
+    {% set answer_override = pq.answer_space_override %}
+
+    {% if q.question_type == "MCQ" %}
+    <!-- MCQ: enlarged option spacing -->
+    <div class="mcq-options large-print-mcq-options" role="list">
+      {% if q.mcq_options %}
+      {% for opt in q.mcq_options %}
+      <div class="mcq-option large-print-mcq-option" role="listitem">
+        <span class="mcq-letter large-print-mcq-letter">{{ "ABCDE"[loop.index0] }}</span>
+        <span class="mcq-text">{{ opt }}</span>
+      </div>
+      {% endfor %}
+      {% endif %}
+    </div>
+
+    {% elif q.question_type == "Calculation" %}
+    <!-- Calculation: boxed grid, enlarged -->
+    <div class="answer-space calculation-space large-print-calc-space" aria-label="Answer space"></div>
+
+    {% else %}
+    <!-- Structured / Extended Writing: ruled lines, enlarged height -->
+    {% set line_count = (marks * 8) | int %}  {# 8 lines/mark for large print (vs 6 standard) #}
+    {% set line_count = [line_count, 6] | max %}
+    <div class="answer-space ruled-space large-print-ruled-space"
+         data-lines="{{ line_count }}"
+         aria-label="Answer space, approximately {{ line_count }} lines">
+      {% for _ in range(line_count) %}
+      <div class="answer-line large-print-answer-line"></div>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    {# Sub-questions #}
+    {% if q.sub_questions %}
+    <div class="sub-questions large-print-sub-questions">
+      {% for sq in q.sub_questions %}
+      {% set sq_marks = sq.marks | default(1) %}
+      <div class="sub-question large-print-sub-question">
+        <div class="sub-question-header large-print-question-header">
+          <strong class="sub-question-label large-print-question-num">
+            ({{ loop.index | lower_alpha if loop.index <= 26 else loop.index }})
+          </strong>
+          <span class="question-marks">[{{ sq_marks }} mark{% if sq_marks != 1 %}s{% endif %}]</span>
+        </div>
+        <div class="sub-question-body large-print-question-body">{{ sq.text | safe }}</div>
+        {% set sq_lines = (sq_marks * 8) | int %}
+        {% set sq_lines = [sq_lines, 4] | max %}
+        <div class="answer-space ruled-space large-print-ruled-space"
+             data-lines="{{ sq_lines }}"
+             aria-label="Answer space">
+          {% for _ in range(sq_lines) %}
+          <div class="answer-line large-print-answer-line"></div>
+          {% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+  </div><!-- /question-block -->
+  {% endfor %}
+  {% endfor %}
+
+</div><!-- /paper-wrapper -->
+
+</body>
+</html>

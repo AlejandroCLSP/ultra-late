@@ -1,0 +1,120 @@
+# =============================================================
+# exam-platform — Docker Compose
+# Phase annotations indicate which phase introduced each service.
+# Build incrementally: add services as each phase is complete.
+# =============================================================
+
+services:
+
+  # -----------------------------------------------------------
+  # Phase 0: backend (FastAPI) + SQLite (volume-backed)
+  # -----------------------------------------------------------
+
+  backend:
+    # Phase 0
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: exam-platform-backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:////data/exam-platform.db
+      - DATA_ROOT=/exam-platform-data
+      - REDIS_URL=redis://redis:6379/0
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./backend:/app                      # live-reload in dev
+      - exam-platform-data:/exam-platform-data
+      - exam-platform-db:/data
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    depends_on:
+      - redis
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # -----------------------------------------------------------
+  # Phase 1: Redis (Celery broker/backend) + Celery worker
+  # Added in T035 (crawl orchestration tasks)
+  # -----------------------------------------------------------
+
+  redis:
+    # Phase 1
+    image: redis:7-alpine
+    container_name: exam-platform-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  celery-worker:
+    # Phase 1
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: exam-platform-celery
+    restart: unless-stopped
+    command: celery -A app.tasks.celery_app worker --loglevel=info --concurrency=2
+    environment:
+      - DATABASE_URL=sqlite:////data/exam-platform.db
+      - DATA_ROOT=/exam-platform-data
+      - REDIS_URL=redis://redis:6379/0
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./backend:/app
+      - exam-platform-data:/exam-platform-data
+      - exam-platform-db:/data
+    depends_on:
+      redis:
+        condition: service_healthy
+      backend:
+        condition: service_healthy
+
+  celery-beat:
+    # Phase 1 — periodic schedule (weekly full + daily incremental crawls)
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: exam-platform-celery-beat
+    restart: unless-stopped
+    command: celery -A app.tasks.celery_app beat --loglevel=info
+    environment:
+      - DATABASE_URL=sqlite:////data/exam-platform.db
+      - DATA_ROOT=/exam-platform-data
+      - REDIS_URL=redis://redis:6379/0
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./backend:/app
+      - exam-platform-data:/exam-platform-data
+      - exam-platform-db:/data
+    depends_on:
+      redis:
+        condition: service_healthy
+
+  # -----------------------------------------------------------
+  # Future phases (add here with phase annotation):
+  #
+  # Phase 6+: frontend (Vite/React)
+  # -----------------------------------------------------------
+
+volumes:
+  exam-platform-data:
+    # Persistent storage for crawled PDFs and extracted assets.
+    # In production, bind-mount a 2TB disk here.
+    driver: local
+  exam-platform-db:
+    # SQLite database file. Replace with a postgres service for production.
+    driver: local
+  redis-data:
+    # Phase 1 — Redis persistence for Celery broker
+    driver: local

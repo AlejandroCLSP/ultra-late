@@ -1,0 +1,47 @@
+{
+  "version": "v1",
+  "board": "OCR",
+  "description": "OCR exam paper extraction rules — version 1 (2024)",
+  "question_number_patterns": [
+    "^(?:Q(?:uestion)?\\s*)?(\\d{1,2})\\.?\\s*$",
+    "^(\\d{1,2})\\.$"
+  ],
+  "subpart_patterns": [
+    "^\\(([a-z]{1,3}|[ivx]{1,5})\\)\\.?\\s*$"
+  ],
+  "marks_patterns": [
+    "\\[(\\d+)\\s*marks?\\]",
+    "\\((\\d+)\\s*marks?\\)"
+  ],
+  "section_header_patterns": [
+    "^(?:Section|Part)\\s+[A-Z0-9]+\\.?\\s*$",
+    "^Answer\\s+(all|ALL)\\s+questions"
+  ],
+  "ignore_patterns": [
+    "^BLANK\\s+PAGE",
+    "^END\\s+OF\\s+QUESTION\\s+PAPER",
+    "^OCR\\s+is\\s+an\\s+exempt\\s+Charity",
+    "^Turn\\s+over\\s*$"
+  ],
+  "min_question_gap_points": 10.0,
+  "left_margin_threshold_points": 50.0,
+  "mcq_option_patterns": [
+    "^[ABCD]\\s+",
+    "^[abcd]\\s+"
+  ],
+  "reference_supplement_filename_patterns": [
+    "formula.?sheet",
+    "data.?sheet",
+    "data.?booklet",
+    "periodic.?table",
+    "insert"
+  ],
+  "pre_reform_year_threshold": 2017,
+  "metadata": {
+    "created": "2026-04-03",
+    "author": "exam-platform",
+    "changelog": [
+      "v1 (2026-04-03): Initial OCR rule set"
+    ]
+  }
+}

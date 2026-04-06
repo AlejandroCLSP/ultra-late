@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<!--
+  mark-scheme.html — Standalone mark scheme PDF template.
+
+  Used when generating a separate mark scheme PDF (not embedded in paper.html).
+  Layout (canonical, per spec):
+    1. Question pages (brief question stubs for reference)
+    2. Extra working space pages — proportional to mark weight
+    3. Transitional page: blank, centred "The next page contains the mark scheme"
+    4. Mark scheme pages
+
+  Rendered by preview_renderer.py via Jinja2.
+
+  Variables:
+    {{ paper }}         — PaperBuild dict
+    {{ sections }}      — list of PaperSection with PaperQuestion lists
+    {{ extra_spaces }}  — list of extra working space page dicts
+    {{ screen_mode }}   — bool
+    {{ base_url }}      — base URL
+    {{ katex_cdn }}     — bool
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mark Scheme — {{ paper.title | default('Exam Paper') }}</title>
+
+  {% if screen_mode and katex_cdn %}
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        crossorigin="anonymous">
+  {% else %}
+  <link rel="stylesheet"
+        href="{{ base_url | default('') }}/static/katex/katex.min.css">
+  {% endif %}
+
+  <link rel="stylesheet"
+        href="{{ base_url | default('') }}/static/export/styles/print.css">
+
+  {% if screen_mode %}
+  <link rel="stylesheet"
+        href="{{ base_url | default('') }}/static/export/styles/screen.css">
+  {% endif %}
+</head>
+<body>
+
+{% if paper.watermark_text %}
+<div class="watermark" aria-hidden="true">{{ paper.watermark_text }}</div>
+{% endif %}
+
+<div class="paper-wrapper" id="paper-wrapper">
+
+  {# ===================================================================== #}
+  {# QUESTION REFERENCE PAGES (stubs for student use before mark scheme)  #}
+  {# ===================================================================== #}
+
+  {# Cover-style header page for the mark scheme document #}
+  <div class="cover-page page" id="page-cover">
+    <div class="cover-header">
+      <div>
+        {% if paper.cover_page_config and paper.cover_page_config.institution_name %}
+        <div class="institution-name">{{ paper.cover_page_config.institution_name }}</div>
+        {% endif %}
+      </div>
+      {% if paper.cover_page_config and paper.cover_page_config.board_logo_url %}
+      <img class="board-logo"
+           src="{{ paper.cover_page_config.board_logo_url }}"
+           alt="Exam board logo">
+      {% endif %}
+    </div>
+
+    <div class="paper-title">{{ paper.title }}</div>
+    <div class="paper-subtitle" style="font-size:14pt; font-weight:600; margin-top:8pt;">
+      Mark Scheme
+    </div>
+
+    {% if paper.subject %}
+    <div class="paper-subtitle">
+      {{ paper.subject }}
+      {% if paper.qualification_level %} — {{ paper.qualification_level }}{% endif %}
+    </div>
+    {% endif %}
+
+    <div class="paper-meta-grid">
+      {% if paper.date %}
+      <span class="meta-label">Date:</span>
+      <span>{{ paper.date }}</span>
+      {% endif %}
+      <span class="meta-label">Total Marks:</span>
+      <span>{{ paper.total_marks }}</span>
+    </div>
+
+    <div style="margin-top:24pt; font-size:10pt; color:#555; font-style:italic;">
+      This document is for teacher use only. Not for distribution to students.
+    </div>
+  </div>
+
+  {# ===================================================================== #}
+  {# EXTRA WORKING SPACE PAGES                                             #}
+  {# (mirroring what appears in the student paper)                         #}
+  {# ===================================================================== #}
+
+  {% if extra_spaces %}
+  {% for esp in extra_spaces %}
+  <div class="extra-space-page" id="extra-space-ms-{{ loop.index }}">
+    <div class="extra-space-header">
+      Extra Working Space — Question {{ esp.question_number }}
+      <span style="font-weight:400; font-size:9pt;"> (for student reference)</span>
+    </div>
+    {% for i in range(esp.line_count | int) %}
+    <div class="answer-line"></div>
+    {% endfor %}
+    {% if screen_mode %}
+    <span class="page-number-indicator">Extra space</span>
+    {% endif %}
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  {# ===================================================================== #}
+  {# TRANSITIONAL PAGE                                                      #}
+  {# ===================================================================== #}
+
+  <div class="transitional-page" id="transitional-page">
+    <div class="transitional-text">The next page contains the mark scheme</div>
+  </div>
+
+  {# ===================================================================== #}
+  {# MARK SCHEME PAGES                                                      #}
+  {# ===================================================================== #}
+
+  <div class="mark-scheme-page" id="mark-scheme">
+    <div class="mark-scheme-header">Mark Scheme — {{ paper.title }}</div>
+
+    {% set q_counter = namespace(n=1) %}
+    {% for section in sections %}
+
+    {# Section divider in mark scheme #}
+    <div class="section-header" style="margin-top:16pt;">
+      <div class="section-title">{{ section.title }}</div>
+    </div>
+
+    {% for pq in section.questions %}
+    {% set q = pq.question %}
+
+    <div class="mark-scheme-question no-break" id="ms-q{{ q_counter.n }}">
+      <div class="mark-scheme-question-number">
+        Question {{ q_counter.n }}
+        {% if pq.effective_marks %}
+        <span style="font-weight:400; font-size:9pt;"> [{{ pq.effective_marks }} marks]</span>
+        {% endif %}
+      </div>
+
+      {# Question stem stub (first 120 chars for context) #}
+      {% if q.stem_text %}
+      <div style="font-size:9.5pt; color:#444; font-style:italic; margin-bottom:6pt;">
+        {{ q.stem_text[:120] }}{% if q.stem_text|length > 120 %}…{% endif %}
+      </div>
+      {% endif %}
+
+      {% if q.mark_scheme %}
+      <div class="mark-scheme-points">
+        {% set ms = q.mark_scheme %}
+
+        {# Level-based mark scheme (extended writing) #}
+        {% if ms.levels %}
+        <table class="mark-scheme-level-table">
+          <thead>
+            <tr>
+              <th style="width:15%">Level</th>
+              <th style="width:15%">Marks</th>
+              <th>Descriptor</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for level in ms.levels %}
+            <tr>
+              <td>{{ level.level }}</td>
+              <td>{{ level.marks }}</td>
+              <td>{{ level.descriptor | safe }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+
+        {# AO annotations #}
+        {% if ms.ao_annotations %}
+        <div style="margin-top:6pt; font-size:9pt; color:#444;">
+          {% for ao in ms.ao_annotations %}
+          <span style="margin-right:10pt;">{{ ao }}</span>
+          {% endfor %}
+        </div>
+        {% endif %}
+
+        {# Point-based mark scheme #}
+        {% elif ms.points %}
+        {% for pt in ms.points %}
+        <div class="mark-scheme-point">
+          <span class="mark-scheme-bullet">•</span>
+          <span class="mark-scheme-text">{{ pt.text | safe }}</span>
+          {% if pt.marks %}
+          <span class="mark-scheme-allocation">[{{ pt.marks }}]</span>
+          {% endif %}
+        </div>
+        {% endfor %}
+
+        {# Free-text mark scheme (legacy) #}
+        {% elif ms.text %}
+        <div style="font-size:10.5pt; line-height:1.5;">
+          {{ ms.text | safe }}
+        </div>
+
+        {% else %}
+        <div style="font-size:9.5pt; color:#888; font-style:italic;">
+          Mark scheme not available for this question.
+        </div>
+        {% endif %}
+
+        {# Examiner notes / guidance #}
+        {% if ms.examiner_notes %}
+        <div style="margin-top:6pt; padding:6pt 8pt; background:#f8f8f8;
+                    border-left:3pt solid #ccc; font-size:9.5pt; color:#333;">
+          <strong>Examiner notes:</strong> {{ ms.examiner_notes | safe }}
+        </div>
+        {% endif %}
+
+      </div>
+      {# end mark-scheme-points #}
+      {% else %}
+      <div style="font-size:9.5pt; color:#888; font-style:italic;">
+        Mark scheme not available for this question.
+      </div>
+      {% endif %}
+
+    </div>
+    {# end mark-scheme-question #}
+
+    {% set q_counter.n = q_counter.n + 1 %}
+    {% endfor %}
+    {# end questions loop #}
+
+    {% endfor %}
+    {# end sections loop #}
+
+  </div>
+  {# end mark-scheme-page #}
+
+</div>
+{# end paper-wrapper #}
+
+{% if screen_mode and katex_cdn %}
+<script defer
+        src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+        crossorigin="anonymous"></script>
+<script defer
+        src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        crossorigin="anonymous"
+        onload="renderMathInElement(document.body, {
+          delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '$', right: '$', display: false},
+            {left: '\\\\(', right: '\\\\)', display: false},
+            {left: '\\\\[', right: '\\\\]', display: true}
+          ]
+        });"></script>
+{% endif %}
+
+</body>
+</html>

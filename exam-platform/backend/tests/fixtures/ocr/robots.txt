@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /secure/
+Allow: /qualifications/
+Allow: /Images/
+
+User-agent: ExamPaperCollector/1.0
+Allow: /qualifications/
+Allow: /Images/
+Disallow: /admin/
+
+Crawl-delay: 2

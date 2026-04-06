@@ -1,0 +1,184 @@
+/**
+ * responsive.css — Breakpoint-specific layout adjustments.
+ *
+ * Catalogue browsing and question browser: usable at 768px.
+ * Paper builder: minimum 1200px (shows warning below that).
+ *
+ * Breakpoints:
+ *   sm: 640px
+ *   md: 768px  (catalogue/browser minimum)
+ *   lg: 1024px
+ *   xl: 1200px (builder minimum)
+ */
+
+/* ─── Skip navigation for WCAG 2.1 AA ─────────────────────────────────────── */
+.skip-nav {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #1d4ed8;
+  color: white;
+  padding: 8px 16px;
+  z-index: 999;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 0 0 4px 0;
+  transition: top 0.15s;
+}
+.skip-nav:focus {
+  top: 0;
+}
+
+/* ─── Catalogue layout ──────────────────────────────────────────────────────── */
+.catalogue-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .catalogue-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .catalogue-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ─── Filter sidebar: collapses on mobile ───────────────────────────────────── */
+.filter-sidebar {
+  display: none;
+}
+@media (min-width: 768px) {
+  .filter-sidebar {
+    display: block;
+  }
+}
+
+/* Filter sidebar mobile trigger button */
+.filter-sidebar-toggle {
+  display: flex;
+}
+@media (min-width: 768px) {
+  .filter-sidebar-toggle {
+    display: none;
+  }
+}
+
+/* ─── Question browser layout ───────────────────────────────────────────────── */
+.question-browser-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+@media (min-width: 768px) {
+  .question-browser-layout {
+    flex-direction: row;
+  }
+  .question-browser-sidebar {
+    width: 260px;
+    flex-shrink: 0;
+  }
+  .question-browser-main {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+/* ─── Navigation: collapses on mobile ──────────────────────────────────────── */
+.nav-links {
+  display: none;
+}
+@media (min-width: 640px) {
+  .nav-links {
+    display: flex;
+  }
+}
+.nav-menu-toggle {
+  display: flex;
+}
+@media (min-width: 640px) {
+  .nav-menu-toggle {
+    display: none;
+  }
+}
+
+/* ─── Paper builder: minimum viewport ──────────────────────────────────────── */
+.builder-narrow-warning {
+  display: none;
+}
+@media (max-width: 1199px) {
+  .builder-narrow-warning {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 2rem;
+    text-align: center;
+    background: #f9fafb;
+  }
+  .builder-content {
+    display: none;
+  }
+}
+@media (min-width: 1200px) {
+  .builder-narrow-warning {
+    display: none;
+  }
+  .builder-content {
+    display: flex;
+  }
+}
+
+/* ─── Admin panel ───────────────────────────────────────────────────────────── */
+.admin-sidebar {
+  display: none;
+}
+@media (min-width: 768px) {
+  .admin-sidebar {
+    display: block;
+    width: 220px;
+    flex-shrink: 0;
+  }
+  .admin-layout {
+    display: flex;
+    gap: 1.5rem;
+  }
+  .admin-main {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+/* ─── WCAG: focus visible ───────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
+/* Remove focus ring for non-keyboard navigation */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ─── WCAG: colour contrast helpers ────────────────────────────────────────── */
+/* Minimum 4.5:1 for normal text, 3:1 for large text */
+.text-accessible-muted {
+  color: #4b5563; /* gray-600 — 7.2:1 on white */
+}
+.text-accessible-secondary {
+  color: #374151; /* gray-700 — 10.7:1 on white */
+}
+
+/* ─── Print: hide interactive elements ─────────────────────────────────────── */
+@media print {
+  nav,
+  .skip-nav,
+  .filter-sidebar,
+  .admin-sidebar,
+  button {
+    display: none !important;
+  }
+}

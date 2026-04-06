@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased text-gray-900;
+  }
+}
+
+/* Accessibility skip-nav link — hidden off-screen, visible only on focus */
+.skip-nav {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+  z-index: 9999;
+  padding: 0.5rem 1rem;
+  background: #1d4ed8;
+  color: white;
+  font-size: 0.875rem;
+  text-decoration: none;
+  border-radius: 0 0 0.25rem 0;
+}
+.skip-nav:focus {
+  left: 0;
+  top: 0;
+}

@@ -1,0 +1,94 @@
+{
+  "subject": "Economics",
+  "version": "1.0",
+  "description": "Hierarchical topic taxonomy for GCSE and A-Level Economics (AQA, OCR)",
+  "topics": [
+    {
+      "name": "Microeconomics",
+      "path": "Economics > Microeconomics",
+      "keywords": ["microeconomics", "supply", "demand", "price", "market", "consumer", "producer", "elasticity", "utility", "cost", "revenue", "profit", "firm", "competition", "monopoly", "oligopoly"],
+      "children": [
+        {
+          "name": "Supply and Demand",
+          "path": "Economics > Microeconomics > Supply and Demand",
+          "keywords": ["supply", "demand", "price", "equilibrium", "market equilibrium", "excess demand", "excess supply", "price mechanism", "price ceiling", "price floor", "price control", "shift in demand", "shift in supply"],
+          "children": []
+        },
+        {
+          "name": "Elasticity",
+          "path": "Economics > Microeconomics > Elasticity",
+          "keywords": ["elasticity", "price elasticity of demand", "PED", "income elasticity", "YED", "cross elasticity", "XED", "price elasticity of supply", "PES", "elastic", "inelastic", "unitary"],
+          "children": []
+        },
+        {
+          "name": "Market Structures",
+          "path": "Economics > Microeconomics > Market Structures",
+          "keywords": ["monopoly", "oligopoly", "monopolistic competition", "perfect competition", "duopoly", "market power", "barriers to entry", "collusion", "cartel", "game theory", "kinked demand"],
+          "children": []
+        },
+        {
+          "name": "Market Failure",
+          "path": "Economics > Microeconomics > Market Failure",
+          "keywords": ["market failure", "externality", "positive externality", "negative externality", "public good", "merit good", "demerit good", "information failure", "inequality", "environmental", "pollution", "tragedy of commons"],
+          "children": []
+        },
+        {
+          "name": "Government Intervention",
+          "path": "Economics > Microeconomics > Government Intervention",
+          "keywords": ["government intervention", "subsidy", "tax", "regulation", "competition policy", "price control", "minimum wage", "maximum price", "nationalisation", "privatisation", "deregulation"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Macroeconomics",
+      "path": "Economics > Macroeconomics",
+      "keywords": ["macroeconomics", "GDP", "economic growth", "inflation", "unemployment", "interest rate", "money supply", "fiscal policy", "monetary policy", "trade", "balance of payments", "exchange rate"],
+      "children": [
+        {
+          "name": "Economic Growth and Development",
+          "path": "Economics > Macroeconomics > Economic Growth and Development",
+          "keywords": ["economic growth", "GDP", "gross domestic product", "output gap", "productive potential", "business cycle", "recession", "recovery", "boom", "developing country", "HDI"],
+          "children": []
+        },
+        {
+          "name": "Inflation and Unemployment",
+          "path": "Economics > Macroeconomics > Inflation and Unemployment",
+          "keywords": ["inflation", "deflation", "CPI", "RPI", "unemployment", "cyclical unemployment", "structural unemployment", "frictional unemployment", "natural rate of unemployment", "Phillips curve"],
+          "children": []
+        },
+        {
+          "name": "Fiscal Policy",
+          "path": "Economics > Macroeconomics > Fiscal Policy",
+          "keywords": ["fiscal policy", "government spending", "taxation", "budget deficit", "budget surplus", "national debt", "automatic stabiliser", "multiplier", "crowding out", "austerity"],
+          "children": []
+        },
+        {
+          "name": "Monetary Policy",
+          "path": "Economics > Macroeconomics > Monetary Policy",
+          "keywords": ["monetary policy", "interest rate", "Bank of England", "base rate", "money supply", "quantitative easing", "inflation target", "central bank", "credit"],
+          "children": []
+        },
+        {
+          "name": "International Trade and Exchange Rates",
+          "path": "Economics > Macroeconomics > International Trade and Exchange Rates",
+          "keywords": ["trade", "export", "import", "balance of payments", "current account", "exchange rate", "appreciation", "depreciation", "comparative advantage", "protectionism", "tariff", "quota", "WTO"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Economic Concepts and Theory",
+      "path": "Economics > Economic Concepts and Theory",
+      "keywords": ["opportunity cost", "scarcity", "choice", "factors of production", "specialisation", "division of labour", "incentive", "rational", "marginal", "efficiency", "allocative efficiency", "productive efficiency", "dynamic efficiency"],
+      "children": [
+        {
+          "name": "Basic Economic Concepts",
+          "path": "Economics > Economic Concepts and Theory > Basic Economic Concepts",
+          "keywords": ["scarcity", "opportunity cost", "trade-off", "economic problem", "wants", "needs", "goods", "services", "factors of production", "land", "labour", "capital", "enterprise"],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

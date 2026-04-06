@@ -1,0 +1,198 @@
+/*
+ * screen.css — Browser preview overrides for A4 exam paper layout
+ *
+ * This file is loaded IN ADDITION to print.css when rendering in the
+ * browser preview (not during Playwright PDF export).
+ *
+ * Goals:
+ *   - Show each .page as a distinct A4 card with shadow and border
+ *   - Centred on a grey background to simulate printed page appearance
+ *   - WYSIWYG: what you see here is exactly what Playwright will print
+ *   - Zoom support via CSS transform scale (applied to .paper-wrapper)
+ *
+ * The preview IS the HTML render — screen.css adds only visual chrome
+ * (background colour, shadows, page gaps). It must never alter content
+ * width, font sizes, margin sizes, or any layout that affects the
+ * printed output.
+ */
+
+/* =========================================================================
+   Viewport / scrollable container
+   ========================================================================= */
+
+html,
+body {
+  background-color: #d0d0d0;
+  min-height: 100vh;
+}
+
+/* =========================================================================
+   Paper wrapper — centred scrollable column
+   ========================================================================= */
+
+.paper-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 0;
+  gap: 24px; /* gap between page cards */
+  transform-origin: top center;
+  /* Zoom is applied by setting transform: scale(N) on this element
+     via JavaScript in the PreviewPanel React component */
+}
+
+/* =========================================================================
+   Page card — A4 white card with drop shadow
+   ========================================================================= */
+
+.page,
+.cover-page {
+  /* Explicit pixel widths for A4 at 96 DPI screen resolution.
+     210mm × 297mm at 96dpi = 794px × 1123px.
+     These do NOT affect the @page CSS used by Playwright — @page
+     uses physical mm units. */
+  width: 794px;
+  min-height: 1123px;
+
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18), 0 1px 4px rgba(0, 0, 0, 0.12);
+  padding: 75px 76px 95px; /* 2cm margins at 96dpi: ~75.6px */
+  position: relative;
+
+  /* Override print break rules — not relevant in browser */
+  break-before: auto !important;
+  page-break-before: auto !important;
+}
+
+/* =========================================================================
+   Transitional page — centre content within the A4 card
+   ========================================================================= */
+
+.transitional-page {
+  width: 794px;
+  min-height: 1123px;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18), 0 1px 4px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  break-before: auto !important;
+  page-break-before: auto !important;
+}
+
+/* =========================================================================
+   Extra space pages and mark scheme pages — same card style
+   ========================================================================= */
+
+.extra-space-page,
+.mark-scheme-page,
+.appendix-page,
+.interleaved-ms-page {
+  width: 794px;
+  min-height: 1123px;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18), 0 1px 4px rgba(0, 0, 0, 0.12);
+  padding: 75px 76px 95px;
+
+  break-before: auto !important;
+  page-break-before: auto !important;
+}
+
+/* =========================================================================
+   Page number indicator (screen only — print uses @page counter)
+   ========================================================================= */
+
+.page-number-indicator {
+  display: block;
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 9pt;
+  color: #888;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* =========================================================================
+   Preview toolbar / zoom controls (outside paper-wrapper)
+   ========================================================================= */
+
+.preview-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #3a3a3a;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  font-size: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.preview-toolbar button {
+  background: #555;
+  border: none;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.preview-toolbar button:hover {
+  background: #777;
+}
+
+.zoom-display {
+  min-width: 44px;
+  text-align: center;
+}
+
+/* =========================================================================
+   Watermark — slightly more visible on screen for preview clarity
+   ========================================================================= */
+
+@media screen {
+  .watermark {
+    color: rgba(160, 160, 160, 0.22);
+  }
+}
+
+/* =========================================================================
+   Print — hide screen-only chrome when user triggers window.print()
+   ========================================================================= */
+
+@media print {
+  html,
+  body {
+    background: transparent;
+  }
+
+  .paper-wrapper {
+    display: block;
+    padding: 0;
+    gap: 0;
+    transform: none !important;
+  }
+
+  .page,
+  .cover-page,
+  .transitional-page,
+  .extra-space-page,
+  .mark-scheme-page,
+  .appendix-page,
+  .interleaved-ms-page {
+    width: 100%;
+    min-height: auto;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .preview-toolbar,
+  .page-number-indicator {
+    display: none;
+  }
+}

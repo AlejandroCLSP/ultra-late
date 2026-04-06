@@ -1,0 +1,69 @@
+{
+  "subject": "English",
+  "version": "1.0",
+  "description": "Hierarchical topic taxonomy for GCSE and A-Level English Language and English Literature (AQA, OCR)",
+  "topics": [
+    {
+      "name": "English Language",
+      "path": "English > Language",
+      "keywords": ["language", "reading", "writing", "audience", "purpose", "form", "structure", "tone", "register", "vocabulary", "grammar", "spelling", "punctuation", "comprehension", "inference", "analysis"],
+      "children": [
+        {
+          "name": "Reading: Analysis and Comprehension",
+          "path": "English > Language > Reading: Analysis and Comprehension",
+          "keywords": ["analyse", "analysis", "comprehension", "inference", "implicit", "explicit", "language technique", "structural technique", "effect on reader", "quotation", "evidence", "connotation", "denotation", "figurative language"],
+          "children": []
+        },
+        {
+          "name": "Writing: Descriptive and Narrative",
+          "path": "English > Language > Writing: Descriptive and Narrative",
+          "keywords": ["descriptive writing", "narrative", "story", "character", "setting", "plot", "atmosphere", "imagery", "sensory", "creative writing", "viewpoint", "perspective"],
+          "children": []
+        },
+        {
+          "name": "Writing: Transactional and Persuasive",
+          "path": "English > Language > Writing: Transactional and Persuasive",
+          "keywords": ["persuasive", "argue", "letter", "article", "speech", "report", "review", "editorial", "rhetoric", "persuasion", "bias", "counter-argument", "formal", "informal"],
+          "children": []
+        },
+        {
+          "name": "Language Techniques",
+          "path": "English > Language > Language Techniques",
+          "keywords": ["metaphor", "simile", "personification", "alliteration", "onomatopoeia", "hyperbole", "irony", "sarcasm", "pathetic fallacy", "semantic field", "repetition", "rhetorical question", "rule of three", "anaphora"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "English Literature",
+      "path": "English > Literature",
+      "keywords": ["literature", "novel", "poem", "poetry", "play", "drama", "character", "theme", "context", "symbolism", "literary", "extract", "anthology"],
+      "children": [
+        {
+          "name": "Poetry",
+          "path": "English > Literature > Poetry",
+          "keywords": ["poem", "poetry", "stanza", "verse", "rhyme", "rhythm", "meter", "sonnet", "ballad", "ode", "free verse", "volta", "speaker", "lyric", "war poetry", "anthology"],
+          "children": []
+        },
+        {
+          "name": "Prose: Novels and Short Stories",
+          "path": "English > Literature > Prose: Novels and Short Stories",
+          "keywords": ["novel", "prose", "narrator", "first person", "third person", "plot", "subplot", "protagonist", "antagonist", "foreshadowing", "flashback", "Gothic", "Victorian", "dystopian"],
+          "children": []
+        },
+        {
+          "name": "Drama",
+          "path": "English > Literature > Drama",
+          "keywords": ["play", "drama", "stage directions", "soliloquy", "monologue", "dialogue", "tragedy", "comedy", "act", "scene", "dramatic irony", "aside", "Shakespeare"],
+          "children": []
+        },
+        {
+          "name": "Context and Themes",
+          "path": "English > Literature > Context and Themes",
+          "keywords": ["context", "historical context", "social context", "theme", "power", "conflict", "identity", "gender", "class", "race", "religion", "war", "love", "death", "morality"],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

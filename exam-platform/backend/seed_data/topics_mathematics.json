@@ -1,0 +1,151 @@
+{
+  "subject": "Mathematics",
+  "version": "1.0",
+  "description": "Hierarchical topic taxonomy for GCSE and A-Level Mathematics (AQA, OCR, Edexcel)",
+  "topics": [
+    {
+      "name": "Number",
+      "path": "Mathematics > Number",
+      "keywords": ["number", "integer", "fraction", "decimal", "percentage", "ratio", "proportion", "surd", "index", "prime", "factor", "multiple", "hcf", "lcm", "highest common factor", "lowest common multiple", "standard form", "significant figure", "rounding", "estimation", "recurring decimal"],
+      "children": [
+        {
+          "name": "Fractions, Decimals and Percentages",
+          "path": "Mathematics > Number > Fractions, Decimals and Percentages",
+          "keywords": ["fraction", "decimal", "percentage", "convert", "recurring", "terminating", "percentage change", "percentage increase", "percentage decrease", "reverse percentage"],
+          "children": []
+        },
+        {
+          "name": "Powers and Roots",
+          "path": "Mathematics > Number > Powers and Roots",
+          "keywords": ["power", "root", "square root", "cube root", "index", "indices", "surd", "standard form", "scientific notation"],
+          "children": []
+        },
+        {
+          "name": "Ratio and Proportion",
+          "path": "Mathematics > Number > Ratio and Proportion",
+          "keywords": ["ratio", "proportion", "proportional", "inversely proportional", "direct proportion", "share", "simplify ratio", "scale factor", "rate"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Algebra",
+      "path": "Mathematics > Algebra",
+      "keywords": ["algebra", "algebraic", "expression", "equation", "formula", "expand", "factorise", "factorize", "simplify", "solve", "quadratic", "linear", "simultaneous", "inequality", "sequence", "term", "nth term", "function", "graph of function", "gradient", "intercept", "substitution"],
+      "children": [
+        {
+          "name": "Linear Equations and Inequalities",
+          "path": "Mathematics > Algebra > Linear Equations and Inequalities",
+          "keywords": ["linear equation", "inequality", "solve equation", "linear", "rearrange", "transpose", "balance"],
+          "children": []
+        },
+        {
+          "name": "Quadratic Equations",
+          "path": "Mathematics > Algebra > Quadratic Equations",
+          "keywords": ["quadratic", "quadratic equation", "quadratic formula", "completing the square", "discriminant", "roots of equation", "factorise quadratic"],
+          "children": []
+        },
+        {
+          "name": "Sequences",
+          "path": "Mathematics > Algebra > Sequences",
+          "keywords": ["sequence", "series", "term", "nth term", "arithmetic sequence", "geometric sequence", "fibonacci"],
+          "children": []
+        },
+        {
+          "name": "Simultaneous Equations",
+          "path": "Mathematics > Algebra > Simultaneous Equations",
+          "keywords": ["simultaneous", "simultaneous equations", "elimination", "substitution method", "system of equations"],
+          "children": []
+        },
+        {
+          "name": "Functions and Graphs",
+          "path": "Mathematics > Algebra > Functions and Graphs",
+          "keywords": ["function", "graph", "gradient", "y-intercept", "turning point", "vertex", "roots", "domain", "range", "composite function", "inverse function", "transformation", "translation", "reflection", "stretch"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Ratio, Proportion and Rates of Change",
+      "path": "Mathematics > Ratio, Proportion and Rates of Change",
+      "keywords": ["rate of change", "speed", "velocity", "distance-time", "density", "pressure", "compound interest", "exchange rate", "unit conversion", "gradient of tangent"],
+      "children": [
+        {
+          "name": "Rates of Change",
+          "path": "Mathematics > Ratio, Proportion and Rates of Change > Rates of Change",
+          "keywords": ["rate of change", "instantaneous rate", "average rate", "gradient", "differentiate", "derivative", "tangent"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Geometry and Measures",
+      "path": "Mathematics > Geometry and Measures",
+      "keywords": ["geometry", "angle", "triangle", "circle", "polygon", "perimeter", "area", "volume", "surface area", "coordinate", "transformation", "vector", "bearing", "locus", "construction", "congruent", "similar", "proof", "theorem", "pythagoras", "trigonometry", "sine", "cosine", "tangent"],
+      "children": [
+        {
+          "name": "Trigonometry",
+          "path": "Mathematics > Geometry and Measures > Trigonometry",
+          "keywords": ["trigonometry", "sine", "cosine", "tangent", "sin", "cos", "tan", "sine rule", "cosine rule", "sohcahtoa", "right-angled triangle", "angle of elevation", "angle of depression", "trigonometric"],
+          "children": []
+        },
+        {
+          "name": "Circles",
+          "path": "Mathematics > Geometry and Measures > Circles",
+          "keywords": ["circle", "circumference", "arc", "sector", "segment", "chord", "tangent to circle", "radius", "diameter", "pi", "circle theorem"],
+          "children": []
+        },
+        {
+          "name": "Vectors",
+          "path": "Mathematics > Geometry and Measures > Vectors",
+          "keywords": ["vector", "magnitude", "resultant", "column vector", "position vector", "parallel vectors"],
+          "children": []
+        },
+        {
+          "name": "Pythagoras Theorem",
+          "path": "Mathematics > Geometry and Measures > Pythagoras Theorem",
+          "keywords": ["pythagoras", "hypotenuse", "right-angled", "pythagorean"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Probability and Statistics",
+      "path": "Mathematics > Probability and Statistics",
+      "keywords": ["probability", "statistics", "data", "mean", "median", "mode", "range", "frequency", "histogram", "scatter", "correlation", "cumulative", "quartile", "interquartile range", "box plot", "stem and leaf", "pie chart", "bar chart", "sampling", "hypothesis", "expected value", "tree diagram", "venn diagram", "relative frequency"],
+      "children": [
+        {
+          "name": "Probability",
+          "path": "Mathematics > Probability and Statistics > Probability",
+          "keywords": ["probability", "event", "outcome", "tree diagram", "venn diagram", "independent events", "mutually exclusive", "conditional probability", "sample space", "equally likely"],
+          "children": []
+        },
+        {
+          "name": "Statistics and Data Handling",
+          "path": "Mathematics > Probability and Statistics > Statistics and Data Handling",
+          "keywords": ["mean", "median", "mode", "range", "average", "frequency table", "histogram", "scatter diagram", "correlation", "line of best fit", "cumulative frequency", "box plot", "interquartile range", "stratified sampling"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Calculus",
+      "path": "Mathematics > Calculus",
+      "keywords": ["calculus", "differentiate", "differentiation", "integrate", "integration", "derivative", "limit", "turning point", "stationary point", "inflection", "gradient function", "indefinite integral", "definite integral", "area under curve"],
+      "children": [
+        {
+          "name": "Differentiation",
+          "path": "Mathematics > Calculus > Differentiation",
+          "keywords": ["differentiate", "differentiation", "derivative", "dy/dx", "first derivative", "second derivative", "chain rule", "product rule", "quotient rule", "implicit differentiation"],
+          "children": []
+        },
+        {
+          "name": "Integration",
+          "path": "Mathematics > Calculus > Integration",
+          "keywords": ["integrate", "integration", "integral", "indefinite integral", "definite integral", "area under curve", "volume of revolution", "trapezium rule"],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

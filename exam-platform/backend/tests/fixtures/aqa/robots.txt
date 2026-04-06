@@ -1,0 +1,13 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /staff/
+Allow: /subjects/
+Allow: /sample-papers/
+Allow: /filestore/
+
+User-agent: ExamPaperCollector/1.0
+Allow: /subjects/
+Allow: /sample-papers/
+Disallow: /admin/
+
+Crawl-delay: 1

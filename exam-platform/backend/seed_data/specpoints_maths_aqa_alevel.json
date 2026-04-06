@@ -1,0 +1,3132 @@
+[
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.1",
+    "description": "Overarching themes 11",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.2",
+    "description": "A: Proof 12",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.3",
+    "description": "B: Algebra and functions 13",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.4",
+    "description": "C: Coordinate geometry in the ( x , y ) plane 14",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.5",
+    "description": "D: Sequences and series 15",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.6",
+    "description": "E: Trigonometry 16",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.7",
+    "description": "F: Exponentials and logarithms 17",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.8",
+    "description": "G: Differentiation 18",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.9",
+    "description": "H: Integration 19",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.10",
+    "description": "I: Numerical methods 20",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.11",
+    "description": "J: Vectors 20",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.12",
+    "description": "K: Statistical sampling 21",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.13",
+    "description": "L: Data presentation and interpretation 21",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.14",
+    "description": "M: Probability 22",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.15",
+    "description": "N: Statistical distributions 23",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.16",
+    "description": "O: Statistical hypothesis testing 23",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.17",
+    "description": "P: Quantities and units in mechanics 24",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.18",
+    "description": "Q: Kinematics 24",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.19",
+    "description": "R: Forces and Newton’s laws 24",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.20",
+    "description": "S: Moments 25",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.21",
+    "description": "Use of data in statistics 26 4 Scheme of assessment 27",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "5.1",
+    "description": "Entries and codes 31",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "5.2",
+    "description": "Overlaps with other qualifications 31",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "5.3",
+    "description": "Awarding grades and reporting results 31",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "5.4",
+    "description": "Re-sits and shelf life 31",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "5.5",
+    "description": "Previous learning and prerequisites 32 Visit for the most up-to-date specification, resources, support and administration 3",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "5.6",
+    "description": "Access to assessment: diversity and inclusion 32",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "5.7",
+    "description": "Working with AQA for the first time 32",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "5.8",
+    "description": "Private candidates 33",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "5.9",
+    "description": "Use of calculators 33 6 Appendix A: mathematical notation 35",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "6.1",
+    "description": "Set notation 35",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "6.2",
+    "description": "Miscellaneous symbols 36",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "6.3",
+    "description": "Operations 37",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "6.4",
+    "description": "Functions 38",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "6.5",
+    "description": "Exponential and logarithmic functions 39",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "6.6",
+    "description": "Trigonometric functions 40",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "6.7",
+    "description": "Complex numbers (Further Maths only) 40",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "6.9",
+    "description": "Vectors 41",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "6.10",
+    "description": "Differential equations (Further Maths only) 42",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "6.11",
+    "description": "Probability and statistics 42",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "6.12",
+    "description": "Mechanics 44 Are you using the latest version of this specification? • You will always find the most up-to-date version of this specification on our website at • We will write to you if there are significant changes to the specification. 4 Visit for the most up-to-date specification, resources, support and administration AQA A-level Mathematics 7357. A-level exams June 2018 onwards. Version 1.3 31 January 2018 1 Introduction",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "1.2.2",
+    "description": "Preparing for exams Visit aqa.org.uk/7357 for everything you need to prepare for our exams, including: • past papers, mark schemes and examiners’ reports • specimen papers and mark schemes for new courses • Exampro: a searchable bank of past AQA exam questions. Visit for the most up-to-date specification, resources, support and administration 5 Analyse your students' results with Enhanced Results Analysis (ERA) Find out which questions were the most challenging, how the results compare to previous years and where your students need to improve. ERA, our free online results analysis tool, will help you see where to focus your teaching. Register at aqa.org.uk/era For information about results, including maintaining standards over time, grade boundaries and our post-results services, visit aqa.org.uk/results Keep your skills up-to-date with professional development Wherever you are in your career, there’s always something new to learn. As well as subject specific training, we offer a range of courses to help boost your skills. • Improve your teaching skills in areas including differentiation, teaching literacy and meeting Ofsted requirements. • Prepare for a new role with our leadership and management courses. You can attend a course at venues around the country, in your school or online – whatever suits your needs and availability. Find out more at coursesandevents.aqa.org.uk Help and support Visit our website for information, guidance, support and resources at aqa.org.uk/7357 If you'd like us to share news and information about this qualification, sign up for emails and updates at aqa.org.uk/from-2017 Alternatively, you can call or email our subject team direct. E: maths@aqa.org.uk 6 Visit for the most up-to-date specification, resources, support and administration AQA A-level Mathematics 7357. A-level exams June 2018 onwards. Version 1.3 31 January 2018 2 Specification at a glance This qualification is linear. Linear means that students will sit all their exams at the end of the course. This A-level qualification builds on the skills, knowledge and understanding set out in the whole GCSE (9–1) subject content for mathematics.",
+    "spec_version": "PostReform2017",
+    "parent_code": "1.2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT1.1",
+    "description": "Construct and present mathematical arguments through appropriate use of diagrams; sketching graphs; logical deduction; precise statements involving correct use of symbols and connecting language, including: constant, coefficient, expression, equation, function, identity, index, term, variable.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT1.2",
+    "description": "Understand and use mathematical language and syntax as set out in the content.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT1.3",
+    "description": "Understand and use language and symbols associated with set theory, as set out in the appendices. Apply to solutions of inequalities and probability.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT1.4",
+    "description": "Understand and use the definition of a function; domain and range of functions.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT1.5",
+    "description": "Comprehend and critique mathematical arguments, proofs and justifications of methods and formulae, including those relating to applications of mathematics.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT2.1",
+    "description": "Recognise the underlying mathematical structure in a situation and simplify and abstract appropriately to enable problems to be solved.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT2.2",
+    "description": "Construct extended arguments to solve problems presented in an unstructured form, including problems in context.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.1.1",
+    "description": "OT1: Mathematical argument, language and proof Content Construct and present mathematical arguments through appropriate use of diagrams; sketching graphs; logical deduction; precise statements involving correct use of symbols and connecting language, including: constant, coefficient, expression, equation, function, identity, index, term, variable. Understand and use mathematical language and syntax as set out in the content. Understand and use language and symbols associated with set theory, as set out in the appendices. Apply to solutions of inequalities and probability. Understand and use the definition of a function; domain and range of functions. Comprehend and critique mathematical arguments, proofs and justifications of methods and formulae, including those relating to applications of mathematics.",
+    "spec_version": "PostReform2017",
+    "parent_code": "3.1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT2.3",
+    "description": "Interpret and communicate solutions in the context of the original problem.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT2.4",
+    "description": "Understand that many mathematical problems cannot be solved analytically, but numerical methods permit solution to a required level of accuracy.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT2.5",
+    "description": "Evaluate, including by making reasoned estimates, the accuracy or limitations of solutions, including those obtained using numerical methods.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT2.6",
+    "description": "Understand the concept of a mathematical problem solving cycle, including specifying the problem, collecting information, processing and representing information and interpreting results, which may identify the need to repeat the cycle.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT2.7",
+    "description": "Understand, interpret and extract information from diagrams and construct mathematical diagrams to solve problems, including in mechanics.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT3.1",
+    "description": "Translate a situation in context into a mathematical model, making simplifying assumptions.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT3.2",
+    "description": "Use a mathematical model with suitable inputs to engage with and explore situations (for a given model or a model constructed or selected by the student).",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT3.3",
+    "description": "Interpret the outputs of a mathematical model in the context of the original situation (for a given model or a model constructed or selected by the student).",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT3.4",
+    "description": "Understand that a mathematical model can be refined by considering its outputs and simplifying assumptions; evaluate whether the model is appropriate.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "OT3.5",
+    "description": "Understand and use modelling assumptions.",
+    "spec_version": "PostReform2017",
+    "parent_code": "OT3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "A1",
+    "description": "Understand and use the structure of mathematical proof, proceeding from given assumptions through a series of logical steps to a conclusion; use methods of proof, including proof by deduction, proof by exhaustion. Disproof by counter example. Proof by contradiction (including proof of the irrationality of √2 and the infinity of primes, and application to unfamiliar proofs).",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.1.2",
+    "description": "OT2: Mathematical problem solving Content Recognise the underlying mathematical structure in a situation and simplify and abstract appropriately to enable problems to be solved. Construct extended arguments to solve problems presented in an unstructured form, including problems in context. Visit for the most up-to-date specification, resources, support and administration 11 Content Interpret and communicate solutions in the context of the original problem. Understand that many mathematical problems cannot be solved analytically, but numerical methods permit solution to a required level of accuracy. Evaluate, including by making reasoned estimates, the accuracy or limitations of solutions, including those obtained using numerical methods. Understand the concept of a mathematical problem solving cycle, including specifying the problem, collecting information, processing and representing information and interpreting results, which may identify the need to repeat the cycle. Understand, interpret and extract information from diagrams and construct mathematical diagrams to solve problems, including in mechanics.",
+    "spec_version": "PostReform2017",
+    "parent_code": "3.1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.1.3",
+    "description": "OT3: Mathematical modelling Content Translate a situation in context into a mathematical model, making simplifying assumptions. Use a mathematical model with suitable inputs to engage with and explore situations (for a given model or a model constructed or selected by the student). Interpret the outputs of a mathematical model in the context of the original situation (for a given model or a model constructed or selected by the student). Understand that a mathematical model can be refined by considering its outputs and simplifying assumptions; evaluate whether the model is appropriate. Understand and use modelling assumptions.",
+    "spec_version": "PostReform2017",
+    "parent_code": "3.1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "B1",
+    "description": "Understand and use the laws of indices for all rational exponents.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "B2",
+    "description": "Use and manipulate surds, including rationalising the denominator.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "B3",
+    "description": "Work with quadratic functions and their graphs; the discriminant of a quadratic function, including the conditions for real and repeated roots; completing the square; solution of quadratic equations including solving quadratic equations in a function of the unknown.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "B4",
+    "description": "Solve simultaneous equations in two variables by elimination and by substitution, including one linear and one quadratic equation.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "B5",
+    "description": "Solve linear and quadratic inequalities in a single variable and interpret such inequalities graphically, including inequalities with brackets and fractions. Express solutions through correct use of ‘and’ and ‘or’, or through set notation. Represent linear and quadratic inequalities such as y > x+1 and y > ax2 +bx+c graphically.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "B6",
+    "description": "Manipulate polynomials algebraically, including expanding brackets and collecting like terms, factorisation and simple algebraic division; use of the factor theorem. Simplify rational expressions including by factorising and cancelling, and algebraic division (by linear expressions only).",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "B7",
+    "description": "Understand and use graphs of functions; sketch curves defined by simple a a equations including polynomials, the modulus of a linear function, y = and y = x x2 (including their vertical and horizontal asymptotes); interpret algebraic solution of equations graphically; use intersection points of graphs to solve equations. Understand and use proportional relationships and their graphs.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "B8",
+    "description": "Understand and use composite functions; inverse functions and their graphs.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "B9",
+    "description": "Understand the effect of simple transformations on the graph of y = f x including sketching associated graphs: y = af x , y = f x +a , y = f x+a , y = f ax , and combinations of these transformations.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "B10",
+    "description": "Decompose rational functions into partial fractions (denominators not more complicated than squared linear terms and with no more than 3 terms, numerators constant or linear).",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "B11",
+    "description": "Use of functions in modelling, including consideration of limitations and refinements of the models.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "C1",
+    "description": "Understand and use the equation of a straight line, including the forms y y = m x x and ax+by+c = 0 ; gradient conditions for two straight lines 1 1 to be parallel or perpendicular. − − Be able to use straight line models in a variety of contexts.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "C2",
+    "description": "Understand and use the coordinate geometry of the circle including using the equation of a circle in the form x a 2 + y b 2 = r2 ; completing the square to find the centre and radius of a circle; use of the following properties: − − • the angle in a semicircle is a right angle • the perpendicular from the centre to a chord bisects the chord • the radius of a circle at a given point on its circumference is perpendicular to the tangent to the circle at that point.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "C3",
+    "description": "Understand and use the parametric equations of curves and conversion between Cartesian and parametric forms.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "C4",
+    "description": "Use parametric equations in modelling in a variety of contexts.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "D1",
+    "description": "Understand and use the binomial expansion of a+bx n for positive integer n ; n the notations n! , nCr and ; link to binomial probabilities. r Extend to any rational n , including its use for approximation; be aware that the bx expansion is valid for < 1 . (Proof not required.) a",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "D2",
+    "description": "Work with sequences including those given by a formula for the n th term and those generated by a simple relation of the form x = f x ; increasing n+1 n sequences; decreasing sequences; periodic sequences.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "D3",
+    "description": "Understand and use sigma notation for sums of series.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "D4",
+    "description": "Understand and work with arithmetic sequences and series, including the formulae for n th term and the sum to n terms.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "D5",
+    "description": "Understand and work with geometric sequences and series including the formulae for the n th term and the sum of a finite geometric series; the sum to infinity of a convergent geometric series, including the use of r < 1 ; modulus notation.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "D6",
+    "description": "Use sequences and series in modelling.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "E1",
+    "description": "Understand and use the definitions of sine, cosine and tangent for all arguments; 1absinC the sine and cosine rules; the area of a triangle in the form 2 Work with radian measure, including use for arc length and area of sector.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "E2",
+    "description": "Understand and use the standard small angle approximations of sine, cosine and tangent 2 sin , cos 1 , tan where is in radians. 2",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "E3",
+    "description": "Understand and use the sine, cosine and tangent functions; their graphs, symmetries and periodicity. Know and use exact values of sin and cos for 0, , , , , and multiples 6 4 3 2 π π π π thereof, and exact values of tan for 0, , , , and multiples thereof. 6 4 3 π π π π",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "E4",
+    "description": "Understand and use the definitions of secant, cosecant and cotangent and of arcsin, arccos and arctan; their relationships to sine, cosine and tangent; understanding of their graphs; their ranges and domains.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "E5",
+    "description": "sin Understand and use tan cos Understand and use sin2 ≡+cos 2 1 ; sec2 1+tan2 and cosec2 1+cot2 ≡ ≡",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "E6",
+    "description": "Understand and use double angle formulae; use of formulae for sin A±B ,cos A±B and tan A±B ; understand geometrical proofs of these formulae. Understand and use expressions for acos +bsin in the equivalent forms of rcos ± or rsin ±",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "E7",
+    "description": "Solve simple trigonometric equations in a given interval, including quadratic equations in sin, cos and tan and equations involving multiples of the unknown angle.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "E8",
+    "description": "Construct proofs involving trigonometric functions and identities.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "E9",
+    "description": "Use trigonometric functions to solve problems in context, including problems involving vectors, kinematics and forces.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "F1",
+    "description": "Know and use the function ax and its graph, where a is positive. ex Know and use the function and its graph.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "F2",
+    "description": "ekx kekx Know that the gradient of is equal to and hence understand why the exponential model is suitable in many applications.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "F3",
+    "description": "Know and use the definition of log x as the inverse of ax , where a is positive and a x 0 Know and use the function lnx and its graph. ≥ Know and use lnx as the inverse function of ex",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "F4",
+    "description": "Understand and use the laws of logarithms: log x+log y log xy ; log x log y log x ; klog x log xk a a a a a a y a a (including, for e≡xample, k = 1 a−nd k = ≡ 1 ) ≡ 2",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "F5",
+    "description": "Solve equations of the form ax = b",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "F6",
+    "description": "Use logarithmic graphs to estimate parameters in relationships of the form y = axn and y = kbx , given data for x and y .",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "F7",
+    "description": "Understand and use exponential growth and decay; use in modelling (examples may include the use of e in continuous compound interest, radioactive decay, drug concentration decay, exponential growth as a model for population growth); consideration of limitations and refinements of exponential models.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "G1",
+    "description": "Understand and use the derivative of f x as the gradient of the tangent to the graph of y = f x at a general point ( x , y ); the gradient of the tangent as a limit; interpretation as a rate of change; sketching the gradient function for a given curve; second derivatives; differentiation from first principles for small positive integer powers of x and for sin x and cos x Understand and use the second derivative as the rate of change of gradient; connection to convex and concave sections of curves and points of inflection.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "G2",
+    "description": "Differentiate xn , for rational values of n , and related constant multiples, sums and differences. Differentiate ekx and akx , sinkx , coskx , tankx and related sums, differences and constant multiples. Understand and use the derivative of lnx",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "G3",
+    "description": "Apply differentiation to find gradients, tangents and normals, maxima and minima and stationary points, points of inflection. Identify where functions are increasing or decreasing.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "G4",
+    "description": "Differentiate using the product rule, the quotient rule and the chain rule, including problems involving connected rates of change and inverse functions.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "G5",
+    "description": "Differentiate simple functions and relations defined implicitly or parametrically, for first derivative only.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "G6",
+    "description": "Construct simple differential equations in pure mathematics and in context, (contexts may include kinematics, population growth and modelling the relationship between price and demand).",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "H1",
+    "description": "Know and use the Fundamental Theorem of Calculus.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "H2",
+    "description": "Integrate xn (excluding n = 1 ), and related sums, differences and constant multiples. − Integrate ekx , 1 , sinkx , coskx and related sums, differences and constant x multiples.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "H3",
+    "description": "Evaluate definite integrals; use a definite integral to find the area under a curve and the area between two curves.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "H4",
+    "description": "Understand and use integration as the limit of a sum.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "H5",
+    "description": "Carry out simple cases of integration by substitution and integration by parts; understand these methods as the inverse processes of the chain and product rules respectively. (Integration by substitution includes finding a suitable substitution and is limited to cases where one substitution will lead to a function which can be integrated; integration by parts includes more than one application of the method but excludes reduction formulae).",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "H6",
+    "description": "Integrate using partial fractions that are linear in the denominator.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "H7",
+    "description": "Evaluate the analytical solution of simple first order differential equations with separable variables, including finding particular solutions (Separation of variables may require factorisation involving a common factor).",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "H8",
+    "description": "Interpret the solution of a differential equation in the context of solving a problem, including identifying limitations of the solution; includes links to kinematics.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "I1",
+    "description": "Locate roots of f x = 0 by considering changes of sign of f x in an interval of x on which f x is sufficiently well-behaved. Understand how change of sign methods can fail.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "I2",
+    "description": "Solve equations approximately using simple iterative methods; be able to draw associated cobweb and staircase diagrams. Solve equations using the Newton-Raphson method and other recurrence relations of the form x = g x n+1 n Understand how such methods can fail.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "I3",
+    "description": "Understand and use numerical integration of functions, including the use of the trapezium rule and estimating the approximate area under a curve and limits that it must lie between.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "I4",
+    "description": "Use numerical methods to solve problems in context.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "J1",
+    "description": "Use vectors in two dimensions and in three dimensions.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "J2",
+    "description": "Calculate the magnitude and direction of a vector and convert between component form and magnitude/direction form.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "J3",
+    "description": "Add vectors diagrammatically and perform the algebraic operations of vector addition and multiplication by scalars, and understand their geometrical interpretations.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "J4",
+    "description": "Understand and use position vectors; calculate the distance between two points represented by position vectors.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "J5",
+    "description": "Use vectors to solve problems in pure mathematics and in context, including forces and kinematics.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "K1",
+    "description": "Understand and use the terms ‘population’ and ‘sample’. Use samples to make informal inferences about the population. Understand and use sampling techniques, including simple random sampling and opportunity sampling. Select or critique sampling techniques in the context of solving a statistical problem, including understanding that different samples can lead to different conclusions about the population.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "L1",
+    "description": "Interpret diagrams for single-variable data, including understanding that area in a histogram represents frequency. Connect to probability distributions.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "L2",
+    "description": "Interpret scatter diagrams and regression lines for bivariate data, including recognition of scatter diagrams which include distinct sections of the population (calculations involving regression lines are excluded). Understand informal interpretation of correlation. Understand that correlation does not imply causation.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "L3",
+    "description": "Interpret measures of central tendency and variation, extending to standard deviation. Be able to calculate standard deviation, including from summary statistics.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "L4",
+    "description": "Recognise and interpret possible outliers in data sets and statistical diagrams. Select or critique data presentation techniques in the context of a statistical problem. Be able to clean data, including dealing with missing data, errors and outliers.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "M1",
+    "description": "Understand and use mutually exclusive and independent events when calculating probabilities. Link to discrete and continuous distributions.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "M2",
+    "description": "Understand and use conditional probability, including the use of tree diagrams, Venn diagrams, two-way tables. Understand and use the conditional probability formula. P A B = P A B P B ∩",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "M3",
+    "description": "Modelling with probability, including critiquing assumptions made and the likely effect of more realistic assumptions.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "N1",
+    "description": "Understand and use simple, discrete probability distributions (calculation of mean and variance of discrete random variables is excluded), including the binomial distribution, as a model; calculate probabilities using the binomial distribution.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "N2",
+    "description": "Understand and use the Normal distribution as a model; find probabilities using the Normal distribution. Link to histograms, mean, standard deviation, points of inflection and the binomial distribution.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "N3",
+    "description": "Select an appropriate probability distribution for a context, with appropriate reasoning, including recognising when the binomial or Normal model may not be appropriate.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "O1",
+    "description": "Understand and apply the language of statistical hypothesis testing, developed through a binomial model: null hypothesis, alternative hypothesis, significance level, test statistic, 1-tail test, 2-tail test, critical value, critical region, acceptance region, p -value; extend to correlation coefficients as measures of how close data points lie to a straight line and be able to interpret a given correlation coefficient using a given p -value or critical value (calculation of correlation coefficients is excluded).",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "O2",
+    "description": "Conduct a statistical hypothesis test for the proportion in the binomial distribution and interpret the results in context. Understand that a sample is being used to make an inference about the population and appreciate that the significance level is the probability of incorrectly rejecting the null hypothesis.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "O3",
+    "description": "Conduct a statistical hypothesis test for the mean of a Normal distribution with known, given or assumed variance and interpret the results in context.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "P1",
+    "description": "Understand and use fundamental quantities and units in the SI system: length, time, mass. Understand and use derived quantities and units: velocity, acceleration, force, weight, moment.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "Q1",
+    "description": "Understand and use the language of kinematics: position; displacement; distance travelled; velocity; speed; acceleration.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "Q2",
+    "description": "Understand, use and interpret graphs in kinematics for motion in a straight line: displacement against time and interpretation of gradient; velocity against time and interpretation of gradient and area under the graph.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "Q3",
+    "description": "Understand, use and derive the formulae for constant acceleration for motion in a straight line; extend to 2 dimensions using vectors.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "Q4",
+    "description": "Use calculus in kinematics for motion in a straight line: dr dv d2r v = ,a = = , r = v dt , v = a dt ; extend to 2 dimensions using vectors. dt dt dt2",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "Q5",
+    "description": "Model motion under gravity in a vertical plane using vectors; projectiles.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "R1",
+    "description": "Understand the concept of a force; understand and use Newton’s first law.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "R2",
+    "description": "Understand and use Newton’s second law for motion in a straight line (restricted to forces in two perpendicular directions or simple cases of forces given as 2D vectors); extend to situations where forces need to be resolved (restricted to 2 dimensions).",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "R3",
+    "description": "Understand and use weight and motion in a straight line under gravity; gravitational acceleration, g , and its value in SI units to varying degrees of accuracy. (The inverse square law for gravitation is not required and g may be assumed to be constant, but students should be aware that g is not a universal constant but depends on location).",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "R4",
+    "description": "Understand and use Newton’s third law; equilibrium of forces on a particle and motion in a straight line (restricted to forces in two perpendicular directions or simple cases of forces given as 2D vectors); application to problems involving smooth pulleys and connected particles; resolving forces in 2 dimensions; equilibrium of a particle under coplanar forces.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "R5",
+    "description": "Understand and use addition of forces; resultant forces; dynamics for motion in a plane.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "R6",
+    "description": "Understand and use the F R model for friction; coefficient of friction; motion of a body on a rough surface; limiting friction and statics. ≤",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "S1",
+    "description": "Understand and use moments in simple static contexts.",
+    "spec_version": "PostReform2017",
+    "parent_code": null,
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "3.21.1",
+    "description": "Large data set The dataset featured in statistics questions for exams in 2018 and 2019 is an extract of a dataset that underpins DEFRA ‘Family Food 2014 report’ (published in 2015). The dataset contains information on purchased quantities of household food and drink by Government Office Region from 2001 until 2014. The specific extract that students need to be familiar with for the exam is only available via the AQA website. For exams from 2020 there is a new dataset. This replacement dataset is also only available on the AQA website. The data set must be used in teaching to allow students to perform tasks that build familiarity with the contexts, the main features of the data and the ways in which technology can help explore the data. Students should also be able to demonstrate the ability to analyse a subset or features of the data using a calculator with standard statistical functions. For the data set that students should be familiar with and supporting resources, visit aqa.org.uk/ 7357 26 Visit for the most up-to-date specification, resources, support and administration AQA A-level Mathematics 7357. A-level exams June 2018 onwards. Version 1.3 31 January 2018 4 Scheme of assessment Find past papers and mark schemes, and specimen papers for new courses, on our website at aqa.org.uk/pastpapers This specification is designed to be taken over two years. This is a linear qualification. In order to achieve the award, students must complete all A-level exams and certification for this specification are available for the first time in May/June 2018 and then every May/June for the life of the specification. All materials are available in English only. Our A-level exams in Mathematics include questions that allow students to demonstrate their ability to: • recall information • draw together information from different areas of the specification • apply their knowledge and understanding in practical and theoretical contexts.",
+    "spec_version": "PostReform2017",
+    "parent_code": "3.21",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "1.1",
+    "description": "is an element of",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "1.2",
+    "description": "∈ is not an element of",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "1.3",
+    "description": "∉ is a subset of",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "1.4",
+    "description": "⊆ is a proper subset of",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "1.5",
+    "description": "x ,x⊂ ,… 1 2 the set with elements x ,x ,… 1 2",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "1.6",
+    "description": "x: … the set of all x such that …",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "1.7",
+    "description": "n (A) the number of elements in set A",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "1.8",
+    "description": "Ø the empty set",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "1.9",
+    "description": "the universal set",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "1.10",
+    "description": "A ' the complement of the set A",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "1.11",
+    "description": "the set of natural numbers 1, 2, 3,…",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "A_LEVEL",
+    "code": "1.12",
+    "description": "ℕ the set of integers 0, ±1, ±2, ±3,…",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "5.9",
+    "description": "Use of calculators A calculator is required for use in all assessments in this specification. Details of the requirements for calculators can be found in the Joint Council for General Qualifications document Instructions for conducting examinations. For A-level Mathematics exams, calculators should have the following as a required minimum: • an iterative function • the ability to compute summary statistics and access probabilities from standard statistical distributions • an inverse normal function. For the purposes of this specification, a ‘calculator’ is any electronic or mechanical device which may be used for the performance of mathematical computations. However, only those permissible in the guidance in the Instructions for conducting examinations are allowed in the A-level Mathematics exams. Visit for the most up-to-date specification, resources, support and administration 33 34 Visit for the most up-to-date specification, resources, support and administration AQA A-level Mathematics 7357. A-level exams June 2018 onwards. Version 1.3 31 January 2018 6 Appendix A: mathematical notation The tables below set out the notation that must be used by AS and A-level mathematics and further mathematics specifications. Students will be expected to understand this notation without need for further explanation. Mathematics students will not be expected to understand notation that relates only to further mathematics content. Further mathematics students will be expected to understand all notation in the list. For further mathematics, the notation for the core content is listed under sub headings indicating ‘further mathematics only’. In this subject, awarding organisations are required to include, in their specifications, content that is additional to the core content. They will therefore need to add to the notation list accordingly. AS students will be expected to understand notation that relates to AS content, and will not be expected to understand notation that relates only to A-level content.",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.13",
+    "description": "+ the set of positive integers 1,2,3,…",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.14",
+    "description": "ℤ+ 0 the set of non-negative integers {0, 1, 2, 3, …}",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.15",
+    "description": "ℤ the set of real numbers",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.16",
+    "description": "ℝ the set of rational numbers p :p ,q + q",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.17",
+    "description": "ℚ ∈ ℤ ∈ ℤ union",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.18",
+    "description": "∪ intersection",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.19",
+    "description": "x∩ ,y the ordered pair x,y",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.20",
+    "description": "a,b the closed interval x :a x b",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.21",
+    "description": "a,b ∈ ℝ ≤ ≤ the interval x :a x < b",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.22",
+    "description": "a,b ∈ ℝ ≤ the interval x :a < x b",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.23",
+    "description": "a,b ∈ ℝ ≤ the open interval x :a < x < b",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "1.24",
+    "description": "the set of complex numbers",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.1",
+    "description": "= is equal to",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.2",
+    "description": "is not equal to",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.3",
+    "description": "≠ is identical to or is congruent to",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.4",
+    "description": "≡ is approximately equal to",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.5",
+    "description": "≈ infinity",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.6",
+    "description": "∞ is proportional to",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.7",
+    "description": "therefore",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.8",
+    "description": "∴ because",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.9",
+    "description": "<∵ is less than",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.10",
+    "description": ", ≤ is less than or equal to, is not greater than",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.11",
+    "description": "⩽> is greater than",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.12",
+    "description": ", ≥ is greater than or equal to, is not less than",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.13",
+    "description": "p⩾ q p implies q (if p then q )",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.14",
+    "description": "p q p is implied by q (if q then p )",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.15",
+    "description": "p q p implies and is implied by q ( p is equivalent to q )",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.16",
+    "description": "a first term of an arithmetic or geometric sequence",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.17",
+    "description": "l last term of an arithmetic sequence",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.18",
+    "description": "d common difference of an arithmetic sequence",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.19",
+    "description": "r common ratio of a geometric sequence",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.20",
+    "description": "S n sum to n terms of a sequence",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.21",
+    "description": "S sum to infinity of a sequence",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "2.22",
+    "description": "is isomorphic to",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "3.1",
+    "description": "a+b a plus b",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "3.2",
+    "description": "a b a minus b",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "3.3",
+    "description": "a×b , ab , a.b a multiplied by b",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "3.4",
+    "description": "a a÷b, b a divided by b",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "3.5",
+    "description": "n a i i=1 a +a +…+a 1 2 n",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "3.6",
+    "description": "∑ n a i i=1 a ×a ×…×a 1 2 n",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "3.7",
+    "description": "∏ a the non-negative square root of a",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "3.8",
+    "description": "a the modulus of a",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "3.9",
+    "description": "n! n factorial: n! = n× n 1 ×…×2×1,n ;0! = 1",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "3.10",
+    "description": "n n , C , C r n r r − ∈ ℕ n! the binomial coefficient r!n r ! for n , r ∊ + , r n − 0 nn 1…ℤn r+ 1 or ⩽ r! − − for n ∊ , r ∊ + 0",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "3.11",
+    "description": "a× b n multiplication modulo n of a by b",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "3.12",
+    "description": "a+ b n addition modulo n of a and b",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "3.13",
+    "description": "G = < n > ,* n is the generator of a given group G under the operation *",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "4.1",
+    "description": "f x the value of the function f at x",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "4.2",
+    "description": "f:x y the function f maps the element x to the element y",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "4.3",
+    "description": "f 1 − the inverse function of the function f",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "4.4",
+    "description": "gf the composite function of f and g which is defined by gf x = g f x",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "4.5",
+    "description": "lim f x x a the limit of f x as x tends to a",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "4.6",
+    "description": "x, x an increment of x",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "4.7",
+    "description": "Δ dy dx the derivative of y with respect to x",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "4.8",
+    "description": "dny dxn the nth derivative of y with respect to x",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "4.9",
+    "description": "f′ x ,f′′ x ,…,f n x the first, second, ..., nth derivatives of f x with respect to x",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "4.10",
+    "description": "x,x,… the first, second, ... derivatives of x with respect to t",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "4.11",
+    "description": "̇ ̈ y dx the indefinite integral of y with respect to x",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "4.12",
+    "description": "∫ by dx a the definite integral of y with respect to x between the limits x = a and x = b",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "5.1",
+    "description": "e base of natural logarithms",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "5.2",
+    "description": "ex , expx exponential function of x",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "5.3",
+    "description": "log x a logarithm to the base a of x",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "5.4",
+    "description": "lnx , log x e natural logarithm of x",
+    "spec_version": "PostReform2017",
+    "parent_code": "5",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "6.1",
+    "description": "sin, cos, tan, cosec, sec, cot the trigonometric functions",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "6.2",
+    "description": "sin 1,cos 1,tan 1 − − − arcsin,arccos,arctan the inverse trigonometric functions",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "6.3",
+    "description": "° degrees",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "6.4",
+    "description": "rad radians",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "6.5",
+    "description": "cosec 1,sec 1,cot 1 , − − − arccosec,arcsec,arccot the inverse trigonometric functions",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "6.6",
+    "description": "sinh,cosh,tanh, cosech,sech,coth the hyperbolic functions",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "6.7",
+    "description": "sinh 1,cosh 1,tanh 1 − − − cosech 1,sech 1,coth 1 − − − arcsinh,arccosh,arctanh, arccosech,arcsech,arccoth the inverse hyperbolic functions",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "7.1",
+    "description": "i , j square root of 1",
+    "spec_version": "PostReform2017",
+    "parent_code": "7",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "7.2",
+    "description": "x+iy complex numb − er with real part x and imaginary part y",
+    "spec_version": "PostReform2017",
+    "parent_code": "7",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "7.3",
+    "description": "r cos +isin modulus argument form of a complex number with modulus r and argument",
+    "spec_version": "PostReform2017",
+    "parent_code": "7",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "7.4",
+    "description": "z a complex number, z = x+ iy = r cos +isin",
+    "spec_version": "PostReform2017",
+    "parent_code": "7",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "7.5",
+    "description": "Re z the real part of z, Re z = x",
+    "spec_version": "PostReform2017",
+    "parent_code": "7",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "7.6",
+    "description": "Im z the imaginary part of z, Im z = y",
+    "spec_version": "PostReform2017",
+    "parent_code": "7",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "7.7",
+    "description": "z the modulus of z , z = r = x2 + y2",
+    "spec_version": "PostReform2017",
+    "parent_code": "7",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "7.8",
+    "description": "arg z the argument of z , arg z = , <",
+    "spec_version": "PostReform2017",
+    "parent_code": "7",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "7.9",
+    "description": "z * the complex conjugate of z , x − i π y ≤ π",
+    "spec_version": "PostReform2017",
+    "parent_code": "7",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "8.1",
+    "description": "M a matrix M",
+    "spec_version": "PostReform2017",
+    "parent_code": "8",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "8.2",
+    "description": "0 zero matrix",
+    "spec_version": "PostReform2017",
+    "parent_code": "8",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "8.3",
+    "description": "I identity matrix",
+    "spec_version": "PostReform2017",
+    "parent_code": "8",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "8.4",
+    "description": "M 1 − the inverse of the matrix M",
+    "spec_version": "PostReform2017",
+    "parent_code": "8",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "8.5",
+    "description": "MT the transpose of the matrix M",
+    "spec_version": "PostReform2017",
+    "parent_code": "8",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "8.6",
+    "description": "Δ, det M or M the determinant of the square matrix M",
+    "spec_version": "PostReform2017",
+    "parent_code": "8",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "8.7",
+    "description": "Mr image of column vector r under the transformation associated with the matrix M",
+    "spec_version": "PostReform2017",
+    "parent_code": "8",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "9.1",
+    "description": "a , a , a ̲ the vector a , a , a ; these alternatives apply throughout section 9 ̲",
+    "spec_version": "PostReform2017",
+    "parent_code": "9",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "9.2",
+    "description": "AB the vector represented in magnitude and direction by the directed line segment AB",
+    "spec_version": "PostReform2017",
+    "parent_code": "9",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "9.3",
+    "description": "a a unit vector in the direction of a",
+    "spec_version": "PostReform2017",
+    "parent_code": "9",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "9.4",
+    "description": "i, j, k unit vectors in the directions of the cartesian coordinate axes",
+    "spec_version": "PostReform2017",
+    "parent_code": "9",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "9.5",
+    "description": "a ,a the magnitude of a",
+    "spec_version": "PostReform2017",
+    "parent_code": "9",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "9.6",
+    "description": ", AB AB the magnitude of AB",
+    "spec_version": "PostReform2017",
+    "parent_code": "9",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "9.7",
+    "description": "a ,ai+bj b column vector and corresponding unit vector notation",
+    "spec_version": "PostReform2017",
+    "parent_code": "9",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "9.8",
+    "description": "r position vector",
+    "spec_version": "PostReform2017",
+    "parent_code": "9",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "9.9",
+    "description": "s displacement vector",
+    "spec_version": "PostReform2017",
+    "parent_code": "9",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "9.10",
+    "description": "v velocity vector",
+    "spec_version": "PostReform2017",
+    "parent_code": "9",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "9.11",
+    "description": "a acceleration vector",
+    "spec_version": "PostReform2017",
+    "parent_code": "9",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "9.12",
+    "description": "a.b the scalar product of a and b",
+    "spec_version": "PostReform2017",
+    "parent_code": "9",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "10.1",
+    "description": "angular speed",
+    "spec_version": "PostReform2017",
+    "parent_code": "10",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.1",
+    "description": "A,B,C etc. events",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.2",
+    "description": "A B union of the events A and B",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.3",
+    "description": "∪ A B intersection of the events A and B",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.4",
+    "description": "∩ P A probability of the event A",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.5",
+    "description": "A′ complement of the event A",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.6",
+    "description": "P A B probability of the event A conditional on the event B",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "6.9",
+    "description": "Vectors 9 Vectors Meaning the vector represented in magnitude and direction by 9.2 AB the directed line segment AB axes Visit for the most up-to-date specification, resources, support and administration 41 9 Vectors Meaning Vectors (Further Maths only) 9 Vectors Meaning 9.12 a.b the scalar product of a and b",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "6.10",
+    "description": "Differential equations (Further Maths only) 10 Differential equations Meaning",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.7",
+    "description": "X,Y,R etc. random variables",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.8",
+    "description": "x,y,r etc. values of the random variables X,Y,R etc.",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.9",
+    "description": "x ,x ,… 1 2 values of observations",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.10",
+    "description": "f , f ,… 1 2 frequencies with which the observations x ,x ,… occur 1 2",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.11",
+    "description": "p x ,P X = x probability function of the discrete random variable X",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.12",
+    "description": "p , p 1 2,… probabilities of the values x ,x ,… of the discrete 1 2 random variable X",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.13",
+    "description": "E X expectation of the random variable X",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.14",
+    "description": "Var X variance of the random variable X",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.15",
+    "description": "has the distribution",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.16",
+    "description": "B n, p binomial distribution with parameters n and p, where n is the number of trials and p is the probability of success in a trial",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.17",
+    "description": "q q = 1 p for binomial distribution",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.18",
+    "description": "N , 2 − Normal distribution with mean and variance 2",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.19",
+    "description": "Z N 0,1 standard Normal distribution",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.20",
+    "description": "probability density function of the standardised Normal variable with distribution N 0,1",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.21",
+    "description": "corresponding cumulative distribution function",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.22",
+    "description": "Φ population mean",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.23",
+    "description": "2 population variance",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.24",
+    "description": "population standard deviation",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.25",
+    "description": "x sample mean",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.26",
+    "description": "̅ s2 sample variance",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.27",
+    "description": "s sample standard deviation",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.28",
+    "description": "H 0 null hypothesis",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.29",
+    "description": "H 1 alternative hypothesis",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.30",
+    "description": "r product moment correlation coefficient for a sample",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "11.31",
+    "description": "product moment correlation coefficient for a population",
+    "spec_version": "PostReform2017",
+    "parent_code": "11",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.1",
+    "description": "kg kilogram",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.2",
+    "description": "m metre",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.3",
+    "description": "km kilometre",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.4",
+    "description": "m/s, m s 1 − metre(s) per second (velocity)",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.5",
+    "description": "m/s2 , m s 2 − metre(s) per second per second (acceleration)",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.6",
+    "description": "F Force or resultant force",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.7",
+    "description": "N newton",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.8",
+    "description": "Nm newton metre (moment of a force)",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.9",
+    "description": "t time",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.10",
+    "description": "s displacement",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.11",
+    "description": "u initial velocity",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.12",
+    "description": "v velocity or final velocity",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.13",
+    "description": "a acceleration",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.14",
+    "description": "g acceleration due to gravity",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "12.15",
+    "description": "coefficient of friction",
+    "spec_version": "PostReform2017",
+    "parent_code": "12",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "6.11",
+    "description": "Probability and statistics 11 Probability and statistics Meaning 42 Visit for the most up-to-date specification, resources, support and administration AQA A-level Mathematics 7357. A-level exams June 2018 onwards. Version 1.3 31 January 2018 11 Probability and statistics Meaning 1 2 1 2 1 2 probabilities of the values x ,x ,… of the discrete 1 2,… random variable X binomial distribution with parameters n and p, where n success in a trial probability density function of the standardised Normal 11.20 variable with distribution N 0,1 Visit for the most up-to-date specification, resources, support and administration 43 11 Probability and statistics Meaning",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  },
+  {
+    "exam_board": "AQA",
+    "subject": "Mathematics",
+    "qualification_level": "AS_LEVEL",
+    "code": "6.12",
+    "description": "Mechanics 12 Mechanics Meaning 44 Visit for the most up-to-date specification, resources, support and administration AQA A-level Mathematics 7357. A-level exams June 2018 onwards. Version 1.3 31 January 2018 formulae and identities Students must be able to use the following formulae and identities for AS and A-level mathematics, without these formulae and identities being provided, either in these forms or in equivalent forms. These formulae and identities may only be provided where they are the starting point for a proof or as a result to be proved. Pure mathematics Quadratic equations ax2 +bx+c = 0 has roots b± b2 4ac − − Laws of indices axay ax+y ax ÷a≡ y ax y ax y ≡axy Law≡s of logarithms x = an n = log x for a > 0 and x > 0 log x+log y log xy a a a log x log y≡ log x a a a y klog x− log ≡xk a a Coordinate geometry A straight line graph, gradient m passing through x ,y has equation 1 1 y y = m x x 1 1 St−raight lines −with gradients m and m are perpendicular when m m = 1 1 2 1 2 Sequences General term of an arithmetic progression: u = a+ n 1 d General term of a geometric progression: u = arn 1 − Visit for the most up-to-date specification, resources, support and administration 45 Trigonometry In the triangle ABC a b c Sine rule: = = sin A sin B sin C Cosine rule: a2 = b2 +c2 2bccosA Area = 1absinC cos2A+sin2A 1 sec2A 1+tan≡ 2A cosec2 A 1+cot2A sin2A 2sinAcosA cos2A cos2A sin2A tan2A ≡ 2tanA 1 tan2A ≡ − Mensuration Circumference and Area of circle, radius r and diameter d : C = 2 r = d A = rπ 2 π Pythagoras’ Theorem: In any right-angled triangle where a , b and c are the lengths of the sides and c is the hypotenuse: a2 +b2 Area of a trapezium = 1 a+b h , where a and b are the lengths of the parallel sides and h is their perpendicular separation. Volume of a prism = area of cross section × length For a circle of radius r , where an angle at the centre of radians subtends an arc of length s and encloses an associated sector of area A : s = r A = 1r2 Calculus and differential equations Differentiation Function Derivative xn nxn 1 46 Visit for the most up-to-date specification, resources, support and administration AQA A-level Mathematics 7357. A-level exams June 2018 onwards. Version 1.3 31 January 2018 Function Derivative sinkx kcoskx coskx ksinkx ekx kekx lnx 1 f x +g x f′ x +g′ x f x g x f′ x g x +f x g′ x f g x f′ g x g′ x Integration Function Integral xn 1 xn+1 +c,n 1 n+1 ≠ − coskx 1 sinkx+c sinkx 1 coskx+c ekx 1ekx +c 1 ln x +c,x 0 f′ x +g′ x f x +g x +c f′ g x g′ x f g x +c Area under a curve = by dx y 0 ∫ ≥ Vectors xi+ yj+zk = x2 + y2 +z2 Visit for the most up-to-date specification, resources, support and administration 47 Mechanics Forces and equilibrium Weight = mass ×g Friction: F R Newton’s second law in the form: F = ma Kinematics For motion in a straight line with variable acceleration: v = dv d2r a = = dt dt2 r = v dt v = a dt Statistics The mean of a set of data: x = n f ∑ ∑ The standard Normal variab ̅ le: Z = X∑ where X N , 2 48 Visit for the most up-to-date specification, resources, support and administration AQA A-level Mathematics 7357. A-level exams June 2018 onwards. Version 1.3 31 January 2018 Visit for the most up-to-date specification, resources, support and administration 49 Get help and support Visit our website for information, guidance, support and resources at You can talk directly to the Mathematics subject team: E: maths@aqa.org.uk aqa.org.uk Copyright © 2018 AQA and its licensors. All rights reserved. AQA retains the copyright on all its publications, including the specifications. However, schools and colleges registered with AQA are permitted to copy material from this specification for their own internal use. AQA Education (AQA) is a registered charity (number 1073334) and a company limited by guarantee registered in England and Wales (company number 3644723). Our registered address is AQA, Devas Street, Manchester M15 6EX.",
+    "spec_version": "PostReform2017",
+    "parent_code": "6",
+    "is_active": true
+  }
+]

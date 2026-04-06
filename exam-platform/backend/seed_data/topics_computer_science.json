@@ -1,0 +1,146 @@
+{
+  "subject": "Computer Science",
+  "version": "1.0",
+  "description": "Hierarchical topic taxonomy for GCSE and A-Level Computer Science (AQA, OCR)",
+  "topics": [
+    {
+      "name": "Algorithms and Programming",
+      "path": "Computer Science > Algorithms and Programming",
+      "keywords": ["algorithm", "program", "code", "programming", "pseudocode", "flowchart", "function", "procedure", "variable", "loop", "iteration", "recursion", "sorting", "searching", "efficiency", "complexity"],
+      "children": [
+        {
+          "name": "Sorting Algorithms",
+          "path": "Computer Science > Algorithms and Programming > Sorting Algorithms",
+          "keywords": ["sort", "sorting", "bubble sort", "insertion sort", "merge sort", "quick sort", "selection sort", "algorithm comparison", "time complexity", "worst case", "best case", "average case"],
+          "children": []
+        },
+        {
+          "name": "Searching Algorithms",
+          "path": "Computer Science > Algorithms and Programming > Searching Algorithms",
+          "keywords": ["search", "searching", "linear search", "binary search", "sequential search", "search algorithm"],
+          "children": []
+        },
+        {
+          "name": "Recursion",
+          "path": "Computer Science > Algorithms and Programming > Recursion",
+          "keywords": ["recursion", "recursive", "base case", "call stack", "stack overflow", "recursive function"],
+          "children": []
+        },
+        {
+          "name": "Algorithm Complexity",
+          "path": "Computer Science > Algorithms and Programming > Algorithm Complexity",
+          "keywords": ["time complexity", "space complexity", "big O", "O(n)", "O(log n)", "O(n^2)", "polynomial", "exponential", "efficient algorithm"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Data Structures",
+      "path": "Computer Science > Data Structures",
+      "keywords": ["data structure", "array", "list", "stack", "queue", "linked list", "tree", "binary tree", "graph", "hash table", "dictionary", "record", "tuple", "string"],
+      "children": [
+        {
+          "name": "Linear Data Structures",
+          "path": "Computer Science > Data Structures > Linear Data Structures",
+          "keywords": ["array", "list", "stack", "queue", "deque", "push", "pop", "enqueue", "dequeue", "LIFO", "FIFO"],
+          "children": []
+        },
+        {
+          "name": "Trees and Graphs",
+          "path": "Computer Science > Data Structures > Trees and Graphs",
+          "keywords": ["tree", "binary tree", "binary search tree", "graph", "node", "edge", "root", "leaf", "depth", "breadth", "traversal", "in-order", "pre-order", "post-order"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Computer Systems",
+      "path": "Computer Science > Computer Systems",
+      "keywords": ["computer system", "hardware", "software", "CPU", "processor", "memory", "RAM", "ROM", "storage", "input", "output", "fetch-decode-execute", "clock speed", "cache", "bus", "operating system"],
+      "children": [
+        {
+          "name": "CPU Architecture",
+          "path": "Computer Science > Computer Systems > CPU Architecture",
+          "keywords": ["CPU", "processor", "ALU", "control unit", "register", "fetch execute", "instruction set", "pipeline", "clock speed", "cores", "cache", "von neumann"],
+          "children": []
+        },
+        {
+          "name": "Memory and Storage",
+          "path": "Computer Science > Computer Systems > Memory and Storage",
+          "keywords": ["memory", "RAM", "ROM", "storage", "hard drive", "SSD", "flash memory", "primary storage", "secondary storage", "virtual memory", "volatile", "non-volatile"],
+          "children": []
+        },
+        {
+          "name": "Operating Systems",
+          "path": "Computer Science > Computer Systems > Operating Systems",
+          "keywords": ["operating system", "OS", "kernel", "process", "multitasking", "scheduler", "memory management", "file system", "interrupt", "driver", "interface"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Networks and Communication",
+      "path": "Computer Science > Networks and Communication",
+      "keywords": ["network", "internet", "protocol", "TCP", "IP", "HTTP", "HTTPS", "DNS", "router", "switch", "firewall", "LAN", "WAN", "packet", "bandwidth", "latency", "topology"],
+      "children": [
+        {
+          "name": "Network Protocols",
+          "path": "Computer Science > Networks and Communication > Network Protocols",
+          "keywords": ["protocol", "TCP/IP", "HTTP", "HTTPS", "FTP", "SMTP", "DNS", "IP address", "MAC address", "packet switching", "handshaking"],
+          "children": []
+        },
+        {
+          "name": "Network Security",
+          "path": "Computer Science > Networks and Communication > Network Security",
+          "keywords": ["security", "encryption", "firewall", "malware", "virus", "phishing", "SQL injection", "password", "authentication", "SSL", "TLS", "cyber attack"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Data Representation",
+      "path": "Computer Science > Data Representation",
+      "keywords": ["binary", "hexadecimal", "denary", "decimal", "bit", "byte", "nibble", "ASCII", "Unicode", "two's complement", "floating point", "character encoding", "image representation", "sound representation", "compression"],
+      "children": [
+        {
+          "name": "Number Systems",
+          "path": "Computer Science > Data Representation > Number Systems",
+          "keywords": ["binary", "hexadecimal", "denary", "decimal", "convert", "two's complement", "sign and magnitude", "overflow", "bit shift"],
+          "children": []
+        },
+        {
+          "name": "Text, Image and Sound",
+          "path": "Computer Science > Data Representation > Text, Image and Sound",
+          "keywords": ["ASCII", "Unicode", "character set", "pixel", "resolution", "colour depth", "bitmap", "vector", "sample rate", "bit depth", "audio", "image file"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Databases",
+      "path": "Computer Science > Databases",
+      "keywords": ["database", "SQL", "query", "table", "record", "field", "primary key", "foreign key", "relationship", "normalisation", "entity", "relational database", "DBMS"],
+      "children": [
+        {
+          "name": "SQL and Queries",
+          "path": "Computer Science > Databases > SQL and Queries",
+          "keywords": ["SQL", "SELECT", "FROM", "WHERE", "INSERT", "UPDATE", "DELETE", "JOIN", "GROUP BY", "ORDER BY", "aggregate function", "COUNT", "SUM", "AVG"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Software Development",
+      "path": "Computer Science > Software Development",
+      "keywords": ["software development", "agile", "waterfall", "testing", "debugging", "unit test", "integration test", "IDE", "version control", "requirements", "specification", "maintenance"],
+      "children": [
+        {
+          "name": "Programming Paradigms",
+          "path": "Computer Science > Software Development > Programming Paradigms",
+          "keywords": ["object-oriented", "procedural", "functional", "class", "object", "inheritance", "encapsulation", "polymorphism", "abstraction", "instantiation", "method", "attribute"],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

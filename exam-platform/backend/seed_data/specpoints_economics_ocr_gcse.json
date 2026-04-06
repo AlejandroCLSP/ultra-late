@@ -1,0 +1,152 @@
+[
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "1.1",
+    "description": "Scarcity and Choice Resources are limited relative to unlimited wants. Scarcity forces choices. Opportunity cost is the next best alternative foregone when a decision is made. Rational economic agents maximise utility subject to constraints. The fundamental economic problem: how to allocate scarce resources between competing uses. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "1.2",
+    "description": "Factors of Production Land: all natural resources. Labour: human effort. Capital: man-made aids to production. Enterprise: taking risk and organising production. Factor rewards: rent, wages, interest, profit. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "1.3",
+    "description": "Economic Systems Market economy: price mechanism allocates resources via supply and demand. Planned economy: government directs production decisions. Mixed economy: combination of market and state allocation. Each system has strengths and weaknesses regarding efficiency, equity, and freedom. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "1.4",
+    "description": "Production Possibility Frontier Shows all combinations of two goods producible with fully employed resources. Points inside curve: inefficiency or unemployment. Points on curve: productive efficiency. Points outside: currently unattainable. Outward shift: economic growth from better technology or more resources. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "1",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "2.1",
+    "description": "Demand Analysis Effective demand: willingness and ability to pay. Law of demand: inverse price-quantity relationship, ceteris paribus. Demand curve slopes downward. Individual vs market demand aggregation. Normal goods, inferior goods, Giffen goods. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "2.2",
+    "description": "Supply Analysis Law of supply: positive price-quantity relationship, ceteris paribus. Factors: production costs, technology, taxes, subsidies, related goods prices, number of sellers. Short-run supply constrained by fixed factors. Long-run supply more elastic. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "2.3",
+    "description": "Price Elasticity of Demand PED = (percentage change in Qd) / (percentage change in Price). Values: elastic |PED|>1, inelastic |PED|<1, unit elastic, perfectly elastic, perfectly inelastic. Determinants: substitutes, proportion of income, necessity, habit, time period. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "2.4",
+    "description": "Elasticity and Revenue Elastic demand: price cut increases total revenue. Inelastic demand: price cut reduces total revenue. Revenue maximising where PED = -1 (unit elastic). Income elasticity: positive = normal good, negative = inferior good. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "2",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "3.1",
+    "description": "Externalities Negative externalities: third party bears costs not in private decisions (e.g. pollution). Positive externalities: third party receives benefits (e.g. education, vaccination). Market allocates at Q where MSC = MSB, not MPB = MPC. Government intervention: taxes, subsidies, regulation. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "3.2",
+    "description": "Public Goods Non-excludable: impossible to prevent consumption once provided. Non-rival: one person consumption does not reduce availability to others. Free rider problem: prevents private provision. Examples: national defence, street lighting, flood defences. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "3",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "4.1",
+    "description": "National Income GDP = C + I + G + (X-M). Nominal GDP at current prices. Real GDP adjusted for inflation. GDP per capita: average living standards proxy. Limitations: distribution, informal economy, quality of life not captured. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "4.2",
+    "description": "Unemployment Claimant count: administratively defined. Labour Force Survey: internationally comparable ILO definition. Types: frictional (between jobs), structural (skills mismatch), cyclical (demand deficient), seasonal. Natural rate (NAIRU) = frictional + structural unemployment. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "4.3",
+    "description": "Inflation Measurement Consumer Price Index (CPI): weighted basket of goods and services. Retail Price Index (RPI): includes housing costs. CPI is Bank of England target (2%). Cost-push: rising input costs shift SRAS left. Demand-pull: excess AD raises prices. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "4.4",
+    "description": "Macroeconomic Policy Fiscal policy: government spending and taxation. Monetary policy: interest rates and money supply. Supply-side policy: improving productive capacity. Exchange rate policy: managed float, intervention in currency markets. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  },
+  {
+    "exam_board": "OCR",
+    "subject": "Economics",
+    "qualification_level": "GCSE",
+    "code": "4.5",
+    "description": "Trade and Development Comparative advantage: produce where opportunity cost lowest. Free trade: specialisation and gains from exchange. Protectionism: tariffs, quotas, non-tariff barriers. Globalisation: integration of world economies. HDI: health, education, and income indicator. Students should be able to define, explain, analyse and evaluate this topic area with reference to real-world examples, economic models, and diagrams. Examiners expect precise use of economic terminology and well-structured arguments that demonstrate understanding across all four assessment objectives AO1-AO4. Questions may be set in unfamiliar real-world contexts requiring application of learned economic theory to new situations and data. Evaluation should consider different perspectives, time horizons, distributional effects, and limitations.",
+    "spec_version": "PostReform2017",
+    "parent_code": "4",
+    "is_active": true
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "session_id": "ee739ec6-ed91-4e74-a73b-50eb7012a543",
+    "transcript_path": "/Users/king/.claude/projects/-Users-king-Business-model-11pm---PDF-tool/ee739ec6-ed91-4e74-a73b-50eb7012a543.jsonl",
+    "cwd": "/Users/king/Business model/11pm - PDF tool",
+    "hook_event_name": "Notification",
+    "message": "Claude is waiting for your input",
+    "notification_type": "idle_prompt"
+  },
+  {
+    "session_id": "ee739ec6-ed91-4e74-a73b-50eb7012a543",
+    "transcript_path": "/Users/king/.claude/projects/-Users-king-Business-model-11pm---PDF-tool/ee739ec6-ed91-4e74-a73b-50eb7012a543.jsonl",
+    "cwd": "/Users/king/Business model/11pm - PDF tool",
+    "hook_event_name": "Notification",
+    "message": "Claude is waiting for your input",
+    "notification_type": "idle_prompt"
+  },
+  {
+    "session_id": "ee739ec6-ed91-4e74-a73b-50eb7012a543",
+    "transcript_path": "/Users/king/.claude/projects/-Users-king-Business-model-11pm---PDF-tool/ee739ec6-ed91-4e74-a73b-50eb7012a543.jsonl",
+    "cwd": "/Users/king/Business model/11pm - PDF tool",
+    "hook_event_name": "Notification",
+    "message": "Claude is waiting for your input",
+    "notification_type": "idle_prompt"
+  }
+]

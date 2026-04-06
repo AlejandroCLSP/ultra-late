@@ -1,0 +1,301 @@
+/*
+ * large-print.css — Accessibility overrides for UK Large Print exam papers.
+ *
+ * Implements JCQ (Joint Council for Qualifications) guidelines for large print
+ * modified papers. This stylesheet is applied AFTER print.css and overrides
+ * all standard typography, spacing, and layout rules.
+ *
+ * UK Exam Accessibility Requirements:
+ *   - Font size: 18pt minimum (standard: 11-12pt)
+ *   - Line spacing: 1.5 minimum (standard: 1.45)
+ *   - Margins: 2.5cm (standard: 2cm)
+ *   - Answer space: proportionally enlarged (8 lines/mark vs 6 standard)
+ *   - Images: proportionally enlarged (100% width of text area)
+ *   - Text alignment: left-aligned only (NO justified text)
+ *   - Question numbers: bold (font-weight: 700)
+ *   - MCQ options: enlarged spacing and text
+ *
+ * Applied via: large-print.html template
+ * Class: .large-print (on <html>), .large-print-body (on <body>)
+ */
+
+/* =========================================================================
+   @page — enlarged margins (2.5cm vs 2cm standard)
+   ========================================================================= */
+
+@page {
+  size: A4 portrait;
+  margin: 2.5cm 2.5cm 3cm 2.5cm; /* extra bottom for footer */
+
+  @bottom-center {
+    content: counter(page) " of " counter(pages);
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 12pt; /* larger page number for accessibility */
+    color: #333;
+  }
+}
+
+@page :first {
+  @bottom-center {
+    content: none;
+  }
+}
+
+/* =========================================================================
+   Base typography — 18pt, 1.5 line height, left-aligned
+   ========================================================================= */
+
+html.large-print,
+.large-print-body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 18pt;
+  line-height: 1.5;
+  color: #000;
+  background: #fff;
+  text-align: left !important;     /* No justified text per JCQ guidelines */
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* All elements inherit large print defaults */
+.large-print-body * {
+  text-align: left !important;     /* Enforce left alignment everywhere */
+  line-height: 1.5 !important;
+}
+
+/* =========================================================================
+   Large print accessibility notice (cover page banner)
+   ========================================================================= */
+
+.large-print-notice {
+  display: block;
+  padding: 8pt 12pt;
+  background: #000;
+  color: #fff;
+  font-size: 18pt;
+  font-weight: 700;
+  text-align: center !important;
+  letter-spacing: 0.05em;
+  margin-bottom: 20pt;
+}
+
+/* =========================================================================
+   Question numbers — bold (JCQ requirement)
+   ========================================================================= */
+
+.large-print-question-num,
+.large-print-question-header strong,
+.large-print-sub-question .sub-question-label {
+  font-size: 18pt;
+  font-weight: 700;             /* Bold question numbers per JCQ spec */
+  color: #000;
+}
+
+/* =========================================================================
+   Question blocks — increased spacing between questions
+   ========================================================================= */
+
+.large-print-question {
+  margin-bottom: 28pt;
+  page-break-inside: avoid;
+}
+
+.large-print-question-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12pt;
+  margin-bottom: 8pt;
+}
+
+.large-print-question-body {
+  font-size: 18pt;
+  line-height: 1.5;
+  text-align: left !important;
+  margin-bottom: 10pt;
+}
+
+/* =========================================================================
+   Section headers — bold, larger
+   ========================================================================= */
+
+.large-print-section-header {
+  margin: 24pt 0 16pt;
+  padding-bottom: 8pt;
+  border-bottom: 2pt solid #000;
+}
+
+.large-print-section-header h2 {
+  font-size: 20pt;
+  font-weight: 700;
+  text-align: left !important;
+}
+
+.section-instructions {
+  font-size: 18pt;
+  line-height: 1.5;
+  margin-top: 6pt;
+}
+
+/* =========================================================================
+   Images — proportionally enlarged (100% width, height auto)
+   ========================================================================= */
+
+.large-print-images {
+  margin: 12pt 0;
+}
+
+.large-print-figure {
+  margin: 0 0 10pt 0;
+  page-break-inside: avoid;
+}
+
+.large-print-img {
+  max-width: 100%;                /* Scale to full text column width */
+  height: auto;                   /* Maintain aspect ratio */
+  display: block;
+}
+
+.large-print-caption {
+  font-size: 16pt;                /* Slightly smaller but still accessible */
+  line-height: 1.5;
+  font-style: italic;
+  margin-top: 4pt;
+}
+
+/* =========================================================================
+   Answer lines — enlarged height (proportionally larger for large print)
+   ========================================================================= */
+
+.large-print-ruled-space {
+  margin-top: 8pt;
+  margin-bottom: 4pt;
+}
+
+.large-print-answer-line {
+  border-bottom: 1pt solid #999;
+  height: 24pt !important;       /* Standard is 12-14pt; doubled for large print */
+  margin-bottom: 2pt;
+  display: block;
+}
+
+/* =========================================================================
+   MCQ options — enlarged spacing (large print accessibility)
+   ========================================================================= */
+
+.large-print-mcq-options {
+  margin: 10pt 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;                     /* More space between options vs standard */
+}
+
+.large-print-mcq-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12pt;
+  padding: 6pt 0;
+}
+
+.large-print-mcq-letter {
+  font-size: 18pt;
+  font-weight: 700;
+  min-width: 24pt;
+  display: inline-block;
+}
+
+.large-print-mcq-option .mcq-text {
+  font-size: 18pt;
+  line-height: 1.5;
+}
+
+/* =========================================================================
+   Calculation space — enlarged boxed grid
+   ========================================================================= */
+
+.large-print-calc-space {
+  min-height: 120pt !important;  /* Larger calculation working area */
+  border: 1.5pt solid #000;
+  background-image: none;
+  margin: 10pt 0;
+}
+
+/* =========================================================================
+   Candidate fields (cover page) — enlarged lines
+   ========================================================================= */
+
+.large-print-field-line {
+  height: 26pt !important;       /* Larger field lines for candidate details */
+  border-bottom: 1.5pt solid #000 !important;
+  margin-bottom: 8pt;
+}
+
+/* =========================================================================
+   Sub-questions — same large print rules as main questions
+   ========================================================================= */
+
+.large-print-sub-questions {
+  margin-top: 10pt;
+  padding-left: 24pt;
+}
+
+.large-print-sub-question {
+  margin-bottom: 16pt;
+}
+
+/* =========================================================================
+   Paper title / metadata (cover page) — scaled up proportionally
+   ========================================================================= */
+
+.large-print-wrapper .paper-title {
+  font-size: 24pt !important;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 8pt;
+}
+
+.large-print-wrapper .paper-subtitle {
+  font-size: 20pt !important;
+  line-height: 1.5;
+}
+
+.large-print-wrapper .paper-meta-grid {
+  font-size: 18pt !important;
+  line-height: 1.8;
+}
+
+.large-print-wrapper .meta-label {
+  font-weight: 700;
+}
+
+.large-print-wrapper .instructions {
+  font-size: 18pt !important;
+  line-height: 1.5;
+  margin-top: 16pt;
+}
+
+/* =========================================================================
+   Marks indicator — right-aligned within the question header row
+   ========================================================================= */
+
+.large-print-question .question-marks {
+  font-size: 16pt;
+  color: #444;
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+/* =========================================================================
+   Print-specific: no screen decorations
+   ========================================================================= */
+
+@media print {
+  .large-print-body {
+    background: #fff !important;
+  }
+  /* No box shadows, no decorative borders in print */
+  .large-print-wrapper .page,
+  .large-print-wrapper .cover-page {
+    box-shadow: none !important;
+    border: none !important;
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "subject": "Sciences",
+  "version": "1.0",
+  "description": "Hierarchical topic taxonomy for GCSE and A-Level Biology, Chemistry and Physics (AQA, OCR)",
+  "topics": [
+    {
+      "name": "Biology",
+      "path": "Sciences > Biology",
+      "keywords": ["biology", "biological", "cell", "organism", "living", "life processes", "DNA", "gene", "protein", "enzyme", "photosynthesis", "respiration", "evolution", "ecology", "homeostasis", "nervous system", "immune system"],
+      "children": [
+        {
+          "name": "Cell Biology",
+          "path": "Sciences > Biology > Cell Biology",
+          "keywords": ["cell", "cell membrane", "nucleus", "mitochondria", "ribosome", "chloroplast", "cell wall", "vacuole", "prokaryotic", "eukaryotic", "stem cell", "cell division", "mitosis", "meiosis", "diffusion", "osmosis", "active transport"],
+          "children": []
+        },
+        {
+          "name": "Genetics and Inheritance",
+          "path": "Sciences > Biology > Genetics and Inheritance",
+          "keywords": ["gene", "allele", "genotype", "phenotype", "dominant", "recessive", "heredity", "inheritance", "chromosome", "DNA", "mutation", "natural selection", "evolution", "punnett square", "genetic cross"],
+          "children": []
+        },
+        {
+          "name": "Ecology",
+          "path": "Sciences > Biology > Ecology",
+          "keywords": ["ecosystem", "food chain", "food web", "population", "predator", "prey", "competition", "habitat", "biodiversity", "carbon cycle", "nitrogen cycle", "water cycle", "decomposer", "producer", "consumer"],
+          "children": []
+        },
+        {
+          "name": "Human Biology",
+          "path": "Sciences > Biology > Human Biology",
+          "keywords": ["heart", "blood", "lung", "breathing", "digestion", "stomach", "intestine", "kidney", "liver", "brain", "neuron", "hormone", "insulin", "antibody", "vaccination", "disease", "pathogen"],
+          "children": []
+        },
+        {
+          "name": "Plants",
+          "path": "Sciences > Biology > Plants",
+          "keywords": ["photosynthesis", "plant", "leaf", "root", "xylem", "phloem", "stomata", "transpiration", "chlorophyll", "light", "carbon dioxide", "oxygen", "glucose"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Chemistry",
+      "path": "Sciences > Chemistry",
+      "keywords": ["chemistry", "chemical", "atom", "element", "compound", "mixture", "reaction", "bond", "molecule", "formula", "equation", "periodic table", "metal", "non-metal", "acid", "alkali", "base", "salt"],
+      "children": [
+        {
+          "name": "Atomic Structure",
+          "path": "Sciences > Chemistry > Atomic Structure",
+          "keywords": ["atom", "proton", "neutron", "electron", "nucleus", "atomic number", "mass number", "isotope", "electron configuration", "energy level", "shell", "subshell", "orbital"],
+          "children": []
+        },
+        {
+          "name": "Chemical Bonding",
+          "path": "Sciences > Chemistry > Chemical Bonding",
+          "keywords": ["bond", "ionic bond", "covalent bond", "metallic bond", "hydrogen bond", "van der waals", "intermolecular", "electronegativity", "lattice", "dot and cross", "Lewis structure"],
+          "children": []
+        },
+        {
+          "name": "Rates of Reaction",
+          "path": "Sciences > Chemistry > Rates of Reaction",
+          "keywords": ["rate of reaction", "catalyst", "activation energy", "temperature", "concentration", "surface area", "collision theory", "reaction rate", "order of reaction", "rate constant"],
+          "children": []
+        },
+        {
+          "name": "Organic Chemistry",
+          "path": "Sciences > Chemistry > Organic Chemistry",
+          "keywords": ["organic", "hydrocarbon", "alkane", "alkene", "alcohol", "carboxylic acid", "ester", "polymer", "polymerisation", "functional group", "isomer", "homologous series", "crude oil", "fractional distillation"],
+          "children": []
+        },
+        {
+          "name": "Quantitative Chemistry",
+          "path": "Sciences > Chemistry > Quantitative Chemistry",
+          "keywords": ["mole", "molar mass", "relative formula mass", "concentration", "titration", "yield", "atom economy", "empirical formula", "molecular formula", "stoichiometry", "avogadro"],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Physics",
+      "path": "Sciences > Physics",
+      "keywords": ["physics", "force", "energy", "power", "work", "motion", "velocity", "acceleration", "momentum", "wave", "light", "sound", "electricity", "magnetism", "nuclear", "particle", "field"],
+      "children": [
+        {
+          "name": "Forces and Motion",
+          "path": "Sciences > Physics > Forces and Motion",
+          "keywords": ["force", "newton", "velocity", "speed", "acceleration", "momentum", "friction", "weight", "mass", "gravity", "terminal velocity", "drag", "resultant force", "newton's law", "kinematics"],
+          "children": []
+        },
+        {
+          "name": "Energy",
+          "path": "Sciences > Physics > Energy",
+          "keywords": ["energy", "kinetic energy", "potential energy", "gravitational", "elastic", "thermal", "chemical", "nuclear energy", "conservation of energy", "efficiency", "power", "work done", "joule", "watt"],
+          "children": []
+        },
+        {
+          "name": "Electricity and Magnetism",
+          "path": "Sciences > Physics > Electricity and Magnetism",
+          "keywords": ["current", "voltage", "resistance", "circuit", "series circuit", "parallel circuit", "ohm", "charge", "electron", "magnetic field", "electromagnetic", "motor", "generator", "transformer", "coulomb"],
+          "children": []
+        },
+        {
+          "name": "Waves",
+          "path": "Sciences > Physics > Waves",
+          "keywords": ["wave", "frequency", "wavelength", "amplitude", "period", "reflection", "refraction", "diffraction", "interference", "transverse", "longitudinal", "sound", "light", "electromagnetic spectrum", "seismic"],
+          "children": []
+        },
+        {
+          "name": "Nuclear Physics",
+          "path": "Sciences > Physics > Nuclear Physics",
+          "keywords": ["nuclear", "radioactive", "radioactivity", "alpha", "beta", "gamma", "half-life", "decay", "fission", "fusion", "isotope", "radiation", "ionising", "proton number"],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

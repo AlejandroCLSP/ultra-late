@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<!--
+  paper.html — Canonical exam paper HTML template.
+
+  This template is the single source of truth for exam paper layout.
+  It is rendered by preview_renderer.py (Jinja2) and then:
+    - Served directly as the browser preview (with the screen stylesheet)
+    - Printed by Playwright headless Chromium for PDF export (with print.css)
+    - Converted to DOCX by the html-to-docx converter
+
+  Variable blocks (Jinja2):
+    {{ paper }}           — PaperBuild dataclass/dict
+    {{ sections }}        — list of PaperSection with nested PaperQuestion lists
+    {{ extra_spaces }}    — list of extra working space page dicts
+    {{ include_ms }}      — bool: include mark scheme pages at end
+    {{ interleaved }}     — bool: interleaved (question/MS) layout
+    {{ screen_mode }}     — bool: include screen stylesheet for browser preview
+    {{ base_url }}        — base URL for image src attributes
+    {{ katex_cdn }}       — bool: load KaTeX from CDN (screen mode only)
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ paper.title | default('Exam Paper') }}</title>
+
+  <!-- KaTeX stylesheet: always included so equations render in both screen and print -->
+  {% if screen_mode and katex_cdn %}
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        crossorigin="anonymous">
+  {% else %}
+  <!-- KaTeX CSS served locally for Playwright PDF (no CDN in headless) -->
+  <link rel="stylesheet"
+        href="{{ base_url | default('') }}/static/katex/katex.min.css">
+  {% endif %}
+
+  <!-- Print layout (canonical) -->
+  <link rel="stylesheet" href="{{ base_url | default('') }}/static/export/styles/print.css">
+
+  {% if screen_mode %}<link rel="stylesheet" href="{{ base_url | default('') }}/static/export/styles/screen.css">{% endif %}
+</head>
+<body>
+
+{% if paper.watermark_text %}
+<div class="watermark" aria-hidden="true">{{ paper.watermark_text }}</div>
+{% endif %}
+
+<div class="paper-wrapper" id="paper-wrapper">
+
+  {# ===================================================================== #}
+  {# COVER PAGE                                                            #}
+  {# ===================================================================== #}
+  <div class="cover-page page" id="page-cover">
+
+    <div class="cover-header">
+      <div>
+        {% if paper.cover_page_config and paper.cover_page_config.institution_name %}
+        <div class="institution-name">{{ paper.cover_page_config.institution_name }}</div>
+        {% endif %}
+        {% if paper.cover_page_config and paper.cover_page_config.institution_logo_url %}
+        <img class="board-logo"
+             src="{{ paper.cover_page_config.institution_logo_url }}"
+             alt="Institution logo">
+        {% endif %}
+      </div>
+      {% if paper.cover_page_config and paper.cover_page_config.board_logo_url %}
+      <img class="board-logo"
+           src="{{ paper.cover_page_config.board_logo_url }}"
+           alt="Exam board logo">
+      {% endif %}
+    </div>
+
+    <div class="paper-title">{{ paper.title }}</div>
+
+    {% if paper.subject %}
+    <div class="paper-subtitle">{{ paper.subject }}
+      {% if paper.qualification_level %} — {{ paper.qualification_level }}{% endif %}
+      {% if paper.tier %} ({{ paper.tier }} Tier){% endif %}
+    </div>
+    {% endif %}
+
+    <div class="paper-meta-grid">
+      {% if paper.date %}
+      <span class="meta-label">Date:</span>
+      <span>{{ paper.date }}</span>
+      {% endif %}
+
+      {% if paper.duration_minutes %}
+      <span class="meta-label">Time Allowed:</span>
+      <span>{{ paper.duration_minutes }} minutes</span>
+      {% endif %}
+
+      <span class="meta-label">Total Marks:</span>
+      <span>{{ paper.total_marks }}</span>
+
+      {% if paper.board_attribution %}
+      <span class="meta-label">Prepared by:</span>
+      <span>{{ paper.board_attribution }}</span>
+      {% endif %}
+    </div>
+
+    {# Candidate details box — toggled via cover_page_config #}
+    {% set cfg = paper.cover_page_config or {} %}
+    {% if cfg.show_candidate_box is not defined or cfg.show_candidate_box %}
+    <div class="candidate-box">
+      {% if cfg.show_name is not defined or cfg.show_name %}
+      <span class="candidate-field-label">Name:</span>
+      <div class="candidate-field-line"></div>
+      {% endif %}
+
+      {% if cfg.show_candidate_number is not defined or cfg.show_candidate_number %}
+      <span class="candidate-field-label">Candidate Number:</span>
+      <div class="candidate-field-line"></div>
+      {% endif %}
+
+      {% if cfg.show_centre_number is not defined or cfg.show_centre_number %}
+      <span class="candidate-field-label">Centre Number:</span>
+      <div class="candidate-field-line"></div>
+      {% endif %}
+    </div>
+    {% endif %}
+
+    {% if paper.instructions %}
+    <div class="instructions-box">
+      <div class="instructions-title">Instructions</div>
+      <div class="instructions-content">{{ paper.instructions | safe }}</div>
+    </div>
+    {% endif %}
+
+    {% if screen_mode %}
+    <span class="page-number-indicator">Cover</span>
+    {% endif %}
+  </div>
+  {# end cover page #}
+
+  {# ===================================================================== #}
+  {# QUESTION PAGES — sections and questions                               #}
+  {# ===================================================================== #}
+
+  {% set question_counter = namespace(n=1) %}
+  {% set page_counter = namespace(n=1) %}
+
+  {% for section in sections %}
+  {# Each section opens on the current page (no forced page break per section) #}
+  <div class="section-header" id="section-{{ section.id }}">
+    <div class="section-title">{{ section.title }}</div>
+    {% if section.marks %}
+    <div class="section-marks">[{{ section.marks }} marks]</div>
+    {% endif %}
+    {% if section.question_type_descriptor %}
+    <div class="section-type-descriptor">{{ section.question_type_descriptor }}</div>
+    {% endif %}
+    {% if section.instructions %}
+    <div class="section-instructions">{{ section.instructions }}</div>
+    {% endif %}
+  </div>
+
+  {% for pq in section.questions %}
+  {% set q = pq.question %}
+
+  <div class="question{% if q.group_id %} question-group{% endif %}"
+       id="question-{{ question_counter.n }}"
+       data-question-id="{{ q.id }}"
+       data-marks="{{ pq.effective_marks }}">
+
+    {# Question number row #}
+    <div class="question-number-row">
+      <span class="question-number">{{ question_counter.n }}.</span>
+      <span class="question-marks">{{ pq.effective_marks }}</span>
+    </div>
+
+    {# Question stem #}
+    <div class="question-stem">{{ q.rendered_stem | safe }}</div>
+
+    {# Optional image #}
+    {% if q.images %}
+    {% for img in q.images %}
+    <figure class="question-figure">
+      <img class="question-image"
+           src="{{ base_url | default('') }}/api/images/questions/{{ q.id }}/{{ img.id }}"
+           alt="{{ img.alt_text | default('Question diagram') }}">
+      {% if img.caption %}
+      <figcaption>{{ img.caption }}</figcaption>
+      {% endif %}
+    </figure>
+    {% endfor %}
+    {% endif %}
+
+    {# Optional table (data response) #}
+    {% if q.table_data %}
+    <table class="question-table">
+      {% if q.table_data.headers %}
+      <thead>
+        <tr>
+          {% for h in q.table_data.headers %}
+          <th>{{ h }}</th>
+          {% endfor %}
+        </tr>
+      </thead>
+      {% endif %}
+      <tbody>
+        {% for row in q.table_data.rows %}
+        <tr>
+          {% for cell in row %}
+          <td>{{ cell }}</td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% endif %}
+
+    {# Render by question type #}
+    {% set qtype = q.question_type | lower %}
+
+    {% if qtype == 'mcq' %}
+    {# Multiple Choice — lettered options #}
+    <ul class="mcq-options">
+      {% for opt in q.options %}
+      <li class="mcq-option">
+        <span class="mcq-option-letter">{{ opt.letter }}.</span>
+        <span class="mcq-option-circle" aria-hidden="true"></span>
+        <span class="mcq-option-text">{{ opt.text | safe }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+
+    {% elif qtype == 'structured' %}
+    {# Structured question with sub-parts #}
+    {% if q.sub_parts %}
+    <div class="sub-parts">
+      {% for part in q.sub_parts %}
+      <div class="sub-part">
+        <span class="sub-part-label">({{ part.label }})</span>
+        <span class="sub-part-stem">{{ part.text | safe }}</span>
+        {% set part_marks = part.marks | int %}
+        {{ _render_answer_space(part_marks, qtype, pq.answer_space_override) | safe }}
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    {# Single-body structured question #}
+    {{ _render_answer_space(pq.effective_marks, qtype, pq.answer_space_override) | safe }}
+    {% endif %}
+
+    {% elif qtype == 'extendedwriting' or qtype == 'extended_writing' %}
+    {{ _render_answer_space(pq.effective_marks, 'extendedwriting', pq.answer_space_override) | safe }}
+
+    {% elif qtype == 'calculation' %}
+    {{ _render_answer_space(pq.effective_marks, 'calculation', pq.answer_space_override) | safe }}
+
+    {% elif qtype == 'diagrambased' or qtype == 'diagram_based' %}
+    {{ _render_answer_space(pq.effective_marks, 'diagrambased', pq.answer_space_override) | safe }}
+
+    {% elif qtype == 'dataresponse' or qtype == 'data_response' %}
+    {{ _render_answer_space(pq.effective_marks, 'dataresponse', pq.answer_space_override) | safe }}
+
+    {% else %}
+    {# Default: ruled lines #}
+    {{ _render_answer_space(pq.effective_marks, 'structured', pq.answer_space_override) | safe }}
+    {% endif %}
+
+    {# Interleaved: embed mark scheme immediately after question #}
+    {% if interleaved and q.mark_scheme %}
+    <div class="interleaved-ms-page" id="ms-q{{ question_counter.n }}">
+      <div class="interleaved-ms-label">Mark scheme — Question {{ question_counter.n }}</div>
+      {{ _render_ms_question(question_counter.n, q, pq.effective_marks) | safe }}
+    </div>
+    {% endif %}
+
+  </div>
+  {# end question #}
+
+  {% set question_counter.n = question_counter.n + 1 %}
+  {% endfor %}
+  {# end questions loop #}
+
+  {% endfor %}
+  {# end sections loop #}
+
+  {# ===================================================================== #}
+  {# EXTRA WORKING SPACE PAGES                                             #}
+  {# ===================================================================== #}
+
+  {% if extra_spaces and not interleaved %}
+  {% for esp in extra_spaces %}
+  <div class="extra-space-page" id="extra-space-{{ loop.index }}">
+    <div class="extra-space-header">Extra Working Space — Question {{ esp.question_number }}</div>
+    {% for i in range(esp.line_count | int) %}
+    <div class="answer-line"></div>
+    {% endfor %}
+    {% if screen_mode %}
+    <span class="page-number-indicator">Extra space</span>
+    {% endif %}
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  {# ===================================================================== #}
+  {# TRANSITIONAL PAGE (before mark scheme)                               #}
+  {# ===================================================================== #}
+
+  {% if include_ms and not interleaved %}
+  <div class="transitional-page" id="transitional-page">
+    <div class="transitional-text">The next page contains the mark scheme</div>
+  </div>
+
+  {# ================================================================= #}
+  {# MARK SCHEME PAGES                                                  #}
+  {# ================================================================= #}
+
+  <div class="mark-scheme-page" id="mark-scheme">
+    <div class="mark-scheme-header">Mark Scheme</div>
+
+    {% set ms_q_counter = namespace(n=1) %}
+    {% for section in sections %}
+    {% for pq in section.questions %}
+    {% set q = pq.question %}
+    {% if q.mark_scheme %}
+    {{ _render_ms_question(ms_q_counter.n, q, pq.effective_marks) | safe }}
+    {% endif %}
+    {% set ms_q_counter.n = ms_q_counter.n + 1 %}
+    {% endfor %}
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {# ===================================================================== #}
+  {# REFERENCE SUPPLEMENT APPENDIX                                         #}
+  {# ===================================================================== #}
+
+  {% if reference_supplement %}
+  <div class="appendix-page" id="appendix">
+    <div class="appendix-header">Reference Material — {{ reference_supplement.title }}</div>
+    <div class="appendix-content">
+      {{ reference_supplement.html_content | safe }}
+    </div>
+  </div>
+  {% endif %}
+
+</div>
+{# end paper-wrapper #}
+
+{% if screen_mode and katex_cdn %}
+<!-- KaTeX JS: auto-render all math delimiters in screen preview -->
+<script defer
+        src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+        crossorigin="anonymous"></script>
+<script defer
+        src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+        crossorigin="anonymous"
+        onload="renderMathInElement(document.body, {
+          delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '$', right: '$', display: false},
+            {left: '\\\\(', right: '\\\\)', display: false},
+            {left: '\\\\[', right: '\\\\]', display: true}
+          ]
+        });"></script>
+{% endif %}
+
+</body>
+</html>
